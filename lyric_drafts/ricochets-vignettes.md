@@ -32,19 +32,19 @@ Status: **NEW** = no song centered on the scene; **DRAFT** = lyrics drafted (`.s
 | 22 | Compliance Is Not an Exit | ch13 · est. 2005-08-31 | Müller / Little | COVERED |
 | 23 | Didn't You Learn Your Lesson? | ch14 · est. 2005-09-01 | Perez vs. Carlson · spoken word / hip-hop | COVERED |
 | 24 | C'est dommage | ch14 · est. 2005-09-01 | Sophie · chanson / downtempo | COVERED |
-| 25 | I Needed Him to Be Guilty | ch15 · est. 2005-09-02 | Carlson · slow heartland rock | NEW |
+| 25 | I Needed Him to Be Guilty | ch15 · est. 2005-09-02 | Perez · slow heartland rock | DRAFT |
 | 26 | Swim Pool Summit | ch16 · est. 2005-09-02/04 | Morocho and the bosses | COVERED |
-| 27 | The Second Kind of Fool | ch16 · est. 2005-09-02/04 | Müller / Sophie · chanson-pop duet | NEW |
+| 27 | The Second Kind of Fool | ch16 · est. 2005-09-02/04 | Müller / Sophie · chanson-pop duet | DRAFT |
 | 28 | Her Ring Is On | ch17 · est. 2005-09-22 | Carlson | COVERED |
 | 29 | Opa Called It Berent | ch18 · est. 2005-09-23/24 | Müller / Sophie | COVERED |
-| 30 | Seven-Sixteenths | ch18 · est. 2005-09-23/24 | Harold Carlson · heartland country | NEW |
+| 30 | Seven-Sixteenths | ch18 · est. 2005-09-23/24 | Harold Carlson · heartland country | DRAFT |
 | 31 | Wrong Enough | ch19 · est. 2005-09-27 | Carlson / Perez | COVERED |
-| 32 | Matteo, and Still Not Fair | ch20 · est. 2005-09-27/28 | Sandra · (second half unsung) | PARTIAL |
-| 33 | Sargento Michael Pierce | ch21 · est. 2005-09-28/29 | Carlson · cinematic driving rock | NEW |
-| 34 | For Keaton | ch22 · est. 2005-09-29 | Gonzalez · gritty Miami soul | NEW |
+| 32 | Matteo, and Still Not Fair | ch20 · est. 2005-09-27/28 | Sandra · (second half drafted) | DRAFT |
+| 33 | Sargento Michael Pierce | ch21 · est. 2005-09-28/29 | narrator · cinematic driving rock | DRAFT |
+| 34 | For Keaton | ch22 · est. 2005-09-29 | Gonzalez · gritty Miami soul | DRAFT |
 | 35 | What the Other Is Supposed to Be | ch22 · est. 2005-09-29 | Carlson / Müller · minimal piano-ambient | NEW |
 
-6 NEW, 1 PARTIAL, 28 COVERED.
+1 NEW, 6 DRAFT, 28 COVERED.
 
 ## Vignettes
 
@@ -219,7 +219,7 @@ Status: **NEW** = no song centered on the scene; **DRAFT** = lyrics drafted (`.s
 - **Where / who:** the beach, Miami Beach; John Carlson, Armando Perez
 - **Scene:** "I think I just… needed things to be… even. I needed him to be guilty." "Oh, man." Perez walks off, and minutes later Carlson texts Cali: "THEY BIT".
 - **Song angle:** a confession followed by a cold return to business. Slow heartland rock.
-- **Existing songs:** none
+- **Existing songs:** drafted in `lyric_drafts/i_needed_him_to_be_guilty.suno.txt` (not yet rendered; Perez's voice: he walks off believing the confession, then finds "THEY BIT" in an intercept log, timed minutes after he left).
 
 ### 26. Swim Pool Summit
 - **Chapter / date:** ch16 Morocho, est. 2005-09-02/04
@@ -231,7 +231,7 @@ Status: **NEW** = no song centered on the scene; **DRAFT** = lyrics drafted (`.s
 - **Where / who:** a hotel room above the Old Port, Marseille; Fabián Müller, Sophie Durand
 - **Scene:** "Ce serait de la folie de dire que je suis tombé amoureux de toi." She answers that we all sometimes need to be "un imbécile qui agit sur un coup de tête." "I'm not sure if that was profound or just cheesy." "Don't English me!" (a pillow). It is echoed in ch18: "il est temps d'être l'imbécile du système."
 - **Song angle:** a lovers' duet that undercuts itself. French chanson-pop.
-- **Existing songs:** none
+- **Existing songs:** drafted in `lyric_drafts/the_second_kind_of_fool.suno.txt` (not yet rendered; duet with French/English code-switching and one Spanish bridge).
 
 ### 28. Her Ring Is On
 - **Chapter / date:** ch17 Los Diablos, est. 2005-09-22
@@ -250,7 +250,7 @@ Status: **NEW** = no song centered on the scene; **DRAFT** = lyrics drafted (`.s
 - **Where / who:** the family farm near Moberly, Missouri, beside the tractor; John Carlson, Harold Carlson
 - **Scene:** "Hand me the seven-sixteenths wrench." The parents had planned to move to Florida to "be closer to our granddaughter…" Then: "This was my life. Not yours." "Just don't forget to call your mother."
 - **Song angle:** a father letting his son go. Plain heartland country.
-- **Existing songs:** none
+- **Existing songs:** drafted in `lyric_drafts/seven_sixteenths.suno.txt` (not yet rendered; Harold's voice, John's side unsaid).
 
 ### 31. Wrong Enough
 - **Chapter / date:** ch19 Movements, est. 2005-09-27
@@ -263,21 +263,21 @@ Status: **NEW** = no song centered on the scene; **DRAFT** = lyrics drafted (`.s
 - **Where / who:** the Bal Harbour apartment; Sandra Roa, Fabián Müller, then Armando Perez
 - **Scene:** "Sí. Matteo. Italosuizo. Buena gente." Later Perez rules that Inter-Flota lost money on the contraband but is still a cartel asset: "el cáncer hizo metástasis." Fabián takes Sandra's hand. "Sigue sin ser justo."
 - **Song angle:** Sandra defending what Fabián built.
-- **Existing songs:** *Vuelta a Bal Harbour* covers the first half. The Perez half is not sung.
+- **Existing songs:** *Vuelta a Bal Harbour* covers the first half. The Perez half is drafted in `lyric_drafts/still_not_fair.suno.txt` (not yet rendered; Sandra's voice, mostly English with Spanish reflections: she helped build Inter-Flota when it was legit, and being called a victim that is still condemned is what she can't call fair).
 
 ### 33. Sargento Michael Pierce
 - **Chapter / date:** ch21 Closings, est. 2005-09-28/29 (before dawn)
 - **Where / who:** a cab from Morocho's house to Marco Fidel Suárez Air Base, Cali, then an EMB 312 Tucano; John Carlson and the base guard; Perez in Miami
 - **Scene:** "Sargento Michael Pierce." "Tres uno siete cuatro cuatro tres." "Lo están esperando, sargento." Within two minutes he is airborne over the sleeping valley. In Miami, a half-asleep Perez gets an SMS: "DONE". The killing stays implicit.
 - **Song angle:** an escape as a tense military call-and-response. Cinematic driving rock.
-- **Existing songs:** none centered on it (the outro of *Morocho* covers the dead colonel)
+- **Existing songs:** drafted in `lyric_drafts/sargento_michael_pierce.suno.txt` (not yet rendered; third person, the ID implied to be borrowed without saying who Pierce is). The outro of *Morocho* covers the dead colonel.
 
 ### 34. For Keaton
 - **Chapter / date:** ch22 The Stand, est. 2005-09-29
 - **Where / who:** outside a restaurant in Brickell; Andrew Gonzalez, Robert Wayne
 - **Scene:** Perez gave Gonzalez "the honor of arresting the top man in Miami-Dade responsible for the murder of his former partner." "You have a warrant, detective?" "Yes, sir, we do." Wayne "listens in silence, his eyes fixed somewhere beyond the towers of Brickell."
 - **Song angle:** a quiet vindication for a dead partner. Gritty Miami soul.
-- **Existing songs:** none
+- **Existing songs:** drafted in `lyric_drafts/for_keaton.suno.txt` (not yet rendered; Gonzalez speaking to Keaton during the arrest).
 
 ### 35. What the Other Is Supposed to Be
 - **Chapter / date:** ch22 The Stand, est. 2005-09-29
