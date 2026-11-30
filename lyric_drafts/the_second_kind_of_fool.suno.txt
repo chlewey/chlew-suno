@@ -1,0 +1,108 @@
+The Second Kind of Fool
+Ricochets, ch16 Morocho - a hotel room above the Old Port, Marseille, est. 2005-09-02/04
+Source: ch16, Fabián Müller's "Ce serait de la folie de dire que je suis tombé amoureux de toi", Sophie Durand's answer that we all sometimes need to be "un imbécile qui agit sur un coup de tête", his "I'm not sure if that was profound or just cheesy", her "Don't English me!" and the pillow; echoed in ch18, "il est temps d'être l'imbécile du système"
+Voice: duet; Fabián Müller (male) and Sophie Durand (female), marked [male:] and [female:]; code-switching: French is the shared language, Fabián escapes into English (and once into Spanish) when it gets serious, Sophie pulls him back into French, and at the end she switches too
+Style: French chanson-pop duet, nylon-string guitar and light jazz brushes, upright bass, a playful muted trumpet, harbor gulls and a halyard ringing against a mast as texture; warm, teasing and intimate, a laugh in the voices; male baritone with a soft Latin accent in French and English; female mezzo, Marseille-bright, quick and amused; they trade lines, overlap on the last chorus and end laughing; 96 BPM, A major with a turn to F# minor in the bridge
+
+[Intro]
+[gulls, a halyard ringing, nylon guitar]
+
+[Verse 1]
+[male:]
+Les volets à moitié, le Vieux-Port en dessous,
+les mâts qui se balancent comme s'ils avaient bu,
+ton café qui refroidit sur le bord de la fenêtre,
+et moi qui cherche une phrase que je n'ai jamais dite.
+[female:]
+Tu la cherches depuis Bal Harbour,
+tu la cherches dans trois langues,
+vas-y, dis-la, avant que le soleil change de côté.
+
+[Pre-Chorus]
+[male:]
+Ce serait de la folie...
+[female:]
+Continue.
+[male:]
+...de dire que je suis tombé amoureux de toi.
+
+[Chorus]
+[female:]
+Alors sois fou, mon grand, un imbécile,
+qui agit sur un coup de tête, une fois dans sa vie.
+On a tous besoin, parfois,
+d'être cet imbécile-là.
+[male:]
+I'm not sure if that was profound
+or just cheesy.
+[female:]
+Don't English me!
+[a pillow, a laugh]
+
+[Verse 2]
+[male:]
+Okay, okay, en français:
+j'ai une maison sur la mer et une autre dans la montagne,
+j'ai des raisons rangées dans toutes les armoires,
+[female:]
+et moi dans aucune des deux,
+c'est ça que tu voulais dire?
+[male:]
+No. Yes. Ce n'est pas si simple.
+[female:]
+Rien n'est simple. Sois simple quand même.
+
+[Pre-Chorus]
+[male:]
+Ce serait de la folie...
+[female:]
+Tu l'as déjà dit.
+[male:]
+...so I'm saying it twice.
+
+[Chorus]
+[female:]
+Alors sois fou, mon grand, un imbécile,
+qui agit sur un coup de tête, une fois dans sa vie.
+On a tous besoin, parfois,
+d'être cet imbécile-là.
+[male:]
+I'm not sure if that was profound
+or just cheesy.
+[female:]
+Don't English me!
+[a pillow, a laugh]
+
+[Bridge]
+[guitar and bass only]
+[male:]
+Hay dos clases de tontos, mi amor:
+el que no sabe lo que hace,
+y el que lo sabe y lo hace igual.
+[female:]
+Pas d'espagnol non plus.
+Mais oui. Le deuxième.
+Je préfère le deuxième.
+
+[Final Chorus]
+[both, overlapping]
+[female:]
+Alors sois fou, mon grand, un imbécile,
+[male:]
+Then I'll be a fool, the second kind,
+[female:]
+qui agit sur un coup de tête,
+[male:]
+the kind who knows and does it anyway,
+[both:]
+on a tous besoin, parfois,
+d'être cet imbécile-là.
+[female:]
+And that, mon grand, was profound.
+[male:]
+Don't English me!
+[a pillow, both laughing]
+
+[Outro]
+[gulls, the halyard, the trumpet alone]
+[End]
