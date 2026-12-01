@@ -1,0 +1,339 @@
+# DNA of lyrics
+
+## Lyricist
+
+### Original lyrics
+ - dreamming is cheap
+ - warm hidden in the cold
+ - lifes what happens
+ - noviembre
+ - tres noches de verano
+ - you're a good man, thomas
+
+### Adapted by IA
+ - urban signal -- addapted by Grok from *dreaming is cheap* by tightening meter
+ - lifes what occurs -- adapted by Claude from *life's what happens*
+ - o come -- translated and adapted by Claude from *Gozos para todos los días* from *Novena de Aguinaldos*
+ - it changes -- adapted by Claude
+ - come to our souls -- adapted by Grok from the O Antiphons (original Latin) into ballad quatrains
+ - 三個夏夜 (san ge xia ye) -- adaptation of *tres noches de verano*
+
+### Adapted from a recording
+ - kasha call, call of lore -- different levels of adaptation of a sound fragment of a theatrical representation of the Yonna dance
+ - reverent resolution -- instrumental by Suno using a melodic sample of Carlos Thompson's own voice
+ - chopped call-and-response -- instrumental rendering by Suno of a recording of Carlos Thompson humming
+ - viola and guitar call -- instrumental rendering by Suno of a recording of Carlos Thompson humming
+
+### Compiled from traditional texts
+ - ero cras -- the original O Antiphons with an added call, put together by Carlos Thompson; nothing original (should go to a covers album)
+
+### Writtern by IA 
+
+#### Suno, based on style + source material
+ - cada voz cuenta igual
+ - where the water meets me
+ - keep your hands kind
+ - dont mistake the bridge for home
+ - stopped before the edge
+ - routes keep moving
+ - torn out spaces
+ - blank scraps
+ - dwell in us
+ - make our hearts a cradle
+ - the town was gone
+ - the jingle before the words
+ - a borrowed time
+ - bound for guayaquil
+ - parked beside the door
+ - the bridge before i named it
+ - october calls
+ - mary, prepare us
+ - joseph, bring us close to jesus
+ - by the grace of your holy
+ - stay a little
+ - a cabin waiting past the palms
+ - learning how to stand here
+ - folded in my coat
+ - hold still a moment
+ - the unfinished line
+ - you are beautiful
+ - steady as the line
+ - la historia se corta -- based on a synopsis by Claude
+ - export snow -- based on a synopsis by Claude
+ - ¿quién soy, en serio?
+ - no te pido una respuesta
+ - almost home
+ - expert at staying right here
+ - a witness carried
+ - make a harbor in your room
+ - a borrowed beat
+ - one hand for the smallest -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen
+ - close enough to hear him -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen
+ - espectador de mi propia vida -- from a 1996 text by Carlos Thompson
+ - a perfect bad plan -- from a 2026 Threads post by Carlos Thompson
+ - launch that bathtub -- from a 2026 Threads post by Carlos Thompson
+ - my, my—what do i mean? -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - the stories we bring in -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - a map of ties -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+
+#### Suno following specific instructions
+ - put out the little fires
+ - celebrate the child
+ - stars keep watch
+ - croc song
+ - the lost ones -- detailed instructions by Carlos Thompson
+
+#### Claude with specific instructions
+ - mis brazos no a mi
+ - when it falls apart
+ - her own place
+ - not a messenger
+ - 夜夜尋龍 (ye ye xun long) -- instructions on genre and narrative elements
+ - 兩種心動 (liang zhong xin dong) -- instructions on genre and narrative elements
+
+#### Claude with a seed
+ - no cartagena square
+ - ask someone with the skill -- mimicking Carlos Thompson's style
+ - static on the radio
+ - too smart for your own good (indie folk) -- final lyrics from a draft by Carlos Thompson
+ - 애매한 선 (blurry line) -- from a draft in English by Carlos Thompson
+ - places to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26); *A Place to Dwell* is ChatGPT's rendering of the same draft
+
+#### Claude, based on source material
+ - elmetto azzurro
+ - white hat (same weight)
+ - too high to say
+ - everyone says yes
+ - ビル・パイ ―雪と薔薇― (bill pi: snow & roses) -- anime-style
+ - the quiet tongue
+ - two bottles of wild turkey
+ - ¡no pasó nada!
+ - vous ?! — ça te dérange ?
+ - not even mine
+ - lucky bastard
+ - alright, soldier
+ - the road to plantation
+ - can you come get me?
+ - demasiado rola
+ - demasiado rola (remix) -- same lyrics, regenerated because the first take sounded too central-Andean (Peru/Ecuador) in the lead vocal accent
+ - after i cross that gate
+ - line of fire
+ - didn't you learn your lesson?
+ - c'est dommage
+ - i needed him to be guilty
+ - the second kind of fool
+ - seven-sixteenths
+ - still not fair
+ - sargento michael pierce
+ - for keaton
+ - crema e giaguaro -- from a reconstruction of the pick-up and maiden flight of the Air Jaguar
+ - 砂の王冠 (suna no ōkan) -- anime theme song, Monukae universe
+ - 四つ目の扉 (yottsume no tobira) -- anime theme song, Monukae universe
+ - cantar di gladiel e mombutu -- Mediterranean Sabir ballad, Monukae universe
+
+#### Grok with specific instructions
+_(none)_
+
+#### Grok with a seed
+ - too smart for your own good (dubstep) -- final lyrics from the same draft by Carlos Thompson
+ - recalibrate the space -- from the same draft by Carlos Thompson as *애매한 선 (blurry line)*
+ - overrated -- from a draft by Carlos Thompson
+
+#### ChatGPT with specific instructions
+ - pan y vino -- acrostic sonnet, on instructions by Carlos Thompson
+ - canto en la memoria -- acrostic sonnet, on instructions by Carlos Thompson
+ - fail out loud -- detailed prompts, mimicking Carlos Thompson's writing style
+ - build it all the way -- detailed prompts, mimicking Carlos Thompson's writing style
+
+#### ChatGPT with a seed
+ - a place to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26); *Places to Dwell* is Claude's rendering of the same draft
+
+#### ChatGPT, based on source material
+ - while the cocoa's warm
+ - where the wall lets go
+ - after zero
+ - the clock and the rain
+ - say wall
+ - full stop
+ - take your time, dad
+ - the years before the ring
+ - an island and a northwest
+ - the letter going north
+ - trois pavillons sur le quai
+ - no seat for transylvania
+ - war by precedent
+ - across the florida line
+ - a king across the ocean
+ - the oath at nashborough
+ - la floride, qu'ils disaient
+ - a navy on paper
+ - savannah still has a harbor
+ - one more river west
+
+#### DeepSeek, based on source material
+ - lines not crossed
+ - shoulders
+ - first train running -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - ceremonia -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - christmas lights and toucan flights -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - deep grey eyes -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - från stockholm till punta espada -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - mörkret i punta espada -- with structural instructions, narrowed themes and tone by Carlos Thompson
+ - the lamp is on -- proposed by DeepSeek to fix the weaknesses of *Overrated*
+
+## Universes
+
+### Thomas' Entourage
+> all source material is 2026
+ - where the water meets me -- from *Lines not crossed* by Carlos Thompson, on Zahra visiting Thomas at Punta Espada (Dec 2026)
+ - keep your hands kind -- from *Lines not crossed* by Carlos Thompson, on Zahra visiting Thomas at Punta Espada (Dec 2026)
+ - dont mistake the bridge for home -- from *Lines not crossed* by Carlos Thompson, on Zahra visiting Thomas at Punta Espada (Dec 2026)
+ - stopped before the edge -- from *Lines not crossed* by Carlos Thompson, on Zahra visiting Thomas at Punta Espada (Dec 2026)
+ - lines not crossed -- from *Lines not crossed* by Carlos Thompson, on Zahra visiting Thomas at Punta Espada (Dec 2026)
+ - mis brazos no a mi -- from *Shoulders* by Carlos Thompson, on Thomas visit to Barcelona on Nov. 2026, #silvia-lai
+ - when it falls apart -- from *Shoulders* by Carlos Thompson, on Thomas visit to Barcelona on Nov. 2026, #camila-alexander
+ - her own place -- from *Shoulders* by Carlos Thompson, on Thomas visit to Barcelona on Nov. 2026, #gabriele-wiater
+ - not a messenger -- from *Shoulders* by Carlos Thompson, on Thomas visit to Utrecht on Nov. 2026, #erika-czajka
+ - shoulders -- from *Shoulders* by Carlos Thompson, on Thomas visit to Barcelona and Utrecht on Nov. 2026
+ - you're a good man, thomas -- in the voice of Claire (London, Nov. 2026, after the events of *Shoulders*), #claire-jones
+ - warm hidden in the cold
+ - stay a little -- from Sylvia's diary entries in *Christmas 2024* by Carlos Thompson (Dec 2024-Jan 2025)
+ - a cabin waiting past the palms -- from Sylvia's diary entries in *Christmas 2024* by Carlos Thompson (Dec 2024-Jan 2025)
+ - learning how to stand here -- from Sylvia's diary entries in *Christmas 2024* by Carlos Thompson (Dec 2024-Jan 2025)
+ - folded in my coat -- from Sylvia's diary entries in *Christmas 2024* by Carlos Thompson (Dec 2024-Jan 2025)
+ - elmetto azzurro -- from *Christmas 2024* and *Full House* by Carlos Thompson
+ - white hat (same weight) -- from *Christmas 2024* and *Full House* by Carlos Thompson
+ - too high to say -- from *Christmas 2024* and *Full House* by Carlos Thompson
+ - everyone says yes -- from *Christmas 2024* and *Full House* by Carlos Thompson
+ - hold still a moment -- from a Stable Diffusion portrait of Sylvia (2024), #sylvia-lai
+ - the unfinished line -- from a Stable Diffusion portrait of Mariain (2025), #mariain-schumer
+ - you are beautiful -- from a Stable Diffusion portrait of Xumi (2025), #xumi
+ - steady as the line -- from a Stable Diffusion portrait of Pilar (2025), #pilar-venegas
+ - first train running -- from the press release and news reports on the Condor inauguration (original story by Carlos Thompson, adapted to voice and tone by ChatGPT)
+ - ceremonia -- from *La cinta no era mía* (Condor inauguration), prose (original story by Carlos Thompson, adapted to voice and tone by ChatGPT)
+ - christmas lights and toucan flights -- from *My Friend Erika* (Vignettes: Vicky) (original story by Carlos Thompson, adapted to voice and tone by ChatGPT), #victoria-ospina
+ - deep grey eyes -- from *My Friend Erika* (Vignettes: Vicky) (original story by Carlos Thompson, adapted to voice and tone by ChatGPT), #victoria-ospina
+ - från stockholm till punta espada -- from *Fallstudie*, narrated by Erika Czajka (original story by Carlos Thompson, adapted to voice and tone by ChatGPT), #erika-czajka
+ - mörkret i punta espada -- from *Fallstudie*, narrated by Erika Czajka (original story by Carlos Thompson, adapted to voice and tone by ChatGPT), #erika-czajka
+ - 애매한 선 (blurry line) -- from a draft in English by Carlos Thompson, #natalia-kyou-park
+ - recalibrate the space -- from the same draft by Carlos Thompson, #natalia-kyou-park
+ - overrated -- from a draft by Carlos Thompson, #aurora-swansen
+ - the lamp is on -- DeepSeek's rework of *Overrated*, to fix its weaknesses, #aurora-swansen
+ - take your time, dad -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen, #aurora-swansen
+ - one hand for the smallest -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen, #aurora-swansen
+ - the years before the ring -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen, #aurora-swansen
+ - close enough to hear him -- from the story *Steven Swansen* by Carlos Thompson, narrated by Aurora Swansen, #aurora-swansen
+ - my, my—what do i mean? -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - the stories we bring in -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - a map of ties -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - crema e giaguaro -- from a reconstruction of the pick-up and maiden flight of the Air Jaguar (*London to Punta*)
+ - places to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26), rendered by Claude
+ - a place to dwell -- the same draft, rendered by ChatGPT
+
+### Ricochets
+ - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
+ - ¡no pasó nada! -- from the novel *Ricochets* by Carlos Thompson, ch6 Flashbacks (Bogotá, 2004-04-22/23)
+ - vous ?! — ça te dérange ? -- from the novel *Ricochets* by Carlos Thompson, ch1 (New York, 2005-06-21)
+ - not even mine -- from the novel *Ricochets* by Carlos Thompson, ch2 (Long Island, 2005-06-25)
+ - lucky bastard -- from the novel *Ricochets* by Carlos Thompson, ch3 Take-offs (Parque de la 93, Bogotá, 2005-06-27)
+ - alright, soldier -- from the novel *Ricochets* by Carlos Thompson, ch4 All Roads (Müller's house above the Bogotá Savanna, 2005-07-01)
+ - the road to plantation -- from the novel *Ricochets* by Carlos Thompson, ch6 Flashbacks (Miami to Plantation, 2004-04-22), Marta's voice through the stages of grief
+ - can you come get me? -- from the novel *Ricochets* by Carlos Thompson, ch8 High Stakes (Bogotá, 2005-07), Lida's voice
+ - demasiado rola -- from the novel *Ricochets* by Carlos Thompson, ch12 Vertrek (Bogotá, est. 2005-08-22), Fabián's voice, in Spanish
+ - after i cross that gate -- from the novel *Ricochets* by Carlos Thompson, ch12 Vertrek (Bogotá, est. 2005-08-22), Lida / Carlson duet
+ - line of fire -- from the novel *Ricochets* by Carlos Thompson, ch13 The Glades (Cali, est. 2005-08-31), Morocho's voice
+ - didn't you learn your lesson? -- from the novel *Ricochets* by Carlos Thompson, ch14 Agent Perez (Miami, est. 2005-09-01), Carlson's interior voice
+ - c'est dommage -- from the novel *Ricochets* by Carlos Thompson, ch14 Agent Perez (Bal Harbour, est. 2005-09-01), Sophie's voice, in French
+ - demasiado rola (remix) -- regeneration of *Demasiado rola*, same lyrics
+ - i needed him to be guilty -- from the novel *Ricochets* by Carlos Thompson, ch15 Game On (Miami Beach, est. 2005-09-02), Perez's voice; he later finds "THEY BIT" in an intercept log
+ - the second kind of fool -- from the novel *Ricochets* by Carlos Thompson, ch16 Morocho (Marseille, est. 2005-09-02/04), Fabián / Sophie duet, French/English code-switching
+ - seven-sixteenths -- from the novel *Ricochets* by Carlos Thompson, ch18 Roots (Moberly, Missouri, est. 2005-09-23/24), Harold Carlson's voice
+ - still not fair -- from the novel *Ricochets* by Carlos Thompson, ch20 Operations (Bal Harbour, est. 2005-09-27/28), Sandra's voice, the second half of the scene
+ - sargento michael pierce -- from the novel *Ricochets* by Carlos Thompson, ch21 Closings (Cali, est. 2005-09-28/29), third person, borrowed ID implied
+ - for keaton -- from the novel *Ricochets* by Carlos Thompson, ch22 The Stand (Brickell, est. 2005-09-29), Gonzalez's voice
+
+### Monukae (African Empire)
+ - 砂の王冠 (suna no ōkan) -- written as an anime theme song
+ - 四つ目の扉 (yottsume no tobira) -- written as an anime theme song
+ - cantar di gladiel e mombutu -- written as a Mediterranean Sabir ballad
+
+### Encounters
+_(none)_
+
+### Other fictions
+ - la historia se corta -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
+ - export snow -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
+ - ビル・パイ ―雪と薔薇― (bill pi: snow & roses) -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
+ - ¿quién soy, en serio? -- from Carlos Thompson's 1990 short story *Se piensa*
+ - while the cocoa's warm -- *Græville* 1 (1992) by Carlos Thompson: Ámila's Friday morning, the cocoa getting cold
+ - where the wall lets go -- *Græville* 2 (1992) by Carlos Thompson: the ghosts, the shadows and the wall
+ - after zero -- *Græville* 3 (1992) by Carlos Thompson: the three before the All and the Nothing, one and zero
+ - the clock and the rain -- *Græville* 4 (1992) by Carlos Thompson: Eneli and Idemó trapped in her room, rain and the clock
+ - say wall -- *Græville* 5 (1992) by Carlos Thompson: the wall as the tower of Babel
+ - full stop -- *Græville* 6 (1992) by Carlos Thompson: "¿Por qué no habría de matarlo?", punto aparte
+ - a king across the ocean -- *British Louisiana*, Part 2 *Loyalist Louisiana* (2003, alternate history) by Carlos Thompson: a loyalist Louisianan answers an American republican
+ - trois pavillons sur le quai -- *British Louisiana*, Part 2 *Loyalist Louisiana* and Part 10 *The 1795 War* (2003, alternate history) by Carlos Thompson: a New Orleans shopkeeper under French, British and Spanish flags, 1761-1797
+ - an island and a northwest -- *British Louisiana*, Part 3 *The United States of America* (2003, alternate history) by Carlos Thompson: the state land claims, the federal Northwest and the island in the Potomac
+ - no seat for transylvania -- *British Louisiana*, Part 5 *Transylvania* (2003, alternate history) by Carlos Thompson: Transylvania refused representation, July 1776
+ - the oath at nashborough -- *British Louisiana*, Part 5 *Transylvania* (2003, alternate history) by Carlos Thompson: the oath of loyalty required at Nashborough
+ - across the florida line -- *British Louisiana*, Part 6 *Troubles in Florida* (2003, alternate history) by Carlos Thompson: an escapee in a free village in Spanish Florida; Las Aguas burned
+ - the letter going north -- *British Louisiana*, Part 6 *Troubles in Florida* (2003, alternate history) by Carlos Thompson: the governor's complaint from Saint Augustine to Louisville, August 1799
+ - war by precedent -- *British Louisiana*, Part 7 *Georgia at War!* (2003, alternate history) by Carlos Thompson: Philadelphia weighs Georgia's declaration of war
+ - la floride, qu'ils disaient -- *British Louisiana* (2003, alternate history) by Carlos Thompson, ca. 1795
+ - a navy on paper -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1800
+ - savannah still has a harbor -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1800
+ - one more river west -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1801
+
+### Biographical and self-reference
+ - static on the radio -- from Carlos Thompson's memoir *A Life in World Events*
+ - the town was gone -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - the jingle before the words -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - a borrowed time -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - bound for guayaquil -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - parked beside the door -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - the bridge before i named it -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - october calls -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+
+### Christmas Carols
+ - celebrate the child -- on Santa, the Wise Men, and Befana
+ - stars keep watch -- Spanish style carol on little shephards into English
+ - o come -- From *Novena de Aguinaldos*
+ - dwell in us, make out hearts a cradle -- From *Novena de Aguinaldos*, using Claude translation of *Oración para todos los días*
+ - come to our souls -- from the O Antiphons
+ - ero cras -- the O Antiphons with an added call
+ - mary, prepare us -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Mary
+ - joseph, bring us close to jesus -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Joseph
+ - by the grace of your holy -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Jesus
+
+### Other sources
+ - cada voz cuenta igual -- on a WhatsApp message Carlos Thompson sent into a group
+ - routes out space -- a document by Claude on analizing album convers for Entourage songbook, section on Stories and Arcs
+ - torn out spaces & blank scraps -- a document by Claude on analizing album convers for Entourage songbook, section on Patterns
+ - ask someone with the skill -- on a 2026 Quora post by Carlos Thompson
+ - kasha call, call of lore -- a sound fragment of a theatrical representation of the Yonna dance
+ - no te pido una respuesta -- from part of Carlos Thompson's blog entry *Inclusivismos y fundamentalismos* (2019-11)
+ - the quiet tongue -- from Carlos Thompson's blog entry *Pensamientos claustrofóbicos sobre un futuro incierto* (2016-05)
+ - reverent resolution -- a melodic sample of Carlos Thompson's own voice
+ - chopped call-and-response, viola and guitar call -- recordings of Carlos Thompson humming
+ - almost home -- a list of song titles
+ - expert at staying right here -- a ChatGPT summary of *Too Smart for Your Own Good*
+ - a witness carried -- a ChatGPT summary of the lives of a list of modern Christian martyrs
+ - espectador de mi propia vida -- a 1996 text by Carlos Thompson
+ - a perfect bad plan, launch that bathtub -- a 2026 Threads post by Carlos Thompson
+ - make a harbor in your room & a borrowed beat -- a prompt written for Gemini Notebook about genre purism
+
+### Independent
+ - dreaming is cheap, urban signal -- on dreaming on multimodal train systems and metro lines
+ - lifes what happens, lifes what occur -- extrapolating an uplifting, comforting message out of vignettes of own life
+ - put out the little fires -- inspired by the lives of Thomas García (Thomas' Entourage) and Carlos Thompson
+ - no cartagena square -- on the siege of Cartagena de Indias, 1741
+ - 夜夜尋龍 (ye ye xun long) -- narrative elements given by instructions
+ - 兩種心動 (liang zhong xin dong) -- narrative elements given by instructions
+ - 三個夏夜 (san ge xia ye) -- adaptation of *tres noches de verano*
+ - too smart for your own good -- from a draft by Carlos Thompson (two takes: Claude for indie folk, Grok for dubstep)
+ - pan y vino, canto en la memoria -- acrostic sonnets by ChatGPT on instructions by Carlos Thompson
+ - fail out loud, build it all the way -- detailed prompts by Carlos Thompson, in his style
+ - croc song -- written by Suno following instructions by Carlos Thompson
+ - the lost ones -- written by Suno following detailed instructions by Carlos Thompson
+
+## To be explained
