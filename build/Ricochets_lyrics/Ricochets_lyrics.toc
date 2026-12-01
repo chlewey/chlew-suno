@@ -55,7 +55,7 @@
 \contentsline {section}{Lucky Bastard}{61}{}%
 \contentsline {section}{Alright, Soldier}{62}{}%
 \contentsline {section}{Can You Come Get Me?}{63}{}%
-\contentsline {chapter}{\chapternumberline {6}Fragments II: August and September 2005}{65}{}%
+\contentsline {chapter}{\chapternumberline {6}Fragments II: August 2005}{65}{}%
 \contentsline {section}{Hold Your Breath}{66}{}%
 \contentsline {section}{Fragments at La Dorada}{67}{}%
 \contentsline {section}{One Year No Call}{69}{}%
@@ -68,13 +68,20 @@
 \contentsline {section}{After I Cross That Gate}{76}{}%
 \contentsline {section}{Line of Fire}{77}{}%
 \contentsline {section}{Florida Wire}{78}{}%
-\contentsline {section}{Didn't You Learn Your Lesson?}{79}{}%
-\contentsline {section}{C'est dommage}{80}{}%
-\contentsline {section}{Swim Pool Submit}{81}{}%
-\contentsline {section}{Tiny Suits}{82}{}%
-\contentsline {section}{Keep Your Eyes Open}{83}{}%
-\contentsline {section}{Wrong Enough}{84}{}%
-\contentsline {chapter}{\chapternumberline {7}Inspired}{85}{}%
-\contentsline {section}{El corrido de Carlson}{86}{}%
-\contentsline {section}{Two Faces in the Ledger}{87}{}%
-\contentsline {section}{Two Women One Case}{88}{}%
+\contentsline {chapter}{\chapternumberline {7}Fragments III: September 2005}{79}{}%
+\contentsline {section}{Didn't You Learn Your Lesson?}{80}{}%
+\contentsline {section}{C'est dommage}{81}{}%
+\contentsline {section}{I Needed Him to Be Guilty}{82}{}%
+\contentsline {section}{Swim Pool Submit}{83}{}%
+\contentsline {section}{Tiny Suits}{84}{}%
+\contentsline {section}{The Second Kind of Fool}{85}{}%
+\contentsline {section}{Seven-Sixteenths}{86}{}%
+\contentsline {section}{Keep Your Eyes Open}{87}{}%
+\contentsline {section}{Wrong Enough}{88}{}%
+\contentsline {section}{Still Not Fair}{89}{}%
+\contentsline {section}{Sargento Michael Pierce}{90}{}%
+\contentsline {section}{For Keaton}{91}{}%
+\contentsline {chapter}{\chapternumberline {8}Inspired}{93}{}%
+\contentsline {section}{El corrido de Carlson}{94}{}%
+\contentsline {section}{Two Faces in the Ledger}{95}{}%
+\contentsline {section}{Two Women One Case}{96}{}%

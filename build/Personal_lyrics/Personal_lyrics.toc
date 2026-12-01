@@ -71,7 +71,8 @@
 \contentsline {section}{Let You Sit With Me}{76}{}%
 \contentsline {section}{The Quiet Tongue}{77}{}%
 \contentsline {section}{Too Smart for Your Own Good}{78}{}%
-\contentsline {chapter}{\chapternumberline {5}Extra stuff}{79}{}%
-\contentsline {section}{Writing Ain't Easy}{80}{}%
-\contentsline {section}{Weather and Memory}{81}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{83}{}%
+\contentsline {section}{Espectador de mi propia vida}{79}{}%
+\contentsline {chapter}{\chapternumberline {5}Extra stuff}{81}{}%
+\contentsline {section}{Writing Ain't Easy}{82}{}%
+\contentsline {section}{Weather and Memory}{83}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{85}{}%

@@ -279,10 +279,10 @@ _(none)_
  - across the florida line -- *British Louisiana*, Part 6 *Troubles in Florida* (2003, alternate history) by Carlos Thompson: an escapee in a free village in Spanish Florida; Las Aguas burned
  - the letter going north -- *British Louisiana*, Part 6 *Troubles in Florida* (2003, alternate history) by Carlos Thompson: the governor's complaint from Saint Augustine to Louisville, August 1799
  - war by precedent -- *British Louisiana*, Part 7 *Georgia at War!* (2003, alternate history) by Carlos Thompson: Philadelphia weighs Georgia's declaration of war
- - la floride, qu'ils disaient -- *British Louisiana* (2003, alternate history) by Carlos Thompson, ca. 1795
- - a navy on paper -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1800
- - savannah still has a harbor -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1800
- - one more river west -- *British Louisiana* (2003, alternate history) by Carlos Thompson, 1801
+ - la floride, qu'ils disaient -- *British Louisiana*, Part 4 *The Fall of the French Monarchy*, Part 9 *Santo Domingo* and Part 10 *The 1795 War* (2003, alternate history) by Carlos Thompson: letters between two women, near Baton Rouge and in Saint-Domingue, ca. 1795-1799
+ - a navy on paper -- *British Louisiana*, Part 8 *The 1800 Spanish American War* (2003, alternate history) by Carlos Thompson: no federal navy, a Newport privateer after Savannah falls, 1800
+ - savannah still has a harbor -- *British Louisiana*, Part 8 *The 1800 Spanish American War* (2003, alternate history) by Carlos Thompson: Savannah surrenders in April 1800 and holds against the July counterattack
+ - one more river west -- *British Louisiana*, Part 5 *Transylvania* (2003, alternate history) by Carlos Thompson: Boone sides with the Crown and moves west to Missouri, 1801
 
 ### Biographical and self-reference
  - static on the radio -- from Carlos Thompson's memoir *A Life in World Events*
