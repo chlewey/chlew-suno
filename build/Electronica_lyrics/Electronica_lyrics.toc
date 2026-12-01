@@ -214,53 +214,56 @@
 \contentsline {section}{Torn-Out Spaces}{224}{}%
 \contentsline {section}{Cada voz cuenta igual}{225}{}%
 \contentsline {section}{Too Smart for Your Own Good}{226}{}%
-\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{227}{}%
-\contentsline {section}{Fantasma de quien no es}{228}{}%
-\contentsline {section}{Across-Ticks}{229}{}%
-\contentsline {section}{Carried Away}{230}{}%
-\contentsline {section}{Deserve}{232}{}%
-\contentsline {section}{Crave Stimuli (rave)}{233}{}%
-\contentsline {section}{Frisson}{234}{}%
-\contentsline {section}{Keep On Rolling}{235}{}%
-\contentsline {section}{Roule encore}{236}{}%
-\contentsline {section}{Loose (rave)}{237}{}%
-\contentsline {section}{Soundwall}{238}{}%
-\contentsline {section}{Never Fall}{239}{}%
-\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{241}{}%
-\contentsline {section}{Ninety-Six Static}{242}{}%
-\contentsline {section}{Vaina en Græville}{243}{}%
-\contentsline {section}{Pálpitos prohibidos}{244}{}%
-\contentsline {section}{Cabeza Perdida}{245}{}%
-\contentsline {section}{Cuatro Maneras}{246}{}%
-\contentsline {section}{Purple Lace Stance}{247}{}%
-\contentsline {section}{Soap Line Logic}{248}{}%
-\contentsline {section}{Vida simple}{249}{}%
-\contentsline {section}{Living Fantasies (electronic)}{250}{}%
-\contentsline {section}{The Wrong Map}{251}{}%
-\contentsline {section}{The Fault in Your Character (EBD)}{252}{}%
-\contentsline {section}{Mundos internos}{253}{}%
-\contentsline {section}{Inner Space}{254}{}%
-\contentsline {section}{The Unreached Crush}{255}{}%
-\contentsline {section}{Vueltas y vueltas}{256}{}%
-\contentsline {section}{Iron Pulse}{257}{}%
-\contentsline {section}{Static Lullaby}{258}{}%
-\contentsline {section}{Celebrate the Child}{259}{}%
-\contentsline {section}{Bound for Guayaquil}{260}{}%
-\contentsline {section}{Hold Still A Moment}{261}{}%
-\contentsline {part}{\partnumberline {VI}Street Corner Riot}{263}{}%
-\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{267}{}%
-\contentsline {section}{Je hais ma haine}{268}{}%
-\contentsline {section}{Dig}{269}{}%
-\contentsline {section}{Peccato bello}{270}{}%
-\contentsline {section}{Comfort Zones}{271}{}%
-\contentsline {section}{Kein Feuer}{272}{}%
-\contentsline {section}{Street Corner Zambomba}{273}{}%
-\contentsline {section}{Pacificate}{274}{}%
-\contentsline {section}{Jadhibiat Diana Alkhasa}{275}{}%
-\contentsline {section}{Ik schreef mijn naam in}{276}{}%
-\contentsline {section}{Liis Talveuks}{277}{}%
-\contentsline {section}{Тепло без якоря}{278}{}%
-\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{279}{}%
+\contentsline {section}{Espectador de mi propia vida}{227}{}%
+\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{229}{}%
+\contentsline {section}{Fantasma de quien no es}{230}{}%
+\contentsline {section}{Across-Ticks}{231}{}%
+\contentsline {section}{Carried Away}{232}{}%
+\contentsline {section}{Deserve}{234}{}%
+\contentsline {section}{Crave Stimuli (rave)}{235}{}%
+\contentsline {section}{Frisson}{236}{}%
+\contentsline {section}{Keep On Rolling}{237}{}%
+\contentsline {section}{Roule encore}{238}{}%
+\contentsline {section}{Loose (rave)}{239}{}%
+\contentsline {section}{Soundwall}{240}{}%
+\contentsline {section}{Never Fall}{241}{}%
+\contentsline {section}{The Lamp Is On}{242}{}%
+\contentsline {section}{Chopped Call-and-Response}{243}{}%
+\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{245}{}%
+\contentsline {section}{Ninety-Six Static}{246}{}%
+\contentsline {section}{Vaina en Græville}{247}{}%
+\contentsline {section}{Pálpitos prohibidos}{248}{}%
+\contentsline {section}{Cabeza Perdida}{249}{}%
+\contentsline {section}{Cuatro Maneras}{250}{}%
+\contentsline {section}{Purple Lace Stance}{251}{}%
+\contentsline {section}{Soap Line Logic}{252}{}%
+\contentsline {section}{Vida simple}{253}{}%
+\contentsline {section}{Living Fantasies (electronic)}{254}{}%
+\contentsline {section}{The Wrong Map}{255}{}%
+\contentsline {section}{The Fault in Your Character (EBD)}{256}{}%
+\contentsline {section}{Mundos internos}{257}{}%
+\contentsline {section}{Inner Space}{258}{}%
+\contentsline {section}{The Unreached Crush}{259}{}%
+\contentsline {section}{Vueltas y vueltas}{260}{}%
+\contentsline {section}{Iron Pulse}{261}{}%
+\contentsline {section}{Static Lullaby}{262}{}%
+\contentsline {section}{Celebrate the Child}{263}{}%
+\contentsline {section}{Bound for Guayaquil}{264}{}%
+\contentsline {section}{Hold Still A Moment}{265}{}%
+\contentsline {part}{\partnumberline {VI}Street Corner Riot}{267}{}%
+\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{271}{}%
+\contentsline {section}{Je hais ma haine}{272}{}%
+\contentsline {section}{Dig}{273}{}%
+\contentsline {section}{Peccato bello}{274}{}%
+\contentsline {section}{Comfort Zones}{275}{}%
+\contentsline {section}{Kein Feuer}{276}{}%
+\contentsline {section}{Street Corner Zambomba}{277}{}%
+\contentsline {section}{Pacificate}{278}{}%
+\contentsline {section}{Jadhibiat Diana Alkhasa}{279}{}%
+\contentsline {section}{Ik schreef mijn naam in}{280}{}%
+\contentsline {section}{Liis Talveuks}{281}{}%
+\contentsline {section}{Тепло без якоря}{282}{}%
+\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{283}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -271,7 +274,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{280}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{284}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -282,15 +285,15 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{Xumi}{281}{}%
-\contentsline {section}{Tres Ciutats, Una Veu}{282}{}%
-\contentsline {section}{dij Schdzjarvk}{283}{}%
-\contentsline {section}{Doopi-Do-Doos}{284}{}%
-\contentsline {section}{Anama'inreesü tüa}{285}{}%
-\contentsline {section}{Kijana Msomi (short)}{286}{}%
-\contentsline {section}{Kelidi Degar}{287}{}%
-\contentsline {section}{Binwe, Jan-Alan}{288}{}%
-\contentsline {section}{Iníon an fhoghlaí mhara}{289}{}%
-\contentsline {section}{En upersonlig skjebne}{290}{}%
-\contentsline {section}{Αοιδό δε θα ʼχεις}{291}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{293}{}%
+\contentsline {section}{Xumi}{285}{}%
+\contentsline {section}{Tres Ciutats, Una Veu}{286}{}%
+\contentsline {section}{dij Schdzjarvk}{287}{}%
+\contentsline {section}{Doopi-Do-Doos}{288}{}%
+\contentsline {section}{Anama'inreesü tüa}{289}{}%
+\contentsline {section}{Kijana Msomi (short)}{290}{}%
+\contentsline {section}{Kelidi Degar}{291}{}%
+\contentsline {section}{Binwe, Jan-Alan}{292}{}%
+\contentsline {section}{Iníon an fhoghlaí mhara}{293}{}%
+\contentsline {section}{En upersonlig skjebne}{294}{}%
+\contentsline {section}{Αοιδό δε θα ʼχεις}{295}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{297}{}%

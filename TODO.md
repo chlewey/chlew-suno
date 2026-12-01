@@ -14,7 +14,7 @@ Some songs have an empty `notes` block, or notes that are generic filler about t
 
 ## Verify the LLM credited in each song
 
-The LLM named as lyricist or adapter (Claude, ChatGPT, Grok, Gemini, DeepSeek, Suno) was often recalled from memory, particularly for the early songs. Check it against the surviving records (chat histories, prompts, Suno pages and dates) and correct the notes and `.txt/dna.md` where they disagree. Open cases: *Mobisarna* and the three Ilva and Khamid songs (*Nyckelharpa under asfalt*, *Ökenskor av salt*, *Vinterfrostleende*).
+The LLM named as lyricist or adapter (Claude, ChatGPT, Grok, Gemini, DeepSeek, Suno) was often recalled from memory, particularly for the early songs. Check it against the surviving records (chat histories, prompts, Suno pages and dates) and correct the notes and `lyric_drafts/dna.md` where they disagree. Open cases: *Mobisarna* and the three Ilva and Khamid songs (*Nyckelharpa under asfalt*, *Ökenskor av salt*, *Vinterfrostleende*).
 
 ## Complete the Ricochets vignettes
 

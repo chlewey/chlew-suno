@@ -32,11 +32,19 @@ An overhead photograph of a case file spread open across a metal desk, its topmo
 
 > Note: Made for the former single album *Fragments and Summaries*; after the split it stays with the first volume (the slug keeps the original name).
 
-## Fragments II: August and September 2005
+## Fragments II: August 2005
 
 `covers/ricochets/fragments-and-summaries-ii`
 
+> Note: Made for *Fragments II: August and September 2005*; after the split by month it stays with August.
+
 An overhead photograph of a second case file spread open across a scratched metal desk at night, its topmost page stamped diagonally in faded red ink with the word "SUMMARY II." Among the scattered papers lie a folded newspaper open at a half-finished crossword with a line of handwriting in the margin, a clear evidence bag holding a passport and a silver flip phone, a hangar boarding pass for a small private plane, and a creased map of Everglades canals marked in pencil. A single cool desk lamp lights the papers from one side, the rest of the desk falling into blue-gray shadow; a faint tarmac-blue cast on the map. Photorealistic evidentiary still life, shallow depth of field, condensed dossier / highlight-reel mood. Small red-stamped title "SUMMARY II" visible in the top corner. Square 1:1 aspect ratio.
+
+## Fragments III: September 2005
+
+`covers/ricochets/fragments-and-summaries-iii`
+
+An overhead photograph of a third case file spread open across a scratched metal desk before dawn, its topmost page stamped diagonally in faded red ink with the word "SUMMARY III." Among the scattered papers lie a worn box-end wrench with a smear of tractor grease, a hotel room key on a brass tag beside a few grains of beach sand, a laminated military base pass turned face-down, and a folded arrest warrant held by a paper clip. A gray pre-dawn light from one side mixes with the last of a cool desk lamp; the wrench and the brass catch a little warmth, the rest falls into blue-gray shadow. Photorealistic evidentiary still life, shallow depth of field, condensed dossier / highlight-reel mood. Small red-stamped title "SUMMARY III" visible in the top corner. Square 1:1 aspect ratio.
 
 ## Inspired
 
