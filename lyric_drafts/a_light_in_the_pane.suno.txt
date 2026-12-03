@@ -1,0 +1,69 @@
+A Light in the Pane
+Answer to: the song of the elf, the demon, the fay and the hermit (see a_quest_a_thrill.rock_opera.suno.txt), Carlos Thompson; companion to company_or_guide.suno.txt (the elf), stay_past_dawn.suno.txt (the demon) and talk_for_talks_sake.suno.txt (the fay)
+Voice: the hermit pixie, first person, speaking to the adventurer
+Theme: she heals and shelters him and fears that one day he will not need her anymore and leave for good; the better she mends him, the sooner he goes; she wonders whether that would be good for her, a life of her own, then whether she would still be herself without him; meanwhile she keeps waiting
+Form: V1-V2-C-V3-V4-C-Br-FV, same plan as the other three answers; short iambic tetrameter couplets, plain and domestic, like a lullaby; a six-line chorus whose last couplet is the waiting
+Style: gentle folk lullaby waltz in 3/4, soft breathy female voice, small and close, almost whispered in the verses; music box and celesta, fingerpicked nylon guitar, a warm cello under the chorus, a crackling hearth and a ticking clock as texture; the bridge adds a lone flute; the final verse returns to voice and music box; 84 BPM waltz, F major, ending on the IV chord, not home
+
+[Intro]
+[music box, a fire crackling, a clock ticking]
+
+[Verse 1]
+I keep the kettle, keep the thread,
+I keep the moss upon the bed,
+I check the path, I check the latch,
+I keep a candle and a match.
+
+[Verse 2]
+You come in limping, come in late,
+with river water, fay-talk, fate;
+I wash the bruises, mend the tear,
+and never ask you why or where.
+
+[Chorus]
+One day you'll mend and not come home,
+one day you'll find you walk alone
+and do not need a door, a bed,
+a quiet hand upon your head.
+Till then the light is in the pane,
+till then I wait, and wait again.
+
+[Verse 3]
+The better that I bind each sore,
+the less you'll need my little door;
+I mend you well, I mend you strong,
+I mend you right out of my song.
+
+[Verse 4]
+And maybe that's a mercy too,
+a winter not spent waiting through,
+my own two hands for my own seeds,
+a garden for my own small needs.
+
+[Chorus]
+One day you'll mend and not come home,
+one day you'll find you walk alone
+and do not need a door, a bed,
+a quiet hand upon your head.
+Till then the light is in the pane,
+till then I wait, and wait again.
+
+[Bridge]
+[lone flute joins]
+But who would check the path for you,
+and keep the candle burning through?
+And who am I, if not the one
+who waits for you when day is done?
+
+[Final Verse]
+[voice and music box]
+So go, or stay, or come back worn,
+I'll tend the moss, I'll trim the thorn;
+the kettle's warm, the latch is light,
+and I'll be waiting one more night.
+
+[Outro]
+[humming the chorus melody]
+Till then the light is in the pane...
+[the clock ticks on, the music box winds down]
+[End]

@@ -226,7 +226,7 @@ _(none)_
  - my, my—what do i mean? -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
  - the stories we bring in -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
  - a map of ties -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
- - crema e giaguaro -- from a reconstruction of the pick-up and maiden flight of the Air Jaguar (*London to Punta*)
+ - crema e giaguaro -- from a reconstruction of the pick-up and maiden flight of the Air Jaguar (*London to Punta*), Sylvia Lai's voice
  - places to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26), rendered by Claude
  - a place to dwell -- the same draft, rendered by ChatGPT
 
@@ -335,5 +335,29 @@ _(none)_
  - fail out loud, build it all the way -- detailed prompts by Carlos Thompson, in his style
  - croc song -- written by Suno following instructions by Carlos Thompson
  - the lost ones -- written by Suno following detailed instructions by Carlos Thompson
+
+## In progress (temporary notes)
+
+Drafts in `lyric_drafts/` not yet rendered or fetched; move each entry to its section above once the song is on Suno.
+
+### Fortuna
+Written by ChatGPT.  
+ - el camino de san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno (`.suno.tex`)
+ - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
+ - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
+ - where the mona-mona ran -- the Interior Lowlands and the decline of the mona-mona, an old rider looking back; narrative folk rock
+
+### The elf, the demon, the fay and the hermit
+Source song by Carlos Thompson; title, date and whether it has been rendered still to confirm.
+ - a quest, a thrill (rock opera) -- Claude, rock-opera restructuring of the source song: overture, one act per creature with a short reply in her voice, finale in counterpoint
+ - company or guide -- Claude, the elf's answer: companion or only a guide, while he seeks the demon (fate) or the hermit (the safe home); Celtic ballad in common meter
+ - stay past dawn -- Claude, the demon's answer: drawn to her strangeness with a safe harbor behind him; is his surrender genuine or a performance; swamp noir
+ - talk for talk's sake -- Claude, the fay's answer: company without possession, fear that he collects crushes rather than friends; gypsy jazz
+ - a light in the pane -- Claude, the hermit pixie's answer: the better she mends him the sooner he leaves for good; maybe good for her; meanwhile she waits; lullaby waltz
+
+### A sunset from a warm day
+Source poem by Carlos Thompson (four stanzas of three variations and a turn); date still to confirm.
+ - a sunset from a warm day (delta blues) -- Claude, AAB blues verses, two new verses (the river, the lamp in the window), ends on the V chord
+ - a sunset from a warm day (trance) -- Claude, rapped builds from stanzas 2-3, the first stanza as the melodic drop hook, stanza 4 as the breathing breakdown
 
 ## To be explained

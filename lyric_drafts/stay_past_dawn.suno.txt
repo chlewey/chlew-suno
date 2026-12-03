@@ -1,0 +1,73 @@
+Stay Past Dawn
+Answer to: the song of the elf, the demon, the fay and the hermit (see a_quest_a_thrill.rock_opera.suno.txt), Carlos Thompson; companion to company_or_guide.suno.txt (the elf's answer)
+Voice: the demon in the river, first person, speaking to the adventurer
+Theme: she wonders whether he cares for her or is only drawn to her strangeness while the hermit pixie's safe harbor waits behind him, and whether his surrender ("my vulnerable self surrendering to her will") is genuine or a performance; in the bridge she turns the doubt on herself; she sets him a test (stay past dawn) and the song ends before the answer
+Form: V1-V2-C-V3-V4-C-Br-FV, same plan as the elf's answer, but long, loose lines in rhymed couplets instead of ballad meter
+Style: swamp noir, dark slow blues with trip-hop drums, low smoky female alto, close and teasing, wary underneath; tremolo electric guitar, upright bass, brushed snare over a heavy slow beat, muted trumpet answering the chorus; swamp at night as texture: crickets, frogs, slow water; the bridge drops to voice and bass; 68 BPM, C minor, ends on a held note without resolution
+
+[Intro]
+[crickets, slow water, tremolo guitar]
+
+[Verse 1]
+You come down to the river when the fireflies go dim,
+you kneel at the black water like you're begging it to swim,
+you say you've never felt this, you say you've lost your will,
+and I almost believe you, love, I almost do, until...
+
+[Verse 2]
+until I see your boots are dry, your lantern still alight,
+a trail of little pebbles so you find your way tonight,
+and back beyond the willows, where the hermit keeps her fire,
+a blanket and a bandage wait for when you tire.
+
+[Chorus]
+Do you want me, or the danger?
+Do you want me, or the dark?
+Am I a woman to you, stranger,
+or a fang, a thrill, a mark?
+You call it falling, call it surrender,
+but you fall with a net below;
+if your trembling's real, if your heart's that tender,
+stay past dawn, and then I'll know.
+
+[Verse 3]
+You tremble when I touch you, and you tremble right on cue,
+you tell me I could ruin you, like that's a gift from you,
+you lay your throat beside my teeth and close your eyes so sweet;
+I've seen a hundred heroes kneel and never lose their feet.
+
+[Verse 4]
+They come to see the river girl, the fangs, the fever eyes,
+they carry home a story and they keep it like a prize;
+I'm the swamp you brag about, the dare you can't refuse,
+the strangest thing you ever touched, the safest thing to lose.
+
+[Chorus]
+Do you want me, or the danger?
+Do you want me, or the dark?
+Am I a woman to you, stranger,
+or a fang, a thrill, a mark?
+You call it falling, call it surrender,
+but you fall with a net below;
+if your trembling's real, if your heart's that tender,
+stay past dawn, and then I'll know.
+
+[Bridge]
+[voice and upright bass only]
+And what if it's real?
+What if the shaking is you?
+What if I'm the one performing,
+cold, because it's easier to do?
+Little fangs, little fangs,
+I bite before I'm bitten...
+
+[Final Verse]
+[full band, slow, then falling away]
+So come down to the river, but leave the lantern there,
+let the hermit's fire burn out, and tell nobody where;
+and if you're still here when the morning finds the reeds,
+I'll tell you what I really am, and maybe what I need.
+
+[Outro]
+[crickets, one held note]
+[End]

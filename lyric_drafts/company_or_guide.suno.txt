@@ -1,0 +1,71 @@
+Company or Guide
+Answer to: the song of the elf, the demon, the fay and the hermit (see a_quest_a_thrill.rock_opera.suno.txt), Carlos Thompson
+Voice: the elf of the forest, first person, speaking to her fellow explorer
+Theme: she weighs staying with him against feeling used: what he seeks is not her company but either the uncertain fate (the demon in the river) or the safe home (the hermit pixie); the dilemma stays open
+Form: five ballad quatrains in common meter (8-6-8-6, rhyme xaxa) plus an eight-line refrain in the same meter; the bridge breaks the meter on purpose; V1-V2-C-V3-V4-C-Br-FV
+Style: celtic folk ballad, intimate female vocal, clear and slightly breathy, fingerpicked acoustic guitar and harp, a low fiddle answering the voice, soft frame drum entering on the first chorus, strings swelling on the second; the bridge thins to harp alone; final verse almost a cappella; 72 BPM, D minor, ends on an open fifth
+
+[Intro]
+[harp alone, forest birds]
+
+[Verse 1]
+I led you out beyond the gate
+and through the silver fern,
+I taught your feet to trust the dark
+and every bend to turn.
+
+[Verse 2]
+You called me pure, you called me brave,
+you called me by my name,
+but when the river sang to you
+you never looked the same.
+
+[Chorus]
+So tell me, am I company,
+or only someone's guide?
+Do you walk with me for my sake,
+or for the other side?
+My eyes are pink with morning light,
+not with the fire you chase;
+I'll walk with you to any end,
+but I won't be a place.
+
+[Verse 3]
+You stand at night beside the swamp
+where little fangs gleam white;
+you do not want her, just the fall,
+the road without a light.
+
+[Verse 4]
+And then you limp back to the glen
+where small hands bind your skin;
+you do not want her, just the hearth,
+a door to let you in.
+
+[Chorus]
+So tell me, am I company,
+or only someone's guide?
+Do you walk with me for my sake,
+or for the other side?
+My eyes are pink with morning light,
+not with the fire you chase;
+I'll walk with you to any end,
+but I won't be a place.
+
+[Bridge]
+[harp alone, half-spoken]
+I am not the fall,
+I am not the door,
+I'm the road you never notice,
+and I want to be more.
+And still, and still,
+if you said "one more hill"...
+
+[Final Verse]
+[almost a cappella]
+So here's my hand, the path is clear
+as far as I can see;
+I'll take one step, then wait for you
+to take one step for me.
+
+[End]
