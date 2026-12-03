@@ -341,11 +341,17 @@ _(none)_
 Drafts in `lyric_drafts/` not yet rendered or fetched; move each entry to its section above once the song is on Suno.
 
 ### Fortuna
-Written by ChatGPT.  
+Written by ChatGPT, based on a worldbuilding idea by Carlos Thompson, co-developed by Carlos Thompson and Claude.  
  - el camino de san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno (`.suno.tex`)
  - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
  - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
  - where the mona-mona ran -- the Interior Lowlands and the decline of the mona-mona, an old rider looking back; narrative folk rock
+ - stars above the foam -- a night crossing during the first Polynesian settlement of the island; a young navigator on watch beside their sister at the steering oar; Polynesian-inspired folk ballad
+ - tres voces en la montaña -- three households on the volcanic ring (Polynesian, Afro-Fortunese maroon and Spanish farming communities); three Spanish leads; acoustic choral folk
+ - treinta y un reinos -- the founding assembly of the Fortunese Confederation (1773) and Mandalay declared a free port; clerk, delegates and ensemble; theatrical chamber pop
+ - le vin de moro -- a Momomeno family's moro harvest in the Yoloba highlands; French lead with the grandmother's voice; acoustic chanson in 3/4
+ - the harbour changed its flag -- New Rotterdam from German rule through the British, Japanese, British again and American administrations to independence in 1953; a dockworker and three generations of his family; narrative rock
+ - die hawe ka verander van vlag -- Fortunan Dutch version of *The Harbour Changed Its Flag*, same story and arrangement
 
 ### The elf, the demon, the fay and the hermit
 Source song by Carlos Thompson; title, date and whether it has been rendered still to confirm.
