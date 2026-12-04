@@ -341,11 +341,17 @@ _(none)_
 Drafts in `lyric_drafts/` not yet rendered or fetched; move each entry to its section above once the song is on Suno.
 
 ### Fortuna
-Written by ChatGPT.  
+Written by ChatGPT, based on a worldbuilding idea by Carlos Thompson, co-developed by Carlos Thompson and Claude.  
  - el camino de san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno (`.suno.tex`)
  - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
  - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
  - where the mona-mona ran -- the Interior Lowlands and the decline of the mona-mona, an old rider looking back; narrative folk rock
+ - stars above the foam -- a night crossing during the first Polynesian settlement of the island; a young navigator on watch beside their sister at the steering oar; Polynesian-inspired folk ballad
+ - tres voces en la montaña -- three households on the volcanic ring (Polynesian, Afro-Fortunese maroon and Spanish farming communities); three Spanish leads; acoustic choral folk
+ - treinta y un reinos -- the founding assembly of the Fortunese Confederation (1773) and Mandalay declared a free port; clerk, delegates and ensemble; theatrical chamber pop
+ - le vin de moro -- a Momomeno family's moro harvest in the Yoloba highlands; French lead with the grandmother's voice; acoustic chanson in 3/4
+ - the harbour changed its flag -- New Rotterdam from German rule through the British, Japanese, British again and American administrations to independence in 1953; a dockworker and three generations of his family; narrative rock
+ - die hawe ka verander van vlag -- Fortunan Dutch version of *The Harbour Changed Its Flag*, same story and arrangement
 
 ### The elf, the demon, the fay and the hermit
 Source song by Carlos Thompson; title, date and whether it has been rendered still to confirm.
@@ -359,5 +365,30 @@ Source song by Carlos Thompson; title, date and whether it has been rendered sti
 Source poem by Carlos Thompson (four stanzas of three variations and a turn); date still to confirm.
  - a sunset from a warm day (delta blues) -- Claude, AAB blues verses, two new verses (the river, the lamp in the window), ends on the V chord
  - a sunset from a warm day (trance) -- Claude, rapped builds from stanzas 2-3, the first stanza as the melodic drop hook, stanza 4 as the breathing breakdown
+
+### Short stories by Carlos Thompson (1989-1994)
+Lyrics by ChatGPT, based on short stories by Carlos Thompson.
+ - interrumpimos el boletín -- from *Noticias*, part three of *La historia de Bill Pi* (1989); a spoken newsreader and a sung ensemble; radio noir with a bolero pulse
+ - dieciséis megas -- from *L'comp* (1990); Laura and the computer; synth-pop duet
+ - aire prestado -- from *Selenita* (1990?); Rodríguez, a Moon-born traveler; trip-hop
+ - cincuenta metros de sol -- from *En Punta* (1991?); the young restaurant worker; Caribbean funk
+ - en julio salimos -- from *Atrapados* (1991); Krolen and an ensemble, Swedish, English and Spanish; multilingual chamber rock
+ - tres minutos -- from *Contra el León* (1991?); Sergeant Scott; noir jazz
+ - la maleta sin hacer -- from *En un verano* (1992); the two travelers in the car; nocturnal pop ballad
+ - el manantial -- from *Heidi* (1994); Eliana from her diary's fables and the narrator from his own diary; chamber-pop duet
+
+### Cisalpinia-Pedania (alternate history)
+Lyrics by ChatGPT, based on *Crónica del Reino de Cisalpinia-Pedania y el Mundo Alterno*, written by Claude from a conversation between Carlos Thompson and ChatGPT. An Italy of several states and languages: Savoy with Milan, the Venetian Republic with Dalmatia, a Rome where the Pope still rules beside an elected chamber, Naples and Palermo.
+ - tre italie sul biglietto -- a traveler crossing the Italies by train and ferry; Italian chamber pop
+ - la nave parte domani -- the traveler and local voices in Milanese, Piedmontese, Venetian, Roman (three voices a cappella), Neapolitan and Sicilian; Italian chamber pop
+ - doe firme -- a Piedmontese apprentice copying old treaties in a Turin archive (Utrecht, Vienna, the Savoy crown keeping Lombardy); Piedmontese
+ - el giornal de sera -- a Milanese typesetter on the night shift in 1931; Milanese
+ - tre casse par la dalmazia -- a Venetian dock clerk, his grandfather's union of 1797 and his family's Great War; Venetian
+ - de duabus cameris -- a Roman parent petitions the two chambers to repair a schoolchildren's bridge; ecclesiastical Latin with one spoken line in Italian
+ - turnano 'e nave -- a Naples dockworker after the Great War waits for his brother's ship from Tripoli; Neapolitan
+ - tri vuci 'ntâ radiu -- a Palermo radio repairer in 1960 while ships come into port; Sicilian
+
+### Other drafts
+ - nobody would admit -- Claude, from a draft by Carlos Thompson (the naked emperor, the inept contender, the centrist without the whole truth) and his coda brief: keep your principles clear, don't be afraid of being wrong, admit when the other is right; chamber hip-hop
 
 ## To be explained
