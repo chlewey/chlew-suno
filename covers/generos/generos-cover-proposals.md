@@ -78,6 +78,12 @@ An overhead flatlay photograph on an open antique atlas page showing medieval Eu
 
 An overhead flatlay photograph on an open antique atlas page showing Sardinia, faintly visible beneath the objects. A wooden mandolin rests diagonally across the map, beside a small sprig of Mediterranean herb — rosemary or wild fennel. Warm sun-drenched Mediterranean lighting, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
+## Cisalpinia-Pedania
+
+`covers/generos/cisalpinia-pedania`
+
+An overhead flatlay photograph on an open antique atlas page showing northern Italy, the Alps and the Adriatic down to the Dalmatian coast, faintly visible beneath the objects. A black wooden clarinet rests diagonally across the map, beside a folded sheet of handwritten chamber-music score and a cello bow laid along the page's far edge. Soft gray rain light mixed with warm lamplight, intimate chamber mood, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
 ## European Threads — French & Nordic
 
 `covers/generos/european-threads-french-and-nordic`
@@ -95,6 +101,12 @@ An overhead flatlay photograph on an open antique atlas page showing a sweep fro
 `covers/generos/asian-voices`
 
 An overhead flatlay photograph on an open antique atlas page showing a sweep from the Punjab through Kurdistan and Persia to Japan, faintly visible beneath the objects. An oud rests diagonally across the map, beside a small folded paper origami crane resting near the page's far corner. Warm richly saturated lighting spanning desert gold to soft cherry-blossom pink, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Pacific Voices
+
+`covers/generos/pacific-voices`
+
+An overhead flatlay photograph on an open antique atlas page showing a wide sweep of the Pacific Ocean dotted with islands, faintly visible beneath the objects. A small wooden ukulele rests diagonally across the map, beside a coil of braided coconut-fiber cord and a single fresh frangipani blossom near the page's far corner. Warm lighting spanning deep ocean blue to sunset coral, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
 ## Sea Shanties
 

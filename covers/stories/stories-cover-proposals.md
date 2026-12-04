@@ -30,6 +30,18 @@ A stately overhead photograph on a polished colonial courthouse table: an ornate
 
 A stately overhead photograph on a worn mahogany counting-house desk in eighteenth-century New Orleans: a hand-colored 1780s map of the lower Mississippi, with Louisiana washed in British red against a pale Spanish Florida, partly covered by a folded letter closed with a red wax seal. Beside it rest a brass key, a small sack of coarse salt spilling onto the map, and an iron cannonball. Through a tall shuttered window behind the desk, out of focus, a river quay with moored sailing ships under hazy Gulf light. Warm candle and daylight mix, aged paper, brass and dark wood textures, quiet tension before a siege. Photorealistic still life, shallow depth of field. No flag or banner imagery anywhere in the frame. A small engraved title reading "BRITISH LOUISIANA" along the bottom edge. Square 1:1 aspect ratio.
 
+## Fortuna
+
+`covers/stories/fortuna`
+
+An overhead photograph on a weathered harbor-master's chart table on a Pacific island: a hand-drawn nautical chart of a large invented volcanic island, ringed by mountains, with a central lake, a river winding across a plain and a wide sheltered bay, its coastline divided by faint ink lines. On the chart rest a ripe green breadfruit, a small carved wooden outrigger canoe, a stemmed glass of dark red wine beside a cluster of small dark berries, and a bundle of six small faded cloth ensigns folded and tied with twine so that no design shows. Late tropical afternoon light through louvered shutters, salt-worn wood, aged paper, warm gold and sea-green tones. Photorealistic still life, shallow depth of field. No flag or banner imagery unfolded anywhere in the frame. A small engraved title reading "FORTUNA" along the bottom edge. Square 1:1 aspect ratio.
+
+## Cisalpinia-Pedania
+
+`covers/stories/cisalpinia-pedania`
+
+An overhead photograph on a dark walnut archive desk in Turin on a rainy morning: an old printed decree in Latin closed with a red wax seal, a stiff cardboard railway ticket punched by a conductor, a printer's composing stick holding a short line of lead type, a brass dockside tally tag on a loop of tarred cord, and a single glass radio valve from the 1950s. Beneath them, partly visible, a hand-colored nineteenth-century map of an Italian peninsula divided into several states with the Alps above and the Adriatic and Dalmatian coast to the right. Soft gray window light mixed with a warm desk lamp, paper, brass, glass and old wood textures, quiet and patient. Photorealistic still life, shallow depth of field. A small engraved title reading "CISALPINIA-PEDANIA" along the bottom edge. Square 1:1 aspect ratio.
+
 ## Panamax
 
 `covers/stories/panamax`
@@ -167,6 +179,12 @@ A quiet dusk photograph of a small two-person table at the edge of the sea, two 
 `covers/stories/fatherhood`
 
 A tense, warmly lit overhead photograph of a kitchen table: a young woman's borrowed denim jacket draped over the back of a chair, positioned between two half-finished cups of coffee facing each other like a silent standoff. A smartphone lies face-down on the table, the faint edge of a notification barely visible beneath it. Warm sepia tones with subtle underlying tension, photorealistic still life, shallow depth of field. No text overlay. Square 1:1 aspect ratio.
+
+## The Elf, the Demon, the Fay and the Hermit
+
+`covers/stories/the-elf-the-demon-the-fay-and-the-hermit`
+
+An overhead photograph of an old brass traveler's compass lying open at the center of a rough wooden table at dusk, with four objects set around it like the points of the compass: to the north, a slender silver leaf-shaped hairpin set with a deep pink stone on a bed of fresh fern; to the east, a wet black river stone beside a single small curved white fang and a strand of swamp reed; to the south, a small steaming clay pot next to an open handwritten book of riddles and a quill; to the west, a lit candle stub in a tiny glass lantern beside a neatly rolled linen bandage and a sprig of dried healing herbs. Green forest light on one side, cool river blue on another, warm candle gold on the last, meeting over the compass. Photorealistic still life with a quiet fairy-tale mood, shallow depth of field. No text overlay. Square 1:1 aspect ratio.
 
 # Thematic Albums
 
