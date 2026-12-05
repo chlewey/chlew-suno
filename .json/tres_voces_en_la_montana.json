@@ -1,0 +1,16 @@
+{
+  "id": "bcbe403d-69bd-46d0-923e-e535ee0566db",
+  "title": "Tres voces en la montaña",
+  "creator_display_name": "Gabriel",
+  "creator_handle": "gabisson",
+  "style": "Acoustic choral folk; Māori nguru nose flute plays short phrases between lines, low Kongo-inspired ngoma drum marks offbeats, Spanish nylon-string guitar moves from fingerpicking to restrained rasgueado. The three voices and instruments gather at the bridge, then fall away for solo outro lines. Layered Polynesian tenor, young African baritone, and old Spanish baritone sing in Spanish; solo verses turn to clipped, rhythmic staccato unison, with doubled hooks. 6/8, dotted quarter = 62 BPM.",
+  "lyrics": "[Intro — solo nguru, two short phrases]\n\n[Verse 1 — first voice, nguru between lines]\n[Polynesian male tenor:]\nMi abuela me mostró el sendero\nque baja al pie del manantial.\nAntes de que abrieran la cuesta,\nel agua ya tenía nombre.\nMi madre me enseñó a decirlo\ncada vez que iba a buscarla.\n\n[Verse 2 — second voice, ngoma enters softly]\n[African young male baritone:]\nMe fugué de la hacienda\npor la barranca, sin farol.\nUna mujer me abrió su puerta.\nMi nombre fue lo que le di.\nAl otro día corté madera.\nAquí mi casa la levanté.\n\n[Chorus — first and second voices in response]\nTres voces en la montaña,\nde un lado al otro del valle.\nCuando la niebla borre el camino,\ncanta para que te halle.\n\n[Verse 3 — third voice, fingerpicked Spanish guitar]\n[Spanish old male baritone:]\nMi padre sembraba en la loma\nmaíz entre piedra y peñón.\nAnoche el agua tumbó el puente.\nHoy subo tablas al hombro.\nLlevo los clavos en el bolsillo.\nAlguien me espera del otro lado.\n\n[Bridge — all three leads in turn, nguru and ngoma answer the guitar]\n[First voice, Polynesian male tenor:]\nPor aquí baja menos hondo.\n[Second voice, African young male baritone:]\nPisa en la piedra que yo piso.\n[Third voice, Spanish old male baritone:]\nSujeta aquí, que clavo la tabla.\n\n[Counterpoint — start one voice per bar, then keep each line repeating]\n[First voice, Polynesian male tenor:]\nYo sé por dónde baja el agua.\n[Second voice, African young male baritone:]\nMi nombre subió conmigo.\n[Third voice, Spanish old male baritone:]\nYo traigo tablas para el puente.\n\n[Final Chorus — all three leads, with the motifs underneath]\nTres voces en la montaña,\nde un lado al otro del valle.\nCuando la niebla borre el camino,\ncanta para que te halle.\n\n[Outro — drop the instruments, leave one voice at a time]\n[First voice, Polynesian male tenor:] El agua.\n[Second voice, African young male baritone:] Mi nombre.\n[Third voice, Spanish old male baritone:] El puente.",
+  "genre_tags": "folk, choral, world",
+  "model_version": "v6-mini",
+  "model_display_name": "V6-MINI",
+  "duration_seconds": 192.6,
+  "play_count": 2,
+  "created_at": "2026-12-03T21:08:12.046000+00:00",
+  "is_public": false,
+  "source_url": "https://suno.com/song/bcbe403d-69bd-46d0-923e-e535ee0566db"
+}

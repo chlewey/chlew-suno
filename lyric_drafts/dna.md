@@ -9,6 +9,8 @@
  - noviembre
  - tres noches de verano
  - you're a good man, thomas
+ - conspiracy of breathing
+ - quest and thrill
 
 ### Adapted by IA
  - urban signal -- addapted by Grok from *dreaming is cheap* by tightening meter
@@ -23,6 +25,13 @@
  - reverent resolution -- instrumental by Suno using a melodic sample of Carlos Thompson's own voice
  - chopped call-and-response -- instrumental rendering by Suno of a recording of Carlos Thompson humming
  - viola and guitar call -- instrumental rendering by Suno of a recording of Carlos Thompson humming
+
+### Fragments of existing songs
+> electroswing series; the lyricist is the parent song's
+ - 年輕龍 (nin hing lung) -- Cantonese fragment of *夜夜尋龍 (je je cam lung)*
+ - 兩種心動 (riot) -- Mandarin fragment of *兩種心動 (liang zhong xin dong)*
+ - sei peso -- the Fortunan (Sankaroro) Creole intro of *La lengua del camino*
+ - die gety kom nog in -- Fortunan Dutch fragment of *The Harbour Changed Its Flag* (*Die hawe ka verander van vlag*)
 
 ### Compiled from traditional texts
  - ero cras -- the original O Antiphons with an added call, put together by Carlos Thompson; nothing original (should go to a covers album)
@@ -75,6 +84,9 @@
  - my, my—what do i mean? -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
  - the stories we bring in -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
  - a map of ties -- from a reflection by Aurora Swansen (in universe Dec 2023), co-written in 2026 by Carlos Thompson and ChatGPT, #aurora-swansen
+ - lucía saw
+ - sunbeam loaf
+ - keep your course through the blue
 
 #### Suno following specific instructions
  - put out the little fires
@@ -88,7 +100,7 @@
  - when it falls apart
  - her own place
  - not a messenger
- - 夜夜尋龍 (ye ye xun long) -- instructions on genre and narrative elements
+ - 夜夜尋龍 (je je cam lung) -- instructions on genre and narrative elements
  - 兩種心動 (liang zhong xin dong) -- instructions on genre and narrative elements
 
 #### Claude with a seed
@@ -98,6 +110,11 @@
  - too smart for your own good (indie folk) -- final lyrics from a draft by Carlos Thompson
  - 애매한 선 (blurry line) -- from a draft in English by Carlos Thompson
  - places to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26); *A Place to Dwell* is ChatGPT's rendering of the same draft
+ - company or guide -- the elf's answer to *Quest and Thrill*
+ - stay past dawn -- the demon's answer to *Quest and Thrill*
+ - talk for talk's sake -- the fay's answer to *Quest and Thrill*
+ - a light in the pane -- the hermit pixie's answer to *Quest and Thrill*
+ - nobody would admit -- from a draft and a coda brief by Carlos Thompson
 
 #### Claude, based on source material
  - elmetto azzurro
@@ -169,6 +186,33 @@ _(none)_
  - a navy on paper
  - savannah still has a harbor
  - one more river west
+ - de mandalay a san carlos -- *Fortuna*
+ - el lago que fue mar -- *Fortuna*
+ - la lengua del camino -- *Fortuna*
+ - where the mona-mona ran -- *Fortuna*
+ - stars above the foam -- *Fortuna*
+ - tres voces en la montaña -- *Fortuna*
+ - treinta y un reinos -- *Fortuna*
+ - le vin de moro -- *Fortuna*
+ - the harbour changed its flag -- *Fortuna*
+ - die hawe ka verander van vlag -- *Fortuna*
+ - fortuna, let your coastlines sing -- *Fortuna*
+ - interrumpimos el boletín -- short story by Carlos Thompson
+ - dieciséis megas -- short story by Carlos Thompson
+ - aire prestado -- short story by Carlos Thompson
+ - cincuenta metros de sol -- short story by Carlos Thompson
+ - en julio salimos -- short story by Carlos Thompson
+ - tres minutos -- short story by Carlos Thompson
+ - la maleta sin hacer -- short story by Carlos Thompson
+ - el manantial -- short story by Carlos Thompson
+ - tre italie sul biglietto -- *Cisalpinia-Pedania*
+ - la nave parte domani -- *Cisalpinia-Pedania*
+ - doe firme -- *Cisalpinia-Pedania*
+ - el giornal de sera -- *Cisalpinia-Pedania*
+ - tre casse par la dalmazia -- *Cisalpinia-Pedania*
+ - de duabus cameris -- *Cisalpinia-Pedania*
+ - turnano 'e nave -- *Cisalpinia-Pedania*
+ - tri vuci 'ntâ radiu -- *Cisalpinia-Pedania*
 
 #### DeepSeek, based on source material
  - lines not crossed
@@ -229,6 +273,7 @@ _(none)_
  - crema e giaguaro -- from a reconstruction of the pick-up and maiden flight of the Air Jaguar (*London to Punta*), Sylvia Lai's voice
  - places to dwell -- from a draft by Carlos Thompson (in universe 2026-11-26), rendered by Claude
  - a place to dwell -- the same draft, rendered by ChatGPT
+ - lucía saw -- written by Suno from a travellog version of the *Thomas' Entourage* companion notes (Thomas south through Frankfurt, Johannesburg and Cape Town)
 
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
@@ -251,6 +296,7 @@ _(none)_
  - still not fair -- from the novel *Ricochets* by Carlos Thompson, ch20 Operations (Bal Harbour, est. 2005-09-27/28), Sandra's voice, the second half of the scene
  - sargento michael pierce -- from the novel *Ricochets* by Carlos Thompson, ch21 Closings (Cali, est. 2005-09-28/29), third person, borrowed ID implied
  - for keaton -- from the novel *Ricochets* by Carlos Thompson, ch22 The Stand (Brickell, est. 2005-09-29), Gonzalez's voice
+ - keep your course through the blue -- written by Suno from a fragment of the novel *Ricochets* by Carlos Thompson, ch15 Game On (the Gulfstream over the Atlantic toward Marseille)
 
 ### Monukae (African Empire)
  - 砂の王冠 (suna no ōkan) -- written as an anime theme song
@@ -260,11 +306,46 @@ _(none)_
 ### Encounters
 _(none)_
 
+### Fortuna
+> written by ChatGPT, based on a worldbuilding idea by Carlos Thompson, co-developed by Carlos Thompson and Claude
+ - de mandalay a san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno, draft *El camino de San Carlos*
+ - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
+ - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
+ - where the mona-mona ran -- the Interior Lowlands and the decline of the mona-mona, an old rider looking back; narrative folk rock
+ - stars above the foam -- a night crossing during the first Polynesian settlement of the island; a young navigator on watch beside their sister at the steering oar; Polynesian-inspired folk ballad
+ - tres voces en la montaña -- three households on the volcanic ring (Polynesian, Afro-Fortunese maroon and Spanish farming communities); three Spanish leads; acoustic choral folk
+ - treinta y un reinos -- the founding assembly of the Fortunese Confederation (1773) and Mandalay declared a free port; clerk, delegates and ensemble; theatrical chamber pop
+ - le vin de moro -- a Momomeno family's moro harvest in the Yoloba highlands; French lead with the grandmother's voice; acoustic chanson in 3/4
+ - the harbour changed its flag -- New Rotterdam from German rule through the British, Japanese, British again and American administrations to independence in 1953; a dockworker and three generations of his family; narrative rock
+ - die hawe ka verander van vlag -- Fortunan Dutch version of *The Harbour Changed Its Flag*, same story and arrangement
+ - fortuna, let your coastlines sing -- the island from the plates and peaks to the Mori and the lake; Pacific reggae with a haka bridge
+ - sei peso -- the Sankaroro Creole intro of *La lengua del camino*, as an electroswing fragment
+ - die gety kom nog in -- a Fortunan Dutch fragment of *The Harbour Changed Its Flag*, as electroswing
+
+### Cisalpinia-Pedania (alternate history)
+> lyrics by ChatGPT, based on *Crónica del Reino de Cisalpinia-Pedania y el Mundo Alterno*, written by Claude from a conversation between Carlos Thompson and ChatGPT
+ - tre italie sul biglietto -- a traveler crossing the Italies by train and ferry; Italian chamber pop
+ - la nave parte domani -- the traveler and local voices in Milanese, Piedmontese, Venetian, Roman (three voices a cappella), Neapolitan and Sicilian; Italian chamber pop
+ - doe firme -- a Piedmontese apprentice copying old treaties in a Turin archive (Utrecht, Vienna, the Savoy crown keeping Lombardy); Piedmontese
+ - el giornal de sera -- a Milanese typesetter on the night shift in 1931; Milanese
+ - tre casse par la dalmazia -- a Venetian dock clerk, his grandfather's union of 1797 and his family's Great War; Venetian
+ - de duabus cameris -- a Roman parent petitions the two chambers to repair a schoolchildren's bridge; ecclesiastical Latin with one spoken line in Italian
+ - turnano 'e nave -- a Naples dockworker after the Great War waits for his brother's ship from Tripoli; Neapolitan
+ - tri vuci 'ntâ radiu -- a Palermo radio repairer in 1960 while ships come into port; Sicilian
+
 ### Other fictions
  - la historia se corta -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
  - export snow -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
  - ビル・パイ ―雪と薔薇― (bill pi: snow & roses) -- from Carlos Thompson's 1989 story *La historia de Bill Pi*, part one *El regreso*
  - ¿quién soy, en serio? -- from Carlos Thompson's 1990 short story *Se piensa*
+ - interrumpimos el boletín -- lyrics by ChatGPT from Carlos Thompson's 1989 short story *Noticias*, part three of *La historia de Bill Pi*; a spoken newsreader and a sung ensemble; radio noir with a bolero pulse
+ - dieciséis megas -- lyrics by ChatGPT from Carlos Thompson's 1990 short story *L'comp*; Laura and the computer; synth-pop duet
+ - aire prestado -- lyrics by ChatGPT from Carlos Thompson's 1990? short story *Selenita*; Rodríguez, a Moon-born traveler; trip-hop
+ - cincuenta metros de sol -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *En Punta*; the young restaurant worker; Caribbean funk
+ - en julio salimos -- lyrics by ChatGPT from Carlos Thompson's 1991 short story *Atrapados*; Krolen and an ensemble, Swedish, English and Spanish; multilingual chamber rock
+ - tres minutos -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *Contra el León*; Sergeant Scott; noir jazz
+ - la maleta sin hacer -- lyrics by ChatGPT from Carlos Thompson's 1992 short story *En un verano*; the two travelers in the car; nocturnal pop ballad
+ - el manantial -- lyrics by ChatGPT from Carlos Thompson's 1994 short story *Heidi*; Eliana from her diary's fables and the narrator from his own diary; chamber-pop duet
  - while the cocoa's warm -- *Græville* 1 (1992) by Carlos Thompson: Ámila's Friday morning, the cocoa getting cold
  - where the wall lets go -- *Græville* 2 (1992) by Carlos Thompson: the ghosts, the shadows and the wall
  - after zero -- *Græville* 3 (1992) by Carlos Thompson: the three before the All and the Nothing, one and zero
@@ -321,74 +402,38 @@ _(none)_
  - espectador de mi propia vida -- a 1996 text by Carlos Thompson
  - a perfect bad plan, launch that bathtub -- a 2026 Threads post by Carlos Thompson
  - make a harbor in your room & a borrowed beat -- a prompt written for Gemini Notebook about genre purism
+ - sunbeam loaf -- written by Suno from a photo of a cat
 
 ### Independent
  - dreaming is cheap, urban signal -- on dreaming on multimodal train systems and metro lines
  - lifes what happens, lifes what occur -- extrapolating an uplifting, comforting message out of vignettes of own life
  - put out the little fires -- inspired by the lives of Thomas García (Thomas' Entourage) and Carlos Thompson
  - no cartagena square -- on the siege of Cartagena de Indias, 1741
- - 夜夜尋龍 (ye ye xun long) -- narrative elements given by instructions
+ - 夜夜尋龍 (je je cam lung) -- narrative elements given by instructions
  - 兩種心動 (liang zhong xin dong) -- narrative elements given by instructions
+ - 年輕龍 (nin hing lung), 兩種心動 (riot) -- electroswing fragments of the two songs above
  - 三個夏夜 (san ge xia ye) -- adaptation of *tres noches de verano*
  - too smart for your own good -- from a draft by Carlos Thompson (two takes: Claude for indie folk, Grok for dubstep)
  - pan y vino, canto en la memoria -- acrostic sonnets by ChatGPT on instructions by Carlos Thompson
  - fail out loud, build it all the way -- detailed prompts by Carlos Thompson, in his style
  - croc song -- written by Suno following instructions by Carlos Thompson
  - the lost ones -- written by Suno following detailed instructions by Carlos Thompson
+ - conspiracy of breathing -- the sunset poem; the delta blues and trance versions are in progress
+ - quest and thrill -- the elf, the demon, the fay and the hermit
+ - company or guide, stay past dawn, talk for talk's sake, a light in the pane -- the elf, the demon, the fay and the hermit answer *Quest and Thrill*, by Claude
+ - nobody would admit -- the naked emperor, the inept contender and the centrist; by Claude from a draft by Carlos Thompson
 
 ## In progress (temporary notes)
 
 Drafts in `lyric_drafts/` not yet rendered or fetched; move each entry to its section above once the song is on Suno.
 
-### Fortuna
-Written by ChatGPT, based on a worldbuilding idea by Carlos Thompson, co-developed by Carlos Thompson and Claude.  
- - el camino de san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno (`.suno.tex`)
- - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
- - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
- - where the mona-mona ran -- the Interior Lowlands and the decline of the mona-mona, an old rider looking back; narrative folk rock
- - stars above the foam -- a night crossing during the first Polynesian settlement of the island; a young navigator on watch beside their sister at the steering oar; Polynesian-inspired folk ballad
- - tres voces en la montaña -- three households on the volcanic ring (Polynesian, Afro-Fortunese maroon and Spanish farming communities); three Spanish leads; acoustic choral folk
- - treinta y un reinos -- the founding assembly of the Fortunese Confederation (1773) and Mandalay declared a free port; clerk, delegates and ensemble; theatrical chamber pop
- - le vin de moro -- a Momomeno family's moro harvest in the Yoloba highlands; French lead with the grandmother's voice; acoustic chanson in 3/4
- - the harbour changed its flag -- New Rotterdam from German rule through the British, Japanese, British again and American administrations to independence in 1953; a dockworker and three generations of his family; narrative rock
- - die hawe ka verander van vlag -- Fortunan Dutch version of *The Harbour Changed Its Flag*, same story and arrangement
-
 ### The elf, the demon, the fay and the hermit
-Source song by Carlos Thompson; title, date and whether it has been rendered still to confirm.
- - a quest, a thrill (rock opera) -- Claude, rock-opera restructuring of the source song: overture, one act per creature with a short reply in her voice, finale in counterpoint
- - company or guide -- Claude, the elf's answer: companion or only a guide, while he seeks the demon (fate) or the hermit (the safe home); Celtic ballad in common meter
- - stay past dawn -- Claude, the demon's answer: drawn to her strangeness with a safe harbor behind him; is his surrender genuine or a performance; swamp noir
- - talk for talk's sake -- Claude, the fay's answer: company without possession, fear that he collects crushes rather than friends; gypsy jazz
- - a light in the pane -- Claude, the hermit pixie's answer: the better she mends him the sooner he leaves for good; maybe good for her; meanwhile she waits; lullaby waltz
+Source: *Quest and Thrill*, original lyrics by Carlos Thompson. The four answers are on Suno and filed above.
+ - a quest, a thrill (rock opera) -- Claude, rock-opera restructuring of *Quest and Thrill*: overture, one act per creature with a short reply in her voice, finale in counterpoint
 
 ### A sunset from a warm day
-Source poem by Carlos Thompson (four stanzas of three variations and a turn); date still to confirm.
+Source: *Conspiracy of Breathing*, original lyrics by Carlos Thompson (four stanzas of three variations and a turn).
  - a sunset from a warm day (delta blues) -- Claude, AAB blues verses, two new verses (the river, the lamp in the window), ends on the V chord
  - a sunset from a warm day (trance) -- Claude, rapped builds from stanzas 2-3, the first stanza as the melodic drop hook, stanza 4 as the breathing breakdown
-
-### Short stories by Carlos Thompson (1989-1994)
-Lyrics by ChatGPT, based on short stories by Carlos Thompson.
- - interrumpimos el boletín -- from *Noticias*, part three of *La historia de Bill Pi* (1989); a spoken newsreader and a sung ensemble; radio noir with a bolero pulse
- - dieciséis megas -- from *L'comp* (1990); Laura and the computer; synth-pop duet
- - aire prestado -- from *Selenita* (1990?); Rodríguez, a Moon-born traveler; trip-hop
- - cincuenta metros de sol -- from *En Punta* (1991?); the young restaurant worker; Caribbean funk
- - en julio salimos -- from *Atrapados* (1991); Krolen and an ensemble, Swedish, English and Spanish; multilingual chamber rock
- - tres minutos -- from *Contra el León* (1991?); Sergeant Scott; noir jazz
- - la maleta sin hacer -- from *En un verano* (1992); the two travelers in the car; nocturnal pop ballad
- - el manantial -- from *Heidi* (1994); Eliana from her diary's fables and the narrator from his own diary; chamber-pop duet
-
-### Cisalpinia-Pedania (alternate history)
-Lyrics by ChatGPT, based on *Crónica del Reino de Cisalpinia-Pedania y el Mundo Alterno*, written by Claude from a conversation between Carlos Thompson and ChatGPT. An Italy of several states and languages: Savoy with Milan, the Venetian Republic with Dalmatia, a Rome where the Pope still rules beside an elected chamber, Naples and Palermo.
- - tre italie sul biglietto -- a traveler crossing the Italies by train and ferry; Italian chamber pop
- - la nave parte domani -- the traveler and local voices in Milanese, Piedmontese, Venetian, Roman (three voices a cappella), Neapolitan and Sicilian; Italian chamber pop
- - doe firme -- a Piedmontese apprentice copying old treaties in a Turin archive (Utrecht, Vienna, the Savoy crown keeping Lombardy); Piedmontese
- - el giornal de sera -- a Milanese typesetter on the night shift in 1931; Milanese
- - tre casse par la dalmazia -- a Venetian dock clerk, his grandfather's union of 1797 and his family's Great War; Venetian
- - de duabus cameris -- a Roman parent petitions the two chambers to repair a schoolchildren's bridge; ecclesiastical Latin with one spoken line in Italian
- - turnano 'e nave -- a Naples dockworker after the Great War waits for his brother's ship from Tripoli; Neapolitan
- - tri vuci 'ntâ radiu -- a Palermo radio repairer in 1960 while ships come into port; Sicilian
-
-### Other drafts
- - nobody would admit -- Claude, from a draft by Carlos Thompson (the naked emperor, the inept contender, the centrist without the whole truth) and his coda brief: keep your principles clear, don't be afraid of being wrong, admit when the other is right; chamber hip-hop
 
 ## To be explained
