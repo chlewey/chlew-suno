@@ -25,74 +25,85 @@
 \contentsline {section}{När dörren var öppen}{26}{}%
 \contentsline {section}{Från Stockholm till Punta Espada}{27}{}%
 \contentsline {section}{Mörkret i Punta Espada}{28}{}%
-\contentsline {chapter}{\chapternumberline {3}French}{29}{}%
-\contentsline {section}{Je hais}{30}{}%
-\contentsline {section}{Je hais}{31}{}%
-\contentsline {section}{La haine que je te dois}{32}{}%
-\contentsline {section}{Message trop tard}{33}{}%
-\contentsline {section}{Frisson}{34}{}%
-\contentsline {section}{Berent Steel (Opa's Shadow)}{35}{}%
-\contentsline {section}{Diana porte sa propre gravité}{36}{}%
-\contentsline {section}{Le cœur léger}{37}{}%
-\contentsline {section}{Trois fois prisonnier}{38}{}%
-\contentsline {section}{La Fin de l'Été}{40}{}%
-\contentsline {section}{Le Rêve des Autres}{41}{}%
-\contentsline {section}{Mémoire En miettes}{42}{}%
-\contentsline {section}{Roule encore}{43}{}%
-\contentsline {section}{Vous ?! — Ça te dérange ?}{44}{}%
-\contentsline {section}{C'est dommage}{46}{}%
-\contentsline {section}{Trois pavillons sur le quai}{47}{}%
-\contentsline {section}{The Second Kind of Fool}{48}{}%
-\contentsline {section}{La Floride, qu’ils disaient}{49}{}%
-\contentsline {chapter}{\chapternumberline {4}Italian}{51}{}%
-\contentsline {section}{Casa non è}{52}{}%
-\contentsline {section}{Peccato d'aprile}{54}{}%
-\contentsline {section}{Qualcosa di vero}{56}{}%
-\contentsline {section}{Resto qui}{58}{}%
-\contentsline {section}{Cuore In Guerra}{60}{}%
-\contentsline {section}{Il più bello del liceo}{61}{}%
-\contentsline {section}{Elmetto azzurro}{62}{}%
-\contentsline {section}{Crema e Giaguaro}{63}{}%
-\contentsline {chapter}{\chapternumberline {5}German}{65}{}%
-\contentsline {section}{La Barrera}{66}{}%
-\contentsline {section}{Vor Barcelona (Deutsch)}{67}{}%
-\contentsline {section}{Fast Neunzehn (Zwei Welten Bluten)}{68}{}%
-\contentsline {section}{Potsdam Leeres Büro}{69}{}%
-\contentsline {section}{Mein blinder Polyhistor}{70}{}%
-\contentsline {chapter}{\chapternumberline {6}Latin}{71}{}%
-\contentsline {section}{Antiphona: De Atheismi Utilitate}{72}{}%
-\contentsline {section}{Manet Id}{73}{}%
-\contentsline {section}{Patria Invicta}{74}{}%
-\contentsline {section}{Stellae Ex Pulvere}{75}{}%
-\contentsline {section}{Ero Cras}{76}{}%
-\contentsline {chapter}{\chapternumberline {7}Romance}{77}{}%
-\contentsline {section}{Sa fiamma}{78}{}%
-\contentsline {section}{Su peccadu meu}{80}{}%
-\contentsline {section}{De igual pra igual}{81}{}%
-\contentsline {section}{Sin complicaciones}{82}{}%
-\contentsline {section}{Dividir a cama}{83}{}%
-\contentsline {section}{Era o final do verão}{84}{}%
-\contentsline {section}{Lutz de la Tèrra}{85}{}%
-\contentsline {section}{Tres Ciutats, Una Mateixa Freqüència}{86}{}%
-\contentsline {section}{Cantar di Gladiel e Mombutu}{87}{}%
-\contentsline {chapter}{\chapternumberline {8}Other European}{89}{}%
-\contentsline {section}{Паутина Андрея}{90}{}%
-\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{91}{}%
-\contentsline {section}{Å finne noen andre å bebreide}{92}{}%
-\contentsline {section}{Laoi Ghláidial}{93}{}%
-\contentsline {section}{Petrovna // Петровна}{95}{}%
-\contentsline {section}{Uks, mis pole lahti}{96}{}%
-\contentsline {section}{Пѣснь о Кругахъ Путей}{97}{}%
-\contentsline {section}{Sabbatical}{98}{}%
-\contentsline {section}{Μομπούτη, αμάν}{99}{}%
-\contentsline {part}{\partnumberline {II}Constructed Languages}{101}{}%
-\contentsline {chapter}{\chapternumberline {9}Constructed}{103}{}%
-\contentsline {section}{Uneekwa En Urbo}{104}{}%
-\contentsline {section}{Le phases de Thomas}{105}{}%
-\contentsline {section}{Matena Signo}{106}{}%
-\contentsline {part}{\partnumberline {III}Beyond Europe}{107}{}%
-\contentsline {chapter}{\chapternumberline {10}East Asia}{109}{}%
-\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{110}{}%
+\contentsline {section}{En julio salimos}{29}{}%
+\contentsline {chapter}{\chapternumberline {3}French}{31}{}%
+\contentsline {section}{Je hais}{32}{}%
+\contentsline {section}{Je hais}{33}{}%
+\contentsline {section}{La haine que je te dois}{34}{}%
+\contentsline {section}{Message trop tard}{35}{}%
+\contentsline {section}{Frisson}{36}{}%
+\contentsline {section}{Berent Steel (Opa's Shadow)}{37}{}%
+\contentsline {section}{Diana porte sa propre gravité}{38}{}%
+\contentsline {section}{Le cœur léger}{39}{}%
+\contentsline {section}{Trois fois prisonnier}{40}{}%
+\contentsline {section}{La Fin de l'Été}{42}{}%
+\contentsline {section}{Le Rêve des Autres}{43}{}%
+\contentsline {section}{Mémoire En miettes}{44}{}%
+\contentsline {section}{Roule encore}{45}{}%
+\contentsline {section}{Vous ?! — Ça te dérange ?}{46}{}%
+\contentsline {section}{C'est dommage}{48}{}%
+\contentsline {section}{Trois pavillons sur le quai}{49}{}%
+\contentsline {section}{The Second Kind of Fool}{50}{}%
+\contentsline {section}{La Floride, qu’ils disaient}{51}{}%
+\contentsline {section}{Le vin de moro}{52}{}%
+\contentsline {chapter}{\chapternumberline {4}Italian}{53}{}%
+\contentsline {section}{Casa non è}{54}{}%
+\contentsline {section}{Peccato d'aprile}{56}{}%
+\contentsline {section}{Qualcosa di vero}{58}{}%
+\contentsline {section}{Resto qui}{60}{}%
+\contentsline {section}{Cuore In Guerra}{62}{}%
+\contentsline {section}{Il più bello del liceo}{63}{}%
+\contentsline {section}{Elmetto azzurro}{64}{}%
+\contentsline {section}{Crema e Giaguaro}{65}{}%
+\contentsline {section}{Tre Italie sul biglietto}{66}{}%
+\contentsline {section}{La nave parte domani}{67}{}%
+\contentsline {chapter}{\chapternumberline {5}German}{69}{}%
+\contentsline {section}{La Barrera}{70}{}%
+\contentsline {section}{Vor Barcelona (Deutsch)}{71}{}%
+\contentsline {section}{Fast Neunzehn (Zwei Welten Bluten)}{72}{}%
+\contentsline {section}{Potsdam Leeres Büro}{73}{}%
+\contentsline {section}{Mein blinder Polyhistor}{74}{}%
+\contentsline {chapter}{\chapternumberline {6}Latin}{75}{}%
+\contentsline {section}{Antiphona: De Atheismi Utilitate}{76}{}%
+\contentsline {section}{Manet Id}{77}{}%
+\contentsline {section}{Patria Invicta}{78}{}%
+\contentsline {section}{Stellae Ex Pulvere}{79}{}%
+\contentsline {section}{Ero Cras}{80}{}%
+\contentsline {section}{De duabus cameris}{81}{}%
+\contentsline {chapter}{\chapternumberline {7}Romance}{83}{}%
+\contentsline {section}{Sa fiamma}{84}{}%
+\contentsline {section}{Su peccadu meu}{86}{}%
+\contentsline {section}{De igual pra igual}{87}{}%
+\contentsline {section}{Sin complicaciones}{88}{}%
+\contentsline {section}{Dividir a cama}{89}{}%
+\contentsline {section}{Era o final do verão}{90}{}%
+\contentsline {section}{Lutz de la Tèrra}{91}{}%
+\contentsline {section}{Tres Ciutats, Una Mateixa Freqüència}{92}{}%
+\contentsline {section}{Cantar di Gladiel e Mombutu}{93}{}%
+\contentsline {section}{Doe firme}{94}{}%
+\contentsline {section}{El giornal de sera}{95}{}%
+\contentsline {section}{Tre casse par la Dalmazia}{96}{}%
+\contentsline {section}{Turnano ’e nave}{97}{}%
+\contentsline {section}{Tri vuci ’ntâ radiu}{98}{}%
+\contentsline {chapter}{\chapternumberline {8}Other European}{99}{}%
+\contentsline {section}{Паутина Андрея}{100}{}%
+\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{101}{}%
+\contentsline {section}{Å finne noen andre å bebreide}{102}{}%
+\contentsline {section}{Laoi Ghláidial}{103}{}%
+\contentsline {section}{Petrovna // Петровна}{105}{}%
+\contentsline {section}{Uks, mis pole lahti}{106}{}%
+\contentsline {section}{Пѣснь о Кругахъ Путей}{107}{}%
+\contentsline {section}{Sabbatical}{108}{}%
+\contentsline {section}{Μομπούτη, αμάν}{109}{}%
+\contentsline {part}{\partnumberline {II}Constructed Languages}{111}{}%
+\contentsline {chapter}{\chapternumberline {9}Constructed}{113}{}%
+\contentsline {section}{Uneekwa En Urbo}{114}{}%
+\contentsline {section}{Le phases de Thomas}{115}{}%
+\contentsline {section}{Matena Signo}{116}{}%
+\contentsline {section}{Die hawe ka verander van vlag}{117}{}%
+\contentsline {part}{\partnumberline {III}Beyond Europe}{119}{}%
+\contentsline {chapter}{\chapternumberline {10}East Asia}{121}{}%
+\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{122}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -113,7 +124,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {止まるな影} (Tomaruna Kage)}{111}{}%
+\contentsline {section}{\textjapanese {止まるな影} (Tomaruna Kage)}{123}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -130,7 +141,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{112}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{124}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -151,7 +162,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{113}{}%
+\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{125}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -172,32 +183,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{114}{}%
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\contentsline {section}{\textjapanese {ビル・パイ ―雪と薔薇―} (Bill Pi: Snow \& Roses)}{115}{}%
+\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{126}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -222,7 +208,32 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{116}{}%
+\contentsline {section}{\textjapanese {ビル・パイ ―雪と薔薇―} (Bill Pi: Snow \& Roses)}{127}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{128}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -235,7 +246,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{117}{}%
+\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{129}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -248,7 +259,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{118}{}%
+\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{130}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -267,7 +278,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{119}{}%
+\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{131}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -284,8 +295,8 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {chapter}{\chapternumberline {11}Middle East \& Africa}{121}{}%
-\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{122}{}%
+\contentsline {chapter}{\chapternumberline {11}Middle East \& Africa}{133}{}%
+\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{134}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -306,8 +317,8 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Kijana Msomi}{123}{}%
-\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{124}{}%
+\contentsline {section}{Kijana Msomi}{135}{}%
+\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{136}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -326,7 +337,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{125}{}%
+\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{137}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -339,4 +350,4 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{127}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{139}{}%

@@ -80,6 +80,7 @@
 \contentsline {section}{Margot}{93}{}%
 \contentsline {section}{Alright, Soldier}{94}{}%
 \contentsline {section}{C'est dommage}{95}{}%
+\contentsline {section}{Keep Your Course Through the Blue}{96}{}%
 \contentsline {part}{\partnumberline {III}Other Narrative \& Speculative Worlds}{97}{}%
 \contentsline {chapter}{\chapternumberline {6}Digital Union (The Encounters Arc)}{101}{}%
 \contentsline {section}{Clumsy Hearts}{102}{}%
@@ -110,55 +111,57 @@
 \contentsline {section}{A Little Butterfly}{127}{}%
 \contentsline {section}{Mueca Pantera}{128}{}%
 \contentsline {section}{¿Quién soy, en serio?}{129}{}%
-\contentsline {chapter}{\chapternumberline {8}Gr\ae ville (Deep House)}{131}{}%
-\contentsline {section}{While the Cocoa’s Warm}{132}{}%
-\contentsline {section}{Where the Wall Lets Go}{133}{}%
-\contentsline {section}{After Zero}{134}{}%
-\contentsline {section}{The Clock and the Rain}{135}{}%
-\contentsline {section}{Say Wall}{136}{}%
-\contentsline {section}{Full Stop}{138}{}%
-\contentsline {part}{\partnumberline {IV}Essays}{139}{}%
-\contentsline {chapter}{\chapternumberline {9}Scientific Logic Meets the Bass Drop (Essays)}{143}{}%
-\contentsline {section}{EISH5 Worlds}{144}{}%
-\contentsline {section}{Bucket List}{145}{}%
-\contentsline {section}{Sabor en la Mesa}{146}{}%
-\contentsline {section}{Taste the Menu}{147}{}%
-\contentsline {section}{Ashes in the Pews}{148}{}%
-\contentsline {section}{Best Available Lens}{149}{}%
-\contentsline {section}{Circuit World}{150}{}%
-\contentsline {section}{Complete By What}{151}{}%
-\contentsline {section}{Complete By What}{152}{}%
-\contentsline {section}{Defined Or Dust}{153}{}%
-\contentsline {section}{Ride The Circuits}{154}{}%
-\contentsline {section}{Rif Valley Rave}{155}{}%
-\contentsline {section}{Seidenstraße}{156}{}%
-\contentsline {section}{Slightest Amount}{158}{}%
-\contentsline {section}{The Same Blue Field}{159}{}%
-\contentsline {section}{Valdai Watershed}{160}{}%
-\contentsline {section}{Where Waters Sort}{161}{}%
-\contentsline {section}{Wingman}{162}{}%
-\contentsline {section}{Think About It}{163}{}%
-\contentsline {section}{Bogotá Llama}{164}{}%
-\contentsline {part}{\partnumberline {V}Lyrical}{165}{}%
-\contentsline {chapter}{\chapternumberline {10}Lyrical House}{169}{}%
-\contentsline {section}{Used to Say}{170}{}%
-\contentsline {section}{Travel Notes}{171}{}%
-\contentsline {section}{Si pienso en ti}{172}{}%
-\contentsline {section}{Bilden}{173}{}%
-\contentsline {section}{Esfera entintada}{174}{}%
-\contentsline {section}{Líneas en blanco}{175}{}%
-\contentsline {section}{No sé, pero vuelve}{176}{}%
-\contentsline {section}{No sé, vos sabés}{177}{}%
-\contentsline {section}{Rabia en la boca}{178}{}%
-\contentsline {section}{Lightning Rod Mode}{179}{}%
-\contentsline {section}{Somebody Out There}{180}{}%
-\contentsline {section}{Piel}{181}{}%
-\contentsline {section}{Modo Pararrayos}{182}{}%
-\contentsline {section}{Si no te hace falta}{183}{}%
-\contentsline {section}{They Multiply}{184}{}%
-\contentsline {section}{Between Us}{185}{}%
-\contentsline {section}{Tres noches de verano}{186}{}%
-\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{187}{}%
+\contentsline {section}{Aire prestado}{130}{}%
+\contentsline {section}{Dieciséis megas}{131}{}%
+\contentsline {chapter}{\chapternumberline {8}Gr\ae ville (Deep House)}{133}{}%
+\contentsline {section}{While the Cocoa’s Warm}{134}{}%
+\contentsline {section}{Where the Wall Lets Go}{135}{}%
+\contentsline {section}{After Zero}{136}{}%
+\contentsline {section}{The Clock and the Rain}{137}{}%
+\contentsline {section}{Say Wall}{138}{}%
+\contentsline {section}{Full Stop}{140}{}%
+\contentsline {part}{\partnumberline {IV}Essays}{141}{}%
+\contentsline {chapter}{\chapternumberline {9}Scientific Logic Meets the Bass Drop (Essays)}{145}{}%
+\contentsline {section}{EISH5 Worlds}{146}{}%
+\contentsline {section}{Bucket List}{147}{}%
+\contentsline {section}{Sabor en la Mesa}{148}{}%
+\contentsline {section}{Taste the Menu}{149}{}%
+\contentsline {section}{Ashes in the Pews}{150}{}%
+\contentsline {section}{Best Available Lens}{151}{}%
+\contentsline {section}{Circuit World}{152}{}%
+\contentsline {section}{Complete By What}{153}{}%
+\contentsline {section}{Complete By What}{154}{}%
+\contentsline {section}{Defined Or Dust}{155}{}%
+\contentsline {section}{Ride The Circuits}{156}{}%
+\contentsline {section}{Rif Valley Rave}{157}{}%
+\contentsline {section}{Seidenstraße}{158}{}%
+\contentsline {section}{Slightest Amount}{160}{}%
+\contentsline {section}{The Same Blue Field}{161}{}%
+\contentsline {section}{Valdai Watershed}{162}{}%
+\contentsline {section}{Where Waters Sort}{163}{}%
+\contentsline {section}{Wingman}{164}{}%
+\contentsline {section}{Think About It}{165}{}%
+\contentsline {section}{Bogotá Llama}{166}{}%
+\contentsline {part}{\partnumberline {V}Lyrical}{167}{}%
+\contentsline {chapter}{\chapternumberline {10}Lyrical House}{171}{}%
+\contentsline {section}{Used to Say}{172}{}%
+\contentsline {section}{Travel Notes}{173}{}%
+\contentsline {section}{Si pienso en ti}{174}{}%
+\contentsline {section}{Bilden}{175}{}%
+\contentsline {section}{Esfera entintada}{176}{}%
+\contentsline {section}{Líneas en blanco}{177}{}%
+\contentsline {section}{No sé, pero vuelve}{178}{}%
+\contentsline {section}{No sé, vos sabés}{179}{}%
+\contentsline {section}{Rabia en la boca}{180}{}%
+\contentsline {section}{Lightning Rod Mode}{181}{}%
+\contentsline {section}{Somebody Out There}{182}{}%
+\contentsline {section}{Piel}{183}{}%
+\contentsline {section}{Modo Pararrayos}{184}{}%
+\contentsline {section}{Si no te hace falta}{185}{}%
+\contentsline {section}{They Multiply}{186}{}%
+\contentsline {section}{Between Us}{187}{}%
+\contentsline {section}{Tres noches de verano}{188}{}%
+\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{189}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -177,93 +180,95 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {chapter}{\chapternumberline {11}Lyrical Trance \& Techno}{189}{}%
-\contentsline {section}{Iros de risk}{190}{}%
-\contentsline {section}{Si pienso}{191}{}%
-\contentsline {section}{E numa lah}{192}{}%
-\contentsline {section}{Círculo Convexo}{193}{}%
-\contentsline {section}{Jugando}{194}{}%
-\contentsline {section}{Alarm Cabinet}{195}{}%
-\contentsline {section}{Pared fría}{196}{}%
-\contentsline {section}{Crave Stimuli}{197}{}%
-\contentsline {section}{Kapu Lema}{198}{}%
-\contentsline {section}{If You Don’t Need It}{199}{}%
-\contentsline {section}{In That Moment}{200}{}%
-\contentsline {section}{New // Old}{201}{}%
-\contentsline {section}{Wetzing Sacquia}{202}{}%
-\contentsline {section}{Longing Is Safe}{203}{}%
-\contentsline {section}{The Wanting Remains}{204}{}%
-\contentsline {section}{Expert at Staying Right Here}{205}{}%
-\contentsline {chapter}{\chapternumberline {12}Lyrical Dubstep}{207}{}%
-\contentsline {section}{Al despertar}{208}{}%
-\contentsline {section}{Jag avskyr}{209}{}%
-\contentsline {section}{Svarta Ögon}{210}{}%
-\contentsline {section}{Svarta Ögon Skena}{211}{}%
-\contentsline {section}{Vakning}{212}{}%
-\contentsline {section}{Papelito Chiquito}{213}{}%
-\contentsline {section}{Septiembre}{214}{}%
-\contentsline {section}{Vulnerable}{215}{}%
-\contentsline {section}{A Coffee Not Shared}{216}{}%
-\contentsline {section}{Loose}{217}{}%
-\contentsline {section}{La duda - por qué}{218}{}%
-\contentsline {section}{Papel en la escalera}{219}{}%
-\contentsline {section}{Keep Me}{220}{}%
-\contentsline {section}{Stimuli}{221}{}%
-\contentsline {section}{Routes Keep Moving}{222}{}%
-\contentsline {section}{Blank Scraps}{223}{}%
-\contentsline {section}{Torn-Out Spaces}{224}{}%
-\contentsline {section}{Cada voz cuenta igual}{225}{}%
-\contentsline {section}{Too Smart for Your Own Good}{226}{}%
-\contentsline {section}{Espectador de mi propia vida}{227}{}%
-\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{229}{}%
-\contentsline {section}{Fantasma de quien no es}{230}{}%
-\contentsline {section}{Across-Ticks}{231}{}%
-\contentsline {section}{Carried Away}{232}{}%
-\contentsline {section}{Deserve}{234}{}%
-\contentsline {section}{Crave Stimuli (rave)}{235}{}%
-\contentsline {section}{Frisson}{236}{}%
-\contentsline {section}{Keep On Rolling}{237}{}%
-\contentsline {section}{Roule encore}{238}{}%
-\contentsline {section}{Loose (rave)}{239}{}%
-\contentsline {section}{Soundwall}{240}{}%
-\contentsline {section}{Never Fall}{241}{}%
-\contentsline {section}{The Lamp Is On}{242}{}%
-\contentsline {section}{Chopped Call-and-Response}{243}{}%
-\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{245}{}%
-\contentsline {section}{Ninety-Six Static}{246}{}%
-\contentsline {section}{Vaina en Græville}{247}{}%
-\contentsline {section}{Pálpitos prohibidos}{248}{}%
-\contentsline {section}{Cabeza Perdida}{249}{}%
-\contentsline {section}{Cuatro Maneras}{250}{}%
-\contentsline {section}{Purple Lace Stance}{251}{}%
-\contentsline {section}{Soap Line Logic}{252}{}%
-\contentsline {section}{Vida simple}{253}{}%
-\contentsline {section}{Living Fantasies (electronic)}{254}{}%
-\contentsline {section}{The Wrong Map}{255}{}%
-\contentsline {section}{The Fault in Your Character (EBD)}{256}{}%
-\contentsline {section}{Mundos internos}{257}{}%
-\contentsline {section}{Inner Space}{258}{}%
-\contentsline {section}{The Unreached Crush}{259}{}%
-\contentsline {section}{Vueltas y vueltas}{260}{}%
-\contentsline {section}{Iron Pulse}{261}{}%
-\contentsline {section}{Static Lullaby}{262}{}%
-\contentsline {section}{Celebrate the Child}{263}{}%
-\contentsline {section}{Bound for Guayaquil}{264}{}%
-\contentsline {section}{Hold Still A Moment}{265}{}%
-\contentsline {part}{\partnumberline {VI}Street Corner Riot}{267}{}%
-\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{271}{}%
-\contentsline {section}{Je hais ma haine}{272}{}%
-\contentsline {section}{Dig}{273}{}%
-\contentsline {section}{Peccato bello}{274}{}%
-\contentsline {section}{Comfort Zones}{275}{}%
-\contentsline {section}{Kein Feuer}{276}{}%
-\contentsline {section}{Street Corner Zambomba}{277}{}%
-\contentsline {section}{Pacificate}{278}{}%
-\contentsline {section}{Jadhibiat Diana Alkhasa}{279}{}%
-\contentsline {section}{Ik schreef mijn naam in}{280}{}%
-\contentsline {section}{Liis Talveuks}{281}{}%
-\contentsline {section}{Тепло без якоря}{282}{}%
-\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{283}{}%
+\contentsline {chapter}{\chapternumberline {11}Lyrical Trance \& Techno}{191}{}%
+\contentsline {section}{Iros de risk}{192}{}%
+\contentsline {section}{Si pienso}{193}{}%
+\contentsline {section}{E numa lah}{194}{}%
+\contentsline {section}{Círculo Convexo}{195}{}%
+\contentsline {section}{Jugando}{196}{}%
+\contentsline {section}{Alarm Cabinet}{197}{}%
+\contentsline {section}{Pared fría}{198}{}%
+\contentsline {section}{Crave Stimuli}{199}{}%
+\contentsline {section}{Kapu Lema}{200}{}%
+\contentsline {section}{If You Don’t Need It}{201}{}%
+\contentsline {section}{In That Moment}{202}{}%
+\contentsline {section}{New // Old}{203}{}%
+\contentsline {section}{Wetzing Sacquia}{204}{}%
+\contentsline {section}{Longing Is Safe}{205}{}%
+\contentsline {section}{The Wanting Remains}{206}{}%
+\contentsline {section}{Expert at Staying Right Here}{207}{}%
+\contentsline {section}{A Sunset from a Warm Day (Trance / Eurodance)}{208}{}%
+\contentsline {chapter}{\chapternumberline {12}Lyrical Dubstep}{209}{}%
+\contentsline {section}{Al despertar}{210}{}%
+\contentsline {section}{Jag avskyr}{211}{}%
+\contentsline {section}{Svarta Ögon}{212}{}%
+\contentsline {section}{Svarta Ögon Skena}{213}{}%
+\contentsline {section}{Vakning}{214}{}%
+\contentsline {section}{Papelito Chiquito}{215}{}%
+\contentsline {section}{Septiembre}{216}{}%
+\contentsline {section}{Vulnerable}{217}{}%
+\contentsline {section}{A Coffee Not Shared}{218}{}%
+\contentsline {section}{Loose}{219}{}%
+\contentsline {section}{La duda - por qué}{220}{}%
+\contentsline {section}{Papel en la escalera}{221}{}%
+\contentsline {section}{Keep Me}{222}{}%
+\contentsline {section}{Stimuli}{223}{}%
+\contentsline {section}{Routes Keep Moving}{224}{}%
+\contentsline {section}{Blank Scraps}{225}{}%
+\contentsline {section}{Torn-Out Spaces}{226}{}%
+\contentsline {section}{Cada voz cuenta igual}{227}{}%
+\contentsline {section}{Too Smart for Your Own Good}{228}{}%
+\contentsline {section}{Espectador de mi propia vida}{229}{}%
+\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{231}{}%
+\contentsline {section}{Fantasma de quien no es}{232}{}%
+\contentsline {section}{Across-Ticks}{233}{}%
+\contentsline {section}{Carried Away}{234}{}%
+\contentsline {section}{Deserve}{236}{}%
+\contentsline {section}{Crave Stimuli (rave)}{237}{}%
+\contentsline {section}{Frisson}{238}{}%
+\contentsline {section}{Keep On Rolling}{239}{}%
+\contentsline {section}{Roule encore}{240}{}%
+\contentsline {section}{Loose (rave)}{241}{}%
+\contentsline {section}{Soundwall}{242}{}%
+\contentsline {section}{Never Fall}{243}{}%
+\contentsline {section}{The Lamp Is On}{244}{}%
+\contentsline {section}{Chopped Call-and-Response}{245}{}%
+\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{247}{}%
+\contentsline {section}{Ninety-Six Static}{248}{}%
+\contentsline {section}{Vaina en Græville}{249}{}%
+\contentsline {section}{Pálpitos prohibidos}{250}{}%
+\contentsline {section}{Cabeza Perdida}{251}{}%
+\contentsline {section}{Cuatro Maneras}{252}{}%
+\contentsline {section}{Purple Lace Stance}{253}{}%
+\contentsline {section}{Soap Line Logic}{254}{}%
+\contentsline {section}{Vida simple}{255}{}%
+\contentsline {section}{Living Fantasies (electronic)}{256}{}%
+\contentsline {section}{The Wrong Map}{257}{}%
+\contentsline {section}{The Fault in Your Character (EBD)}{258}{}%
+\contentsline {section}{Mundos internos}{259}{}%
+\contentsline {section}{Inner Space}{260}{}%
+\contentsline {section}{The Unreached Crush}{261}{}%
+\contentsline {section}{Vueltas y vueltas}{262}{}%
+\contentsline {section}{Iron Pulse}{263}{}%
+\contentsline {section}{Static Lullaby}{264}{}%
+\contentsline {section}{Celebrate the Child}{265}{}%
+\contentsline {section}{Bound for Guayaquil}{266}{}%
+\contentsline {section}{Hold Still A Moment}{267}{}%
+\contentsline {section}{Conspiracy of Breathing}{268}{}%
+\contentsline {part}{\partnumberline {VI}Street Corner Riot}{269}{}%
+\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{273}{}%
+\contentsline {section}{Je hais ma haine}{274}{}%
+\contentsline {section}{Dig}{275}{}%
+\contentsline {section}{Peccato bello}{276}{}%
+\contentsline {section}{Comfort Zones}{277}{}%
+\contentsline {section}{Kein Feuer}{278}{}%
+\contentsline {section}{Street Corner Zambomba}{279}{}%
+\contentsline {section}{Pacificate}{280}{}%
+\contentsline {section}{Jadhibiat Diana Alkhasa}{281}{}%
+\contentsline {section}{Ik schreef mijn naam in}{282}{}%
+\contentsline {section}{Liis Talveuks}{283}{}%
+\contentsline {section}{Тепло без якоря}{284}{}%
+\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{285}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -274,7 +279,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{284}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{286}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -285,15 +290,37 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{Xumi}{285}{}%
-\contentsline {section}{Tres Ciutats, Una Veu}{286}{}%
-\contentsline {section}{dij Schdzjarvk}{287}{}%
-\contentsline {section}{Doopi-Do-Doos}{288}{}%
-\contentsline {section}{Anama'inreesü tüa}{289}{}%
-\contentsline {section}{Kijana Msomi (short)}{290}{}%
-\contentsline {section}{Kelidi Degar}{291}{}%
-\contentsline {section}{Binwe, Jan-Alan}{292}{}%
-\contentsline {section}{Iníon an fhoghlaí mhara}{293}{}%
-\contentsline {section}{En upersonlig skjebne}{294}{}%
-\contentsline {section}{Αοιδό δε θα ʼχεις}{295}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{297}{}%
+\contentsline {section}{Xumi}{287}{}%
+\contentsline {section}{Tres Ciutats, Una Veu}{288}{}%
+\contentsline {section}{dij Schdzjarvk}{289}{}%
+\contentsline {section}{Doopi-Do-Doos}{290}{}%
+\contentsline {section}{Anama'inreesü tüa}{291}{}%
+\contentsline {section}{Kijana Msomi (short)}{292}{}%
+\contentsline {section}{Kelidi Degar}{293}{}%
+\contentsline {section}{Binwe, Jan-Alan}{294}{}%
+\contentsline {section}{Iníon an fhoghlaí mhara}{295}{}%
+\contentsline {section}{En upersonlig skjebne}{296}{}%
+\contentsline {section}{Αοιδό δε θα ʼχεις}{297}{}%
+\contentsline {section}{\textchinese {年輕龍} (Nin hing lung)}{298}{}%
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong, Riot)}{299}{}%
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\xpg@aux {}{chinese}
+\xpg@aux {}{english}
+\contentsline {section}{Sei peso}{300}{}%
+\contentsline {section}{Die gety kom nog in}{301}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{303}{}%

@@ -76,6 +76,7 @@
 \contentsline {section}{Fallen}{81}{}%
 \contentsline {section}{Vamos a la deriva}{82}{}%
 \contentsline {section}{Tres noches de verano}{83}{}%
+\contentsline {section}{Quest and Thrill}{84}{}%
 \contentsline {part}{\partnumberline {III}Self}{85}{}%
 \contentsline {chapter}{\chapternumberline {7}Restless Mind}{87}{}%
 \contentsline {section}{The Wrong Map}{88}{}%
@@ -98,6 +99,7 @@
 \contentsline {section}{Victless Crime}{105}{}%
 \contentsline {section}{Longing Is Safe}{106}{}%
 \contentsline {section}{Noviembre}{107}{}%
+\contentsline {section}{Conspiracy of Breathing}{108}{}%
 \contentsline {chapter}{\chapternumberline {8}Essays and Reckonings}{109}{}%
 \contentsline {section}{History Witnessed Live}{110}{}%
 \contentsline {section}{Used to Say}{111}{}%

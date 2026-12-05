@@ -15,200 +15,214 @@
 \contentsline {section}{Tuit y Ceniza}{18}{}%
 \contentsline {section}{Two Faces in the Ledger}{19}{}%
 \contentsline {section}{Two Women One Case}{20}{}%
-\contentsline {part}{\partnumberline {II}Tropical latina}{21}{}%
-\contentsline {chapter}{\chapternumberline {2}Montuno \& Brass}{25}{}%
-\contentsline {section}{Padre Peter}{26}{}%
-\contentsline {section}{Morocho}{27}{}%
-\contentsline {section}{Bajo La Tricolor}{28}{}%
-\contentsline {section}{Calle Tumbao}{29}{}%
-\contentsline {section}{Callejón Azul}{30}{}%
-\contentsline {section}{Clave and Chrome}{31}{}%
-\contentsline {section}{Co Co Co Co}{32}{}%
-\contentsline {section}{Diamond Depth August}{33}{}%
-\contentsline {section}{Espejo Luminoso}{34}{}%
-\contentsline {section}{Güiro quemado}{35}{}%
-\contentsline {section}{Límite sincopado}{37}{}%
-\contentsline {section}{Memory Wakes}{39}{}%
-\contentsline {section}{Secreto de padre}{41}{}%
-\contentsline {section}{Tu puro vivir}{43}{}%
-\contentsline {section}{Wild Cat, Wild Flower}{44}{}%
-\contentsline {section}{Run, Little Benny}{45}{}%
-\contentsline {section}{Sigue Rumbeando}{46}{}%
-\contentsline {section}{La puerta abierta}{47}{}%
-\contentsline {chapter}{\chapternumberline {3}Cumbia \& Vallenato}{49}{}%
-\contentsline {section}{El mejor delito}{50}{}%
-\contentsline {section}{Líneas grises}{51}{}%
-\contentsline {section}{Una locura}{52}{}%
-\contentsline {section}{At The Cabin}{54}{}%
-\contentsline {section}{Bogotá}{55}{}%
-\contentsline {section}{Bogotá Bajo Tierra}{56}{}%
-\contentsline {section}{Cabin at Sunrise}{57}{}%
-\contentsline {section}{Colombia, Tu Papá}{58}{}%
-\contentsline {section}{Dejándome llevar}{59}{}%
-\contentsline {section}{Los buenos somos más}{60}{}%
-\contentsline {section}{MACAW Alza Vuelo}{61}{}%
-\contentsline {section}{Monstruo Ciudad}{62}{}%
-\contentsline {section}{Sal de la tierra}{63}{}%
-\contentsline {section}{Tambor y Gaita}{64}{}%
-\contentsline {section}{Tri-Spine País}{65}{}%
-\contentsline {section}{Cheese Spoon Paseo}{66}{}%
-\contentsline {section}{Kasha Call}{67}{}%
-\contentsline {section}{Call of Lore}{68}{}%
-\contentsline {chapter}{\chapternumberline {4}Dembow, Dancehall \& Reggae}{69}{}%
-\contentsline {section}{Duda en Pirabita}{70}{}%
-\contentsline {section}{Doble-J}{72}{}%
-\contentsline {section}{El hilo}{73}{}%
-\contentsline {section}{Cross Between}{74}{}%
-\contentsline {section}{Adi In The Locker}{75}{}%
-\contentsline {section}{Chocolate Frío}{76}{}%
-\contentsline {section}{Lo que queda}{77}{}%
-\contentsline {section}{Multiply the Delay}{78}{}%
-\contentsline {section}{Piel / Stimuli}{79}{}%
-\contentsline {section}{Seven Men Deep}{80}{}%
-\contentsline {section}{We Knew the Terms}{81}{}%
-\contentsline {chapter}{\chapternumberline {5}Brasil: Bossa, Forró \& Piseiro}{83}{}%
-\contentsline {section}{Twenty Thirteen Scripts}{84}{}%
-\contentsline {section}{De igual pra igual}{85}{}%
-\contentsline {section}{Call Me Xumi}{86}{}%
-\contentsline {section}{Founding Footing in Barcelona}{87}{}%
-\contentsline {section}{Dividir a cama}{88}{}%
-\contentsline {section}{Golden at the Shore}{89}{}%
-\contentsline {section}{Let the Clock Slow Down}{90}{}%
-\contentsline {section}{Not a Favor}{91}{}%
-\contentsline {part}{\partnumberline {III}Hispana (otros)}{93}{}%
-\contentsline {chapter}{\chapternumberline {6}Tango, Milonga \& the Air Jaguar}{97}{}%
-\contentsline {section}{Dapich Sápica}{98}{}%
-\contentsline {section}{Espero}{99}{}%
-\contentsline {section}{El Air Jaguar}{100}{}%
-\contentsline {section}{Este mar es azul sin disculpa}{101}{}%
-\contentsline {section}{La frazada}{102}{}%
-\contentsline {section}{La sabana y el cerro}{103}{}%
-\contentsline {section}{Mates and Rivers}{104}{}%
-\contentsline {section}{Ninguno de los dos}{105}{}%
-\contentsline {section}{Pieza en vuelo}{106}{}%
-\contentsline {section}{Vuelvo al sillón}{107}{}%
-\contentsline {chapter}{\chapternumberline {7}Andean Valses: Bambuco, Pasillo, and Others}{109}{}%
-\contentsline {section}{Pilar Venegas}{110}{}%
-\contentsline {section}{Ciudad Índigo}{111}{}%
-\contentsline {section}{La Casa y el Viento}{112}{}%
-\contentsline {section}{La perrilla (pasillo)}{113}{}%
-\contentsline {section}{Nueva Concordia}{114}{}%
-\contentsline {section}{Red Bag Chichería}{115}{}%
-\contentsline {section}{The Healer and the Hurting}{116}{}%
-\contentsline {section}{Tiny Suits}{117}{}%
-\contentsline {section}{Viejo Bambuco}{118}{}%
-\contentsline {section}{Pirabita View}{119}{}%
-\contentsline {section}{Kvar i mig}{120}{}%
-\contentsline {section}{Sané mirando tus ojos}{121}{}%
-\contentsline {section}{Amor, contra todo}{122}{}%
-\contentsline {section}{Amor, sin gloria}{123}{}%
-\contentsline {section}{The Condor Line}{124}{}%
-\contentsline {section}{Demasiado rola}{125}{}%
-\contentsline {section}{Pan y vino}{126}{}%
-\contentsline {section}{Canto en la memoria}{127}{}%
-\contentsline {section}{Demasiado rola (Remix)}{128}{}%
-\contentsline {chapter}{\chapternumberline {8}Bolero \& Ballad}{129}{}%
-\contentsline {section}{Chiq}{130}{}%
-\contentsline {section}{Hombre de sociedad}{131}{}%
-\contentsline {section}{La sombra y el futuro}{132}{}%
-\contentsline {section}{Lo que la ciudad no pregunta}{133}{}%
-\contentsline {section}{Villegas de Scholer}{134}{}%
-\contentsline {section}{Irrelevant Conversations}{135}{}%
-\contentsline {section}{Ciudad Prestada}{136}{}%
-\contentsline {section}{Connection}{138}{}%
-\contentsline {section}{Dos Pesos}{139}{}%
-\contentsline {section}{El final del verano (bolero)}{140}{}%
-\contentsline {section}{Los rebotes}{141}{}%
-\contentsline {section}{Tres tazas de café frío}{142}{}%
-\contentsline {section}{Two Storms in One Sky}{143}{}%
-\contentsline {section}{Un día}{144}{}%
-\contentsline {section}{No me debes nada}{145}{}%
-\contentsline {section}{La distancia justa}{146}{}%
-\contentsline {section}{Soledad y Compañía}{147}{}%
-\contentsline {section}{Line of Fire}{148}{}%
-\contentsline {chapter}{\chapternumberline {9}Corridos \& Rock en Español}{149}{}%
-\contentsline {section}{Gustavo Cerati que no estás con nosotros}{150}{}%
-\contentsline {section}{Corona de alambre}{151}{}%
-\contentsline {section}{Cuando despega la tormenta}{153}{}%
-\contentsline {section}{El corrido de Carlson}{154}{}%
-\contentsline {section}{Pizza on the Table}{155}{}%
-\contentsline {section}{¿Aceptás el trato?}{156}{}%
-\contentsline {section}{All Good}{157}{}%
-\contentsline {section}{Barcelona Turnaround}{158}{}%
-\contentsline {section}{Memoria de humo}{159}{}%
-\contentsline {section}{Tambor de Sombra}{160}{}%
-\contentsline {section}{Ventana de noviembre}{161}{}%
-\contentsline {section}{Se Acabó la Discusión}{162}{}%
-\contentsline {section}{Noche Larga}{163}{}%
-\contentsline {section}{Lo siento de otra manera}{164}{}%
-\contentsline {section}{Noviembre}{165}{}%
-\contentsline {section}{La historia se corta}{166}{}%
-\contentsline {section}{Ceremonia}{167}{}%
-\contentsline {part}{\partnumberline {IV}World Music}{169}{}%
-\contentsline {chapter}{\chapternumberline {10}The Orchestral \& Anthem Wing}{173}{}%
-\contentsline {section}{Aconteceres}{174}{}%
-\contentsline {section}{Ugenito: A Traveler’s Götterdämmerung}{175}{}%
-\contentsline {section}{Columbia's Standard}{177}{}%
-\contentsline {section}{Columbia, Ride On}{178}{}%
-\contentsline {section}{Cuore In Guerra}{179}{}%
-\contentsline {section}{Grand Orchestra Ballad}{180}{}%
-\contentsline {section}{Lutz de la Tèrra}{181}{}%
-\contentsline {section}{Midnight Carnival Split}{182}{}%
-\contentsline {section}{Moonlit Caravan}{183}{}%
-\contentsline {section}{Parará Pa Pa}{184}{}%
-\contentsline {section}{Patria Invicta}{185}{}%
-\contentsline {section}{Saulon Forecast}{186}{}%
-\contentsline {section}{Seven Bright Banners}{187}{}%
-\contentsline {section}{Sunlit Gem Music}{188}{}%
-\contentsline {section}{The Great Gatsby}{189}{}%
-\contentsline {section}{Orinoco Crown}{190}{}%
-\contentsline {section}{No Griot for Thee}{191}{}%
-\contentsline {section}{Μομπούτη, αμάν}{192}{}%
-\contentsline {section}{Marchan las hormigas}{193}{}%
-\contentsline {chapter}{\chapternumberline {11}Chant \& Bardcore}{195}{}%
-\contentsline {section}{The Laws of Hospitality}{196}{}%
-\contentsline {section}{The Laws of the Stranger}{197}{}%
-\contentsline {section}{Dead Sea's Barren Dreams}{198}{}%
-\contentsline {section}{Keep the Vow}{199}{}%
-\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{200}{}%
-\contentsline {section}{Succubus Portrait}{201}{}%
-\contentsline {section}{Antiphona: De Atheismi Utilitate}{202}{}%
-\contentsline {section}{Black Stone Map}{203}{}%
-\contentsline {section}{Matena Signo}{204}{}%
-\contentsline {section}{Stellae Ex Pulvere}{205}{}%
-\contentsline {section}{Three Realms, Four Rites}{206}{}%
-\contentsline {section}{Under Aachen Sky}{208}{}%
-\contentsline {section}{Hear!}{209}{}%
-\contentsline {section}{I Found You}{210}{}%
-\contentsline {section}{You Found Me}{211}{}%
-\contentsline {section}{Paths of Grief}{212}{}%
-\contentsline {section}{Paths of Grief}{213}{}%
-\contentsline {section}{Ero Cras}{214}{}%
-\contentsline {section}{Cantar di Gladiel e Mombutu}{215}{}%
-\contentsline {chapter}{\chapternumberline {12}Sylvia’s Italian Diary}{217}{}%
-\contentsline {section}{Casa non è}{218}{}%
-\contentsline {section}{Choosing Here}{220}{}%
-\contentsline {section}{Peccato d'aprile}{222}{}%
-\contentsline {section}{Qualcosa di vero}{224}{}%
-\contentsline {section}{Resto qui}{226}{}%
-\contentsline {section}{Sa fiamma}{228}{}%
-\contentsline {section}{Il più bello del liceo}{230}{}%
-\contentsline {section}{Elmetto azzurro}{231}{}%
-\contentsline {chapter}{\chapternumberline {13}European Threads — French \& Nordic}{233}{}%
-\contentsline {section}{Swedish Pages}{234}{}%
-\contentsline {section}{Beside the Storm}{235}{}%
-\contentsline {section}{Diana porte sa propre gravité}{236}{}%
-\contentsline {section}{Hangar at Olaya}{237}{}%
-\contentsline {section}{Le Rêve des Autres}{238}{}%
-\contentsline {section}{Nyckelharpa Under Asfalt}{239}{}%
-\contentsline {section}{Tallinn, Standing Still}{240}{}%
-\contentsline {section}{Valise sur le tarmac}{241}{}%
-\contentsline {section}{Min enda röst}{242}{}%
-\contentsline {section}{The Same Colombia}{243}{}%
-\contentsline {chapter}{\chapternumberline {14}African Voices}{245}{}%
-\contentsline {section}{Moon in the Frame}{246}{}%
-\contentsline {section}{Stone Wall Portrait}{247}{}%
-\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{248}{}%
+\contentsline {section}{Treinta y un reinos}{21}{}%
+\contentsline {part}{\partnumberline {II}Tropical latina}{23}{}%
+\contentsline {chapter}{\chapternumberline {2}Montuno \& Brass}{27}{}%
+\contentsline {section}{Padre Peter}{28}{}%
+\contentsline {section}{Morocho}{29}{}%
+\contentsline {section}{Bajo La Tricolor}{30}{}%
+\contentsline {section}{Calle Tumbao}{31}{}%
+\contentsline {section}{Callejón Azul}{32}{}%
+\contentsline {section}{Clave and Chrome}{33}{}%
+\contentsline {section}{Co Co Co Co}{34}{}%
+\contentsline {section}{Diamond Depth August}{35}{}%
+\contentsline {section}{Espejo Luminoso}{36}{}%
+\contentsline {section}{Güiro quemado}{37}{}%
+\contentsline {section}{Límite sincopado}{39}{}%
+\contentsline {section}{Memory Wakes}{41}{}%
+\contentsline {section}{Secreto de padre}{43}{}%
+\contentsline {section}{Tu puro vivir}{45}{}%
+\contentsline {section}{Wild Cat, Wild Flower}{46}{}%
+\contentsline {section}{Run, Little Benny}{47}{}%
+\contentsline {section}{Sigue Rumbeando}{48}{}%
+\contentsline {section}{La puerta abierta}{49}{}%
+\contentsline {section}{De Mandalay a San Carlos}{50}{}%
+\contentsline {chapter}{\chapternumberline {3}Cumbia \& Vallenato}{51}{}%
+\contentsline {section}{El mejor delito}{52}{}%
+\contentsline {section}{Líneas grises}{53}{}%
+\contentsline {section}{Una locura}{54}{}%
+\contentsline {section}{At The Cabin}{56}{}%
+\contentsline {section}{Bogotá}{57}{}%
+\contentsline {section}{Bogotá Bajo Tierra}{58}{}%
+\contentsline {section}{Cabin at Sunrise}{59}{}%
+\contentsline {section}{Colombia, Tu Papá}{60}{}%
+\contentsline {section}{Dejándome llevar}{61}{}%
+\contentsline {section}{Los buenos somos más}{62}{}%
+\contentsline {section}{MACAW Alza Vuelo}{63}{}%
+\contentsline {section}{Monstruo Ciudad}{64}{}%
+\contentsline {section}{Sal de la tierra}{65}{}%
+\contentsline {section}{Tambor y Gaita}{66}{}%
+\contentsline {section}{Tri-Spine País}{67}{}%
+\contentsline {section}{Cheese Spoon Paseo}{68}{}%
+\contentsline {section}{Kasha Call}{69}{}%
+\contentsline {section}{Call of Lore}{70}{}%
+\contentsline {chapter}{\chapternumberline {4}Dembow, Dancehall \& Reggae}{71}{}%
+\contentsline {section}{Duda en Pirabita}{72}{}%
+\contentsline {section}{Doble-J}{74}{}%
+\contentsline {section}{El hilo}{75}{}%
+\contentsline {section}{Cross Between}{76}{}%
+\contentsline {section}{Adi In The Locker}{77}{}%
+\contentsline {section}{Chocolate Frío}{78}{}%
+\contentsline {section}{Lo que queda}{79}{}%
+\contentsline {section}{Multiply the Delay}{80}{}%
+\contentsline {section}{Piel / Stimuli}{81}{}%
+\contentsline {section}{Seven Men Deep}{82}{}%
+\contentsline {section}{We Knew the Terms}{83}{}%
+\contentsline {chapter}{\chapternumberline {5}Brasil: Bossa, Forró \& Piseiro}{85}{}%
+\contentsline {section}{Twenty Thirteen Scripts}{86}{}%
+\contentsline {section}{De igual pra igual}{87}{}%
+\contentsline {section}{Call Me Xumi}{88}{}%
+\contentsline {section}{Founding Footing in Barcelona}{89}{}%
+\contentsline {section}{Dividir a cama}{90}{}%
+\contentsline {section}{Golden at the Shore}{91}{}%
+\contentsline {section}{Let the Clock Slow Down}{92}{}%
+\contentsline {section}{Not a Favor}{93}{}%
+\contentsline {part}{\partnumberline {III}Hispana (otros)}{95}{}%
+\contentsline {chapter}{\chapternumberline {6}Tango, Milonga \& the Air Jaguar}{99}{}%
+\contentsline {section}{Dapich Sápica}{100}{}%
+\contentsline {section}{Espero}{101}{}%
+\contentsline {section}{El Air Jaguar}{102}{}%
+\contentsline {section}{Este mar es azul sin disculpa}{103}{}%
+\contentsline {section}{La frazada}{104}{}%
+\contentsline {section}{La sabana y el cerro}{105}{}%
+\contentsline {section}{Mates and Rivers}{106}{}%
+\contentsline {section}{Ninguno de los dos}{107}{}%
+\contentsline {section}{Pieza en vuelo}{108}{}%
+\contentsline {section}{Vuelvo al sillón}{109}{}%
+\contentsline {chapter}{\chapternumberline {7}Andean Valses: Bambuco, Pasillo, and Others}{111}{}%
+\contentsline {section}{Pilar Venegas}{112}{}%
+\contentsline {section}{Ciudad Índigo}{113}{}%
+\contentsline {section}{La Casa y el Viento}{114}{}%
+\contentsline {section}{La perrilla (pasillo)}{115}{}%
+\contentsline {section}{Nueva Concordia}{116}{}%
+\contentsline {section}{Red Bag Chichería}{117}{}%
+\contentsline {section}{The Healer and the Hurting}{118}{}%
+\contentsline {section}{Tiny Suits}{119}{}%
+\contentsline {section}{Viejo Bambuco}{120}{}%
+\contentsline {section}{Pirabita View}{121}{}%
+\contentsline {section}{Kvar i mig}{122}{}%
+\contentsline {section}{Sané mirando tus ojos}{123}{}%
+\contentsline {section}{Amor, contra todo}{124}{}%
+\contentsline {section}{Amor, sin gloria}{125}{}%
+\contentsline {section}{The Condor Line}{126}{}%
+\contentsline {section}{Demasiado rola}{127}{}%
+\contentsline {section}{Pan y vino}{128}{}%
+\contentsline {section}{Canto en la memoria}{129}{}%
+\contentsline {section}{Demasiado rola (Remix)}{130}{}%
+\contentsline {chapter}{\chapternumberline {8}Bolero \& Ballad}{131}{}%
+\contentsline {section}{Chiq}{132}{}%
+\contentsline {section}{Hombre de sociedad}{133}{}%
+\contentsline {section}{La sombra y el futuro}{134}{}%
+\contentsline {section}{Lo que la ciudad no pregunta}{135}{}%
+\contentsline {section}{Villegas de Scholer}{136}{}%
+\contentsline {section}{Irrelevant Conversations}{137}{}%
+\contentsline {section}{Ciudad Prestada}{138}{}%
+\contentsline {section}{Connection}{140}{}%
+\contentsline {section}{Dos Pesos}{141}{}%
+\contentsline {section}{El final del verano (bolero)}{142}{}%
+\contentsline {section}{Los rebotes}{143}{}%
+\contentsline {section}{Tres tazas de café frío}{144}{}%
+\contentsline {section}{Two Storms in One Sky}{145}{}%
+\contentsline {section}{Un día}{146}{}%
+\contentsline {section}{No me debes nada}{147}{}%
+\contentsline {section}{La distancia justa}{148}{}%
+\contentsline {section}{Soledad y Compañía}{149}{}%
+\contentsline {section}{Line of Fire}{150}{}%
+\contentsline {section}{Interrumpimos el boletín}{151}{}%
+\contentsline {chapter}{\chapternumberline {9}Corridos \& Rock en Español}{153}{}%
+\contentsline {section}{Gustavo Cerati que no estás con nosotros}{154}{}%
+\contentsline {section}{Corona de alambre}{155}{}%
+\contentsline {section}{Cuando despega la tormenta}{157}{}%
+\contentsline {section}{El corrido de Carlson}{158}{}%
+\contentsline {section}{Pizza on the Table}{159}{}%
+\contentsline {section}{¿Aceptás el trato?}{160}{}%
+\contentsline {section}{All Good}{161}{}%
+\contentsline {section}{Barcelona Turnaround}{162}{}%
+\contentsline {section}{Memoria de humo}{163}{}%
+\contentsline {section}{Tambor de Sombra}{164}{}%
+\contentsline {section}{Ventana de noviembre}{165}{}%
+\contentsline {section}{Se Acabó la Discusión}{166}{}%
+\contentsline {section}{Noche Larga}{167}{}%
+\contentsline {section}{Lo siento de otra manera}{168}{}%
+\contentsline {section}{Noviembre}{169}{}%
+\contentsline {section}{La historia se corta}{170}{}%
+\contentsline {section}{Ceremonia}{171}{}%
+\contentsline {part}{\partnumberline {IV}World Music}{173}{}%
+\contentsline {chapter}{\chapternumberline {10}The Orchestral \& Anthem Wing}{177}{}%
+\contentsline {section}{Aconteceres}{178}{}%
+\contentsline {section}{Ugenito: A Traveler’s Götterdämmerung}{179}{}%
+\contentsline {section}{Columbia's Standard}{181}{}%
+\contentsline {section}{Columbia, Ride On}{182}{}%
+\contentsline {section}{Cuore In Guerra}{183}{}%
+\contentsline {section}{Grand Orchestra Ballad}{184}{}%
+\contentsline {section}{Lutz de la Tèrra}{185}{}%
+\contentsline {section}{Midnight Carnival Split}{186}{}%
+\contentsline {section}{Moonlit Caravan}{187}{}%
+\contentsline {section}{Parará Pa Pa}{188}{}%
+\contentsline {section}{Patria Invicta}{189}{}%
+\contentsline {section}{Saulon Forecast}{190}{}%
+\contentsline {section}{Seven Bright Banners}{191}{}%
+\contentsline {section}{Sunlit Gem Music}{192}{}%
+\contentsline {section}{The Great Gatsby}{193}{}%
+\contentsline {section}{Orinoco Crown}{194}{}%
+\contentsline {section}{No Griot for Thee}{195}{}%
+\contentsline {section}{Μομπούτη, αμάν}{196}{}%
+\contentsline {section}{Marchan las hormigas}{197}{}%
+\contentsline {chapter}{\chapternumberline {11}Chant \& Bardcore}{199}{}%
+\contentsline {section}{The Laws of Hospitality}{200}{}%
+\contentsline {section}{The Laws of the Stranger}{201}{}%
+\contentsline {section}{Dead Sea's Barren Dreams}{202}{}%
+\contentsline {section}{Keep the Vow}{203}{}%
+\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{204}{}%
+\contentsline {section}{Succubus Portrait}{205}{}%
+\contentsline {section}{Antiphona: De Atheismi Utilitate}{206}{}%
+\contentsline {section}{Black Stone Map}{207}{}%
+\contentsline {section}{Matena Signo}{208}{}%
+\contentsline {section}{Stellae Ex Pulvere}{209}{}%
+\contentsline {section}{Three Realms, Four Rites}{210}{}%
+\contentsline {section}{Under Aachen Sky}{212}{}%
+\contentsline {section}{Hear!}{213}{}%
+\contentsline {section}{I Found You}{214}{}%
+\contentsline {section}{You Found Me}{215}{}%
+\contentsline {section}{Paths of Grief}{216}{}%
+\contentsline {section}{Paths of Grief}{217}{}%
+\contentsline {section}{Ero Cras}{218}{}%
+\contentsline {section}{Cantar di Gladiel e Mombutu}{219}{}%
+\contentsline {section}{Company or Guide}{220}{}%
+\contentsline {chapter}{\chapternumberline {12}Sylvia’s Italian Diary}{221}{}%
+\contentsline {section}{Casa non è}{222}{}%
+\contentsline {section}{Choosing Here}{224}{}%
+\contentsline {section}{Peccato d'aprile}{226}{}%
+\contentsline {section}{Qualcosa di vero}{228}{}%
+\contentsline {section}{Resto qui}{230}{}%
+\contentsline {section}{Sa fiamma}{232}{}%
+\contentsline {section}{Il più bello del liceo}{234}{}%
+\contentsline {section}{Elmetto azzurro}{235}{}%
+\contentsline {chapter}{\chapternumberline {13}Cisalpinia-Pedania}{237}{}%
+\contentsline {section}{Tre Italie sul biglietto}{238}{}%
+\contentsline {section}{La nave parte domani}{239}{}%
+\contentsline {section}{Doe firme}{240}{}%
+\contentsline {section}{El giornal de sera}{241}{}%
+\contentsline {section}{Tre casse par la Dalmazia}{242}{}%
+\contentsline {section}{De duabus cameris}{243}{}%
+\contentsline {section}{Turnano ’e nave}{244}{}%
+\contentsline {section}{Tri vuci ’ntâ radiu}{245}{}%
+\contentsline {chapter}{\chapternumberline {14}European Threads — French \& Nordic}{247}{}%
+\contentsline {section}{Swedish Pages}{248}{}%
+\contentsline {section}{Beside the Storm}{249}{}%
+\contentsline {section}{Diana porte sa propre gravité}{250}{}%
+\contentsline {section}{Hangar at Olaya}{251}{}%
+\contentsline {section}{Le Rêve des Autres}{252}{}%
+\contentsline {section}{Nyckelharpa Under Asfalt}{253}{}%
+\contentsline {section}{Tallinn, Standing Still}{254}{}%
+\contentsline {section}{Valise sur le tarmac}{255}{}%
+\contentsline {section}{Min enda röst}{256}{}%
+\contentsline {section}{The Same Colombia}{257}{}%
+\contentsline {section}{Talk for Talk's Sake}{258}{}%
+\contentsline {chapter}{\chapternumberline {15}African Voices}{259}{}%
+\contentsline {section}{Moon in the Frame}{260}{}%
+\contentsline {section}{Stone Wall Portrait}{261}{}%
+\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{262}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -229,17 +243,17 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Abulón (The Shadow Crown)}{249}{}%
-\contentsline {section}{Congo Ring}{250}{}%
-\contentsline {section}{Kijana Msomi}{251}{}%
-\contentsline {section}{Saffron Roof Smile}{252}{}%
-\contentsline {section}{Rise, Mande Jeli}{253}{}%
-\contentsline {section}{Twenty Ten Scripts}{255}{}%
-\contentsline {section}{Twenty Eleven Scripts}{256}{}%
-\contentsline {section}{The Song Walks On}{257}{}%
-\contentsline {chapter}{\chapternumberline {15}Asian Voices}{259}{}%
-\contentsline {section}{Adriana Tal Vez}{260}{}%
-\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{261}{}%
+\contentsline {section}{Abulón (The Shadow Crown)}{263}{}%
+\contentsline {section}{Congo Ring}{264}{}%
+\contentsline {section}{Kijana Msomi}{265}{}%
+\contentsline {section}{Saffron Roof Smile}{266}{}%
+\contentsline {section}{Rise, Mande Jeli}{267}{}%
+\contentsline {section}{Twenty Ten Scripts}{269}{}%
+\contentsline {section}{Twenty Eleven Scripts}{270}{}%
+\contentsline {section}{The Song Walks On}{271}{}%
+\contentsline {chapter}{\chapternumberline {16}Asian Voices}{273}{}%
+\contentsline {section}{Adriana Tal Vez}{274}{}%
+\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{275}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -258,13 +272,13 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Purple Under Dye}{262}{}%
-\contentsline {section}{The Night}{263}{}%
-\contentsline {section}{The Other Local Girl}{264}{}%
-\contentsline {section}{Whiteboard Queen}{266}{}%
-\contentsline {section}{Zahra in White}{267}{}%
-\contentsline {section}{Meet Me at Punta Espada}{268}{}%
-\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{269}{}%
+\contentsline {section}{Purple Under Dye}{276}{}%
+\contentsline {section}{The Night}{277}{}%
+\contentsline {section}{The Other Local Girl}{278}{}%
+\contentsline {section}{Whiteboard Queen}{280}{}%
+\contentsline {section}{Zahra in White}{281}{}%
+\contentsline {section}{Meet Me at Punta Espada}{282}{}%
+\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{283}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -277,8 +291,8 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Si pienso (Remastered)}{270}{}%
-\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{271}{}%
+\contentsline {section}{Si pienso (Remastered)}{284}{}%
+\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{285}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -299,7 +313,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{272}{}%
+\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{286}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -324,34 +338,41 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {chapter}{\chapternumberline {16}Sea Shanties}{273}{}%
-\contentsline {section}{Aurora by the Window}{274}{}%
-\contentsline {section}{Closer to the Stars}{275}{}%
-\contentsline {section}{The Storm that Breaks the Mast}{276}{}%
-\contentsline {section}{The Tucuxi (Heave Away, Grey Dolphin)}{277}{}%
-\contentsline {section}{Ten on the Watch (The Tucuxi Deckhand’s Shanty)}{279}{}%
-\contentsline {section}{Cast Off from Puerto Colombia (The Tucuxi Deckhand’s Shanty)}{280}{}%
-\contentsline {section}{No Cartagena Square}{281}{}%
-\contentsline {section}{Make a Harbor in Your Room}{282}{}%
-\contentsline {section}{A Borrowed Beat}{283}{}%
-\contentsline {chapter}{\chapternumberline {17}Chiptune, Ambient \& the Weird Edges}{285}{}%
-\contentsline {section}{Espectador de mi vida}{286}{}%
-\contentsline {section}{Miladi in the Dark}{287}{}%
-\contentsline {section}{Mobisarna}{288}{}%
-\contentsline {section}{E Numa Lah}{289}{}%
-\contentsline {section}{En la nube}{290}{}%
-\contentsline {section}{El juego}{291}{}%
-\contentsline {section}{Secret Fires (TrackB)}{292}{}%
-\contentsline {section}{She'll let you know}{293}{}%
-\contentsline {section}{Archivist's Map}{294}{}%
-\contentsline {section}{Badabum bin}{295}{}%
-\contentsline {section}{Claim Ledger Drift}{296}{}%
-\contentsline {section}{Cyan Eyes in Moss (Bioluminescent Vigil)}{297}{}%
-\contentsline {section}{Post-Capitalist Lonely}{298}{}%
-\contentsline {section}{TrackB}{299}{}%
-\contentsline {section}{Red and Yellow}{300}{}%
-\contentsline {section}{Tiempo Real}{301}{}%
-\contentsline {section}{Sudden Stop}{302}{}%
-\contentsline {section}{Reverent Resolution}{303}{}%
-\contentsline {section}{Almost Home}{304}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{305}{}%
+\contentsline {chapter}{\chapternumberline {17}Pacific Voices}{287}{}%
+\contentsline {section}{Fortuna, Let Your Coastlines Sing}{288}{}%
+\contentsline {section}{Stars Above the Foam}{289}{}%
+\contentsline {section}{Tres voces en la montaña}{290}{}%
+\contentsline {section}{La lengua del camino}{291}{}%
+\contentsline {section}{Le vin de moro}{292}{}%
+\contentsline {chapter}{\chapternumberline {18}Sea Shanties}{293}{}%
+\contentsline {section}{Aurora by the Window}{294}{}%
+\contentsline {section}{Closer to the Stars}{295}{}%
+\contentsline {section}{The Storm that Breaks the Mast}{296}{}%
+\contentsline {section}{The Tucuxi (Heave Away, Grey Dolphin)}{297}{}%
+\contentsline {section}{Ten on the Watch (The Tucuxi Deckhand’s Shanty)}{299}{}%
+\contentsline {section}{Cast Off from Puerto Colombia (The Tucuxi Deckhand’s Shanty)}{300}{}%
+\contentsline {section}{No Cartagena Square}{301}{}%
+\contentsline {section}{Make a Harbor in Your Room}{302}{}%
+\contentsline {section}{A Borrowed Beat}{303}{}%
+\contentsline {chapter}{\chapternumberline {19}Chiptune, Ambient \& the Weird Edges}{305}{}%
+\contentsline {section}{Espectador de mi vida}{306}{}%
+\contentsline {section}{Miladi in the Dark}{307}{}%
+\contentsline {section}{Mobisarna}{308}{}%
+\contentsline {section}{E Numa Lah}{309}{}%
+\contentsline {section}{En la nube}{310}{}%
+\contentsline {section}{El juego}{311}{}%
+\contentsline {section}{Secret Fires (TrackB)}{312}{}%
+\contentsline {section}{She'll let you know}{313}{}%
+\contentsline {section}{Archivist's Map}{314}{}%
+\contentsline {section}{Badabum bin}{315}{}%
+\contentsline {section}{Claim Ledger Drift}{316}{}%
+\contentsline {section}{Cyan Eyes in Moss (Bioluminescent Vigil)}{317}{}%
+\contentsline {section}{Post-Capitalist Lonely}{318}{}%
+\contentsline {section}{TrackB}{319}{}%
+\contentsline {section}{Red and Yellow}{320}{}%
+\contentsline {section}{Tiempo Real}{321}{}%
+\contentsline {section}{Sudden Stop}{322}{}%
+\contentsline {section}{Reverent Resolution}{323}{}%
+\contentsline {section}{Almost Home}{324}{}%
+\contentsline {section}{Quest and Thrill}{325}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{327}{}%

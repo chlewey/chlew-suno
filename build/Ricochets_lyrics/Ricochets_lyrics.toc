@@ -72,15 +72,16 @@
 \contentsline {section}{Didn't You Learn Your Lesson?}{80}{}%
 \contentsline {section}{C'est dommage}{81}{}%
 \contentsline {section}{I Needed Him to Be Guilty}{82}{}%
-\contentsline {section}{Swim Pool Submit}{83}{}%
-\contentsline {section}{Tiny Suits}{84}{}%
-\contentsline {section}{The Second Kind of Fool}{85}{}%
-\contentsline {section}{Seven-Sixteenths}{86}{}%
-\contentsline {section}{Keep Your Eyes Open}{87}{}%
-\contentsline {section}{Wrong Enough}{88}{}%
-\contentsline {section}{Still Not Fair}{89}{}%
-\contentsline {section}{Sargento Michael Pierce}{90}{}%
-\contentsline {section}{For Keaton}{91}{}%
+\contentsline {section}{Keep Your Course Through the Blue}{83}{}%
+\contentsline {section}{Swim Pool Submit}{84}{}%
+\contentsline {section}{Tiny Suits}{85}{}%
+\contentsline {section}{The Second Kind of Fool}{86}{}%
+\contentsline {section}{Seven-Sixteenths}{87}{}%
+\contentsline {section}{Keep Your Eyes Open}{88}{}%
+\contentsline {section}{Wrong Enough}{89}{}%
+\contentsline {section}{Still Not Fair}{90}{}%
+\contentsline {section}{Sargento Michael Pierce}{91}{}%
+\contentsline {section}{For Keaton}{92}{}%
 \contentsline {chapter}{\chapternumberline {8}Inspired}{93}{}%
 \contentsline {section}{El corrido de Carlson}{94}{}%
 \contentsline {section}{Two Faces in the Ledger}{95}{}%
