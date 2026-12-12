@@ -11,6 +11,7 @@
  - you're a good man, thomas
  - conspiracy of breathing
  - quest and thrill
+ - what's the fun in it
 
 ### Adapted by IA
  - urban signal -- addapted by Grok from *dreaming is cheap* by tightening meter
@@ -275,6 +276,13 @@ _(none)_
  - a place to dwell -- the same draft, rendered by ChatGPT
  - lucía saw -- written by Suno from a travellog version of the *Thomas' Entourage* companion notes (Thomas south through Frankfurt, Johannesburg and Cape Town)
 
+ - holiday shine in the everyday -- lyrics by Suno from *The Day Before* (2024-12-02; Claire and Thomas in Mayfair), #claire-jones
+ - borrowed minutes -- lyrics by Suno from *A Friday in Bogotá* (2025-06-06; Thomas, Claire's call), #claire-jones
+ - déjala donde está -- lyrics by Suno from *La galesa* (2016-11-02, Claire section; Thomas, Sandra and Fernando on hiring Claire); the Sandra here is probably the crew member, not Sandra Roa of Ricochets
+ - professionalne hool -- lyrics by Suno from *Ebaselge* in *Kaks eraldi veergu* (2018-2020), narrated by Kadri Kuznetsova (Estonian and Russian), #kadri-kuznetsova
+ - what's the fun in it -- original lyrics by Carlos Thompson in Diana Naji's voice (2026-11-23), #diana-naji
+ - marcela, i choose you; allison, i love you -- lyrics by Suno from portrait prompts of characters of the Entourage; not canon narrative; to stories > Entourage portraits
+
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
  - ¡no pasó nada! -- from the novel *Ricochets* by Carlos Thompson, ch6 Flashbacks (Bogotá, 2004-04-22/23)
@@ -308,6 +316,7 @@ _(none)_
 
 ### Fortuna
 > written by ChatGPT, based on a worldbuilding idea by Carlos Thompson, co-developed by Carlos Thompson and Claude
+ - himno nacional de la confederación fortunia (la palabra dada) -- national anthem adopted in 1873 for the centenary of the 1773 charter; Spanish with a Sankaroro Creole call; draft *La palabra dada*
  - de mandalay a san carlos -- the road from Mandalay to San Carlos along the Mori River; carter, guest rower and chorus; son montuno, draft *El camino de San Carlos*
  - el lago que fue mar -- the volcanic ring, the Interior Lowlands, the Mori River and Lake Austria; atmospheric pop
  - la lengua del camino -- the fish and bread stalls of Sankaroro at the inland end of the Mandalay portage road; Sankaroro Creole intro, Spanish and English; tropical dance-pop
@@ -385,6 +394,7 @@ _(none)_
  - mary, prepare us -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Mary
  - joseph, bring us close to jesus -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Joseph
  - by the grace of your holy -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Jesus
+ - keep the candles lit, yo prendo mi vela también, candle night -- one prompt by Carlos Thompson (2026-12-11, a chamber rock on celebrating Christmas as tradition and culture despite disbelief: candle night, buñuelos and natillas, the manger, the novenas, Papá Noel, family, gifts); three lyricists: Claude (English), ChatGPT (Spanish), Suno (*Candle Night*; English lyrics as intended, although Suno's style prompt says "Spanish-language", an extrapolation from the prompt)
 
 ### Other sources
  - cada voz cuenta igual -- on a WhatsApp message Carlos Thompson sent into a group
@@ -403,8 +413,10 @@ _(none)_
  - a perfect bad plan, launch that bathtub -- a 2026 Threads post by Carlos Thompson
  - make a harbor in your room & a borrowed beat -- a prompt written for Gemini Notebook about genre purism
  - sunbeam loaf -- written by Suno from a photo of a cat
+ - ask where he got stuck -- lyrics by Suno from a conversation with ChatGPT about Carlos Thompson himself (how to talk with him); deep-house ballad
 
 ### Independent
+ - lo vièlh que soi, wrong head wrong call, sidechain -- lyrics by Suno on specific prompts by Carlos Thompson (Occitan symphonic ballad; garage-punk; instrumental)
  - dreaming is cheap, urban signal -- on dreaming on multimodal train systems and metro lines
  - lifes what happens, lifes what occur -- extrapolating an uplifting, comforting message out of vignettes of own life
  - put out the little fires -- inspired by the lives of Thomas García (Thomas' Entourage) and Carlos Thompson
@@ -418,22 +430,12 @@ _(none)_
  - fail out loud, build it all the way -- detailed prompts by Carlos Thompson, in his style
  - croc song -- written by Suno following instructions by Carlos Thompson
  - the lost ones -- written by Suno following detailed instructions by Carlos Thompson
- - conspiracy of breathing -- the sunset poem; the delta blues and trance versions are in progress
+ - conspiracy of breathing -- the sunset poem (four stanzas of three variations and a turn)
+ - a sunset from a warm day (delta blues) -- Claude, from *Conspiracy of Breathing*: AAB blues verses, two new verses (the river, the lamp in the window), ends on the V chord
+ - a sunset from a warm day (trance) -- Claude, from *Conspiracy of Breathing*: rapped builds from stanzas 2-3, the first stanza as the melodic drop hook, stanza 4 as the breathing breakdown
  - quest and thrill -- the elf, the demon, the fay and the hermit
+ - a quest, a thrill (rock opera) -- Claude, rock-opera restructuring of *Quest and Thrill*: overture, one act per creature with a short reply in her voice, finale in counterpoint
  - company or guide, stay past dawn, talk for talk's sake, a light in the pane -- the elf, the demon, the fay and the hermit answer *Quest and Thrill*, by Claude
  - nobody would admit -- the naked emperor, the inept contender and the centrist; by Claude from a draft by Carlos Thompson
-
-## In progress (temporary notes)
-
-Drafts in `lyric_drafts/` not yet rendered or fetched; move each entry to its section above once the song is on Suno.
-
-### The elf, the demon, the fay and the hermit
-Source: *Quest and Thrill*, original lyrics by Carlos Thompson. The four answers are on Suno and filed above.
- - a quest, a thrill (rock opera) -- Claude, rock-opera restructuring of *Quest and Thrill*: overture, one act per creature with a short reply in her voice, finale in counterpoint
-
-### A sunset from a warm day
-Source: *Conspiracy of Breathing*, original lyrics by Carlos Thompson (four stanzas of three variations and a turn).
- - a sunset from a warm day (delta blues) -- Claude, AAB blues verses, two new verses (the river, the lamp in the window), ends on the V chord
- - a sunset from a warm day (trance) -- Claude, rapped builds from stanzas 2-3, the first stanza as the melodic drop hook, stanza 4 as the breathing breakdown
 
 ## To be explained
