@@ -20,7 +20,7 @@
 
 .PARAMETER Target
     One of: all, chlewrics, electronica, pop, rockola, generos, americana, internal,
-    stories, entourage, ricochets, original, personal, bable, clean, distclean.
+    stories, entourage, ricochets, original, personal, bable, classica, clean, distclean.
     Default: all.
 
 .EXAMPLE
@@ -31,7 +31,7 @@
 param(
     [ValidateSet('all','chlewrics','electronica','pop','rockola','generos','americana',
                  'internal','stories','entourage','ricochets','original',
-                 'personal','bable','clean','distclean')]
+                 'personal','bable','classica','clean','distclean')]
     [string]$Target = 'all'
 )
 
@@ -69,6 +69,7 @@ $books = [ordered]@{
     original    = @{ Src = 'original.tex';      Job = 'Original_lyrics' }
     personal    = @{ Src = 'personal.tex';      Job = 'Personal_lyrics' }
     bable       = @{ Src = 'bable.tex';         Job = 'Bable_lyrics' }
+    classica    = @{ Src = 'classica.tex';      Job = 'Classica_lyrics' }
     chlewrics   = @{ Src = 'chlewrics.tex';     Job = 'Chlewrics' }
 }
 

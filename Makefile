@@ -19,9 +19,9 @@ LATEXMK := latexmk
 # job names match the old `%& -job-name=...` lines the sources carry;
 # lualatex does not honor that comment, so it's passed explicitly instead.
 .PHONY: all clean distclean \
-        chlewrics electronica pop rockola generos americana internal stories entourage ricochets original personal bable
+        chlewrics electronica pop rockola generos americana internal stories entourage ricochets original personal bable classica
 
-all: chlewrics electronica pop rockola generos americana internal stories entourage ricochets original personal bable
+all: chlewrics electronica pop rockola generos americana internal stories entourage ricochets original personal bable classica
 
 chlewrics:
 	$(LATEXMK) -jobname=Chlewrics -auxdir=build/Chlewrics chlewrics.tex
@@ -62,6 +62,9 @@ personal:
 bable:
 	$(LATEXMK) -jobname=Bable_lyrics -auxdir=build/Bable_lyrics bable.tex
 
+classica:
+	$(LATEXMK) -jobname=Classica_lyrics -auxdir=build/Classica_lyrics classica.tex
+
 clean:
 	-$(LATEXMK) -c -jobname=Chlewrics -auxdir=build/Chlewrics chlewrics.tex
 	-$(LATEXMK) -c -jobname=Electronica_lyrics -auxdir=build/Electronica_lyrics electronica.tex
@@ -76,9 +79,10 @@ clean:
 	-$(LATEXMK) -c -jobname=Original_lyrics -auxdir=build/Original_lyrics original.tex
 	-$(LATEXMK) -c -jobname=Personal_lyrics -auxdir=build/Personal_lyrics personal.tex
 	-$(LATEXMK) -c -jobname=Bable_lyrics -auxdir=build/Bable_lyrics bable.tex
+	-$(LATEXMK) -c -jobname=Classica_lyrics -auxdir=build/Classica_lyrics classica.tex
 	-rm -f songs.idx songs.ind songs.ilg tags.idx tags.ind tags.ilg
 
 distclean: clean
 	-rm -f Chlewrics.pdf Electronica_lyrics.pdf Pop_lyrics.pdf Rockola_lyrics.pdf \
 	       Genres_lyrics.pdf Americana_lyrics.pdf Internal.pdf Storytelling_lyrics.pdf Entourage_Lyrics.pdf \
-	       Ricochets_lyrics.pdf Original_lyrics.pdf Personal_lyrics.pdf Bable_lyrics.pdf
+	       Ricochets_lyrics.pdf Original_lyrics.pdf Personal_lyrics.pdf Bable_lyrics.pdf Classica_lyrics.pdf

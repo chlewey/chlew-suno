@@ -19,7 +19,7 @@ recorded per song.
   songbooks.
 - Build: LuaLaTeX through latexmk (`.latexmkrc`), `make <book>` or `build.ps1`.
   Targets: chlewrics electronica pop rockola generos americana internal stories
-  entourage ricochets original personal bable. Each book keeps its intermediates
+  entourage ricochets original personal bable classica. Each book keeps its intermediates
   (including the songs/tags indexes) in `build/<JobName>/` via `-auxdir`; only
   PDFs and `.synctex.gz` stay in the root. The cloud container has no LaTeX engine, so Claude cannot build;
   say so and ask the owner to run `make` instead of claiming a layout was checked.
@@ -37,6 +37,7 @@ recorded per song.
 | `entourage-eco.tex` | The *Thomas' Entourage* universe: characters, stories, arcs |
 | `ricochets.tex` | The *Ricochets* novel |
 | `generos.tex`, `pop.tex`, `rockola.tex`, `electronica.tex`, `americana.tex` | Genre songbooks |
+| `classica.tex` | Non-exclusive genre songbook (nothing leaves other books): Part 1 proper classical (Opera, Symphonic, Chamber, Chant and Sacred Choral); Part 2 chamber/symphonic arrangements of other genres; Part 3 lyrical/theatrical vocal treatment of other genres |
 
 Regenerate a part/chapter outline with a short script that scans
 `\part{}`/`\chapter{}`/`\input{}` (do not trust old outlines, albums move often).
