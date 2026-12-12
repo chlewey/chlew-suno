@@ -51,8 +51,8 @@ Current shape of the restructured books (names only, no counts):
 - **internal**: Personal Chronicle · Soul and Turmoil · Faith and Argument (Pray,
   Brother I/II/III, *Essays*, *Musical Essays*, *Dilemmas and arguments*) · Places · Social Commentary ·
   Nation and Ritual · Form and Craft (Meta, Acrostics, Instrumental I Tropical groove /
-  II Other colors, Fragments, Adaptations I re-genres / II adapted lyrics / III
-  cross-language). The old catch-all "More" no longer exists.
+  II Other colors, Fragments, Adaptations I re-genres electronic / II re-genres others / III
+  adapted lyrics / IV cross-language). The old catch-all "More" no longer exists.
 - **personal**: Biographical I (20th century) / II (21st century, plus whole-life songs),
   Soul and craves, The self, Extra stuff.
 - **rockola**: Entourage albums (Gabi's Industrial, Thomas albums, Crew Cabin & Flight,

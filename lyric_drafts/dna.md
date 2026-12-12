@@ -281,7 +281,7 @@ _(none)_
  - déjala donde está -- lyrics by Suno from *La galesa* (2016-11-02, Claire section; Thomas, Sandra and Fernando on hiring Claire); the Sandra here is probably the crew member, not Sandra Roa of Ricochets
  - professionalne hool -- lyrics by Suno from *Ebaselge* in *Kaks eraldi veergu* (2018-2020), narrated by Kadri Kuznetsova (Estonian and Russian), #kadri-kuznetsova
  - what's the fun in it -- original lyrics by Carlos Thompson in Diana Naji's voice (2026-11-23), #diana-naji
- - marcela, i choose you; allison, i love you -- lyrics by Suno from portrait prompts of characters of the Entourage; not canon narrative; to stories > Entourage portraits
+ - marcela, i choose you; allison, i love you -- lyrics by Suno from portrait prompts of Thomas' past partners (#marcela-rincon, #allison-mercer); not canon narrative; to stories > Entourage portraits
 
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
