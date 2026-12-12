@@ -182,6 +182,9 @@ Current shape of the restructured books (names only, no counts):
   entourage-eco = comic-book illustration (clear-line characters, gouache backgrounds,
   one place and one moment, Thomas never face-on; the house-style paragraph and
   character looks are in the proposals file and `covers/entourage-eco/characters.yaml`).
+  classica = engraved score plates (black copperplate engraving of a sheet-music page on cream
+  paper, staves bending into the image, one spot color out of register: oxblood red Part 1,
+  deep teal Part 2, antique gold Part 3; no text, no people).
   The old photorealistic prompts live in `entourage-eco-cover-proposals-photorealistic.md`,
   which `gen_covers.py` does not read. Headings that are not albums must use `###`, or
   `gen_covers.py` merges them into the next album's title.

@@ -106,6 +106,12 @@ A bright overhead flatlay photograph of a fanned stack of identical vintage post
 
 A bright overhead flatlay photograph on a crisp white background: a glossy red retro radio microphone at the center, surrounded by a fanned stack of vinyl records with rainbow-colored spines. Clean, bold, high-key studio lighting, primary-color pop energy. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
 
+## Adult Contemporary and Singer-Songwriter
+
+`covers/pop/adult-contemporary-and-singer-songwriter`
+
+A bright overhead flatlay photograph on a soft cream background: a polished walnut acoustic guitar's headstock, a steaming white coffee cup on a saucer, and a folded pair of tortoiseshell reading glasses beside a handwritten setlist with no legible words. Warm, clean, daylight studio lighting, a calm muted palette of walnut brown, cream and dusty blue. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
+
 # Alternative Pop
 
 ## Dream-Pop
@@ -119,6 +125,12 @@ A bright overhead photograph of several iridescent soap-bubble-like translucent 
 `covers/pop/sophisti-pop`
 
 A bright overhead flatlay photograph of a sleek emerald-green cocktail glass, a gold fountain pen, and a glossy black vinyl record with a bright red label, arranged on a polished dark surface. Sophisticated jewel-tone lighting, glossy and vivid. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
+
+## Alt, Art and Bedroom Pop
+
+`covers/pop/alt-art-and-bedroom-pop`
+
+A bright overhead flatlay photograph on a pale lilac background: a small four-track cassette recorder with its lid open, a strand of warm string lights coiled beside it, and a crumpled sheet of pastel-pink paper with abstract pencil scribbles. Soft diffused bedroom lighting, a dreamy lavender, peach and pale yellow palette. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
 
 ## Misc
 

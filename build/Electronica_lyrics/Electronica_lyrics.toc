@@ -180,6 +180,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
+\contentsline {section}{Ask Where He Got Stuck}{190}{}%
 \contentsline {chapter}{\chapternumberline {11}Lyrical Trance \& Techno}{191}{}%
 \contentsline {section}{Iros de risk}{192}{}%
 \contentsline {section}{Si pienso}{193}{}%
@@ -219,56 +220,59 @@
 \contentsline {section}{Cada voz cuenta igual}{227}{}%
 \contentsline {section}{Too Smart for Your Own Good}{228}{}%
 \contentsline {section}{Espectador de mi propia vida}{229}{}%
-\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{231}{}%
-\contentsline {section}{Fantasma de quien no es}{232}{}%
-\contentsline {section}{Across-Ticks}{233}{}%
-\contentsline {section}{Carried Away}{234}{}%
-\contentsline {section}{Deserve}{236}{}%
-\contentsline {section}{Crave Stimuli (rave)}{237}{}%
-\contentsline {section}{Frisson}{238}{}%
-\contentsline {section}{Keep On Rolling}{239}{}%
-\contentsline {section}{Roule encore}{240}{}%
-\contentsline {section}{Loose (rave)}{241}{}%
-\contentsline {section}{Soundwall}{242}{}%
-\contentsline {section}{Never Fall}{243}{}%
-\contentsline {section}{The Lamp Is On}{244}{}%
-\contentsline {section}{Chopped Call-and-Response}{245}{}%
-\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{247}{}%
-\contentsline {section}{Ninety-Six Static}{248}{}%
-\contentsline {section}{Vaina en Græville}{249}{}%
-\contentsline {section}{Pálpitos prohibidos}{250}{}%
-\contentsline {section}{Cabeza Perdida}{251}{}%
-\contentsline {section}{Cuatro Maneras}{252}{}%
-\contentsline {section}{Purple Lace Stance}{253}{}%
-\contentsline {section}{Soap Line Logic}{254}{}%
-\contentsline {section}{Vida simple}{255}{}%
-\contentsline {section}{Living Fantasies (electronic)}{256}{}%
-\contentsline {section}{The Wrong Map}{257}{}%
-\contentsline {section}{The Fault in Your Character (EBD)}{258}{}%
-\contentsline {section}{Mundos internos}{259}{}%
-\contentsline {section}{Inner Space}{260}{}%
-\contentsline {section}{The Unreached Crush}{261}{}%
-\contentsline {section}{Vueltas y vueltas}{262}{}%
-\contentsline {section}{Iron Pulse}{263}{}%
-\contentsline {section}{Static Lullaby}{264}{}%
-\contentsline {section}{Celebrate the Child}{265}{}%
-\contentsline {section}{Bound for Guayaquil}{266}{}%
-\contentsline {section}{Hold Still A Moment}{267}{}%
-\contentsline {section}{Conspiracy of Breathing}{268}{}%
-\contentsline {part}{\partnumberline {VI}Street Corner Riot}{269}{}%
-\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{273}{}%
-\contentsline {section}{Je hais ma haine}{274}{}%
-\contentsline {section}{Dig}{275}{}%
-\contentsline {section}{Peccato bello}{276}{}%
-\contentsline {section}{Comfort Zones}{277}{}%
-\contentsline {section}{Kein Feuer}{278}{}%
-\contentsline {section}{Street Corner Zambomba}{279}{}%
-\contentsline {section}{Pacificate}{280}{}%
-\contentsline {section}{Jadhibiat Diana Alkhasa}{281}{}%
-\contentsline {section}{Ik schreef mijn naam in}{282}{}%
-\contentsline {section}{Liis Talveuks}{283}{}%
-\contentsline {section}{Тепло без якоря}{284}{}%
-\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{285}{}%
+\contentsline {section}{Borrowed Minutes}{230}{}%
+\contentsline {chapter}{\chapternumberline {13}Lyrical Eurodance, Rave \& Disco}{233}{}%
+\contentsline {section}{Fantasma de quien no es}{234}{}%
+\contentsline {section}{Across-Ticks}{235}{}%
+\contentsline {section}{Carried Away}{236}{}%
+\contentsline {section}{Deserve}{238}{}%
+\contentsline {section}{Crave Stimuli (rave)}{239}{}%
+\contentsline {section}{Frisson}{240}{}%
+\contentsline {section}{Keep On Rolling}{241}{}%
+\contentsline {section}{Roule encore}{242}{}%
+\contentsline {section}{Loose (rave)}{243}{}%
+\contentsline {section}{Soundwall}{244}{}%
+\contentsline {section}{Never Fall}{245}{}%
+\contentsline {section}{The Lamp Is On}{246}{}%
+\contentsline {section}{Chopped Call-and-Response}{247}{}%
+\contentsline {section}{Five Tongues, One City}{248}{}%
+\contentsline {section}{Sidechain}{249}{}%
+\contentsline {chapter}{\chapternumberline {14}Lyrical Synth, Electro-Pop \& EBM}{251}{}%
+\contentsline {section}{Ninety-Six Static}{252}{}%
+\contentsline {section}{Vaina en Græville}{253}{}%
+\contentsline {section}{Pálpitos prohibidos}{254}{}%
+\contentsline {section}{Cabeza Perdida}{255}{}%
+\contentsline {section}{Cuatro Maneras}{256}{}%
+\contentsline {section}{Purple Lace Stance}{257}{}%
+\contentsline {section}{Soap Line Logic}{258}{}%
+\contentsline {section}{Vida simple}{259}{}%
+\contentsline {section}{Living Fantasies (electronic)}{260}{}%
+\contentsline {section}{The Wrong Map}{261}{}%
+\contentsline {section}{The Fault in Your Character (EBD)}{262}{}%
+\contentsline {section}{Mundos internos}{263}{}%
+\contentsline {section}{Inner Space}{264}{}%
+\contentsline {section}{The Unreached Crush}{265}{}%
+\contentsline {section}{Vueltas y vueltas}{266}{}%
+\contentsline {section}{Iron Pulse}{267}{}%
+\contentsline {section}{Static Lullaby}{268}{}%
+\contentsline {section}{Celebrate the Child}{269}{}%
+\contentsline {section}{Bound for Guayaquil}{270}{}%
+\contentsline {section}{Hold Still A Moment}{271}{}%
+\contentsline {section}{Conspiracy of Breathing}{272}{}%
+\contentsline {part}{\partnumberline {VI}Street Corner Riot}{273}{}%
+\contentsline {chapter}{\chapternumberline {15}The Multilingual Electroswing Matrix}{277}{}%
+\contentsline {section}{Je hais ma haine}{278}{}%
+\contentsline {section}{Dig}{279}{}%
+\contentsline {section}{Peccato bello}{280}{}%
+\contentsline {section}{Comfort Zones}{281}{}%
+\contentsline {section}{Kein Feuer}{282}{}%
+\contentsline {section}{Street Corner Zambomba}{283}{}%
+\contentsline {section}{Pacificate}{284}{}%
+\contentsline {section}{Jadhibiat Diana Alkhasa}{285}{}%
+\contentsline {section}{Ik schreef mijn naam in}{286}{}%
+\contentsline {section}{Liis Talveuks}{287}{}%
+\contentsline {section}{Тепло без якоря}{288}{}%
+\contentsline {section}{\textjapanese {夏の終わりだった} (Natsu no owari datta)}{289}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -279,7 +283,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{286}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{290}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -290,18 +294,18 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{Xumi}{287}{}%
-\contentsline {section}{Tres Ciutats, Una Veu}{288}{}%
-\contentsline {section}{dij Schdzjarvk}{289}{}%
-\contentsline {section}{Doopi-Do-Doos}{290}{}%
-\contentsline {section}{Anama'inreesü tüa}{291}{}%
-\contentsline {section}{Kijana Msomi (short)}{292}{}%
-\contentsline {section}{Kelidi Degar}{293}{}%
-\contentsline {section}{Binwe, Jan-Alan}{294}{}%
-\contentsline {section}{Iníon an fhoghlaí mhara}{295}{}%
-\contentsline {section}{En upersonlig skjebne}{296}{}%
-\contentsline {section}{Αοιδό δε θα ʼχεις}{297}{}%
-\contentsline {section}{\textchinese {年輕龍} (Nin hing lung)}{298}{}%
+\contentsline {section}{Xumi}{291}{}%
+\contentsline {section}{Tres Ciutats, Una Veu}{292}{}%
+\contentsline {section}{dij Schdzjarvk}{293}{}%
+\contentsline {section}{Doopi-Do-Doos}{294}{}%
+\contentsline {section}{Anama'inreesü tüa}{295}{}%
+\contentsline {section}{Kijana Msomi (short)}{296}{}%
+\contentsline {section}{Kelidi Degar}{297}{}%
+\contentsline {section}{Binwe, Jan-Alan}{298}{}%
+\contentsline {section}{Iníon an fhoghlaí mhara}{299}{}%
+\contentsline {section}{En upersonlig skjebne}{300}{}%
+\contentsline {section}{Αοιδό δε θα ʼχεις}{301}{}%
+\contentsline {section}{\textchinese {年輕龍} (Nin hing lung)}{302}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -310,7 +314,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong, Riot)}{299}{}%
+\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong, Riot)}{303}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -321,6 +325,6 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{Sei peso}{300}{}%
-\contentsline {section}{Die gety kom nog in}{301}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{303}{}%
+\contentsline {section}{Sei peso}{304}{}%
+\contentsline {section}{Die gety kom nog in}{305}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{307}{}%

@@ -72,6 +72,7 @@
 \contentsline {section}{The Quiet Tongue}{77}{}%
 \contentsline {section}{Too Smart for Your Own Good}{78}{}%
 \contentsline {section}{Espectador de mi propia vida}{79}{}%
+\contentsline {section}{Ask Where He Got Stuck}{80}{}%
 \contentsline {chapter}{\chapternumberline {5}Extra stuff}{81}{}%
 \contentsline {section}{Writing Ain't Easy}{82}{}%
 \contentsline {section}{Weather and Memory}{83}{}%

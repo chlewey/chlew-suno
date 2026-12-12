@@ -206,19 +206,31 @@ A cool blue-violet workbench from above: patch cables across a modular synth, a 
 
 A torn scrap of sheet music, a few bars long, pinned above a blank page. Square 1:1 aspect ratio.
 
-## Adaptations I: Re-genres
+## Adaptations I: Re-genres, Electronic
+
+> Note: the former "Adaptations I: Re-genres" was split; this slug stays with the electronic half.
 
 `covers/internal/adaptations-i-re-genres`
 
 One silhouette repeated four times under four different colored lights. Square 1:1 aspect ratio.
 
-## Adaptations II: Adapted Lyrics
+## Adaptations II: Re-genres, Others
+
+`covers/internal/adaptations-ii-re-genres-others`
+
+One silhouette repeated four times against four different painted backdrops: a wooden stage, a porch, a sandy road, a cathedral nave. Square 1:1 aspect ratio.
+
+## Adaptations III: Adapted Lyrics
+
+> Note: renumbered (was II); the slug keeps the old numeral.
 
 `covers/internal/adaptations-ii-adapted-lyrics`
 
 A manuscript page, heavy strikethroughs, rewritten lines in a second ink color. Square 1:1 aspect ratio.
 
-## Adaptations III: Cross-language
+## Adaptations IV: Cross-language
+
+> Note: renumbered (was III); the slug keeps the old numeral.
 
 `covers/internal/adaptations-iii-cross-language`
 

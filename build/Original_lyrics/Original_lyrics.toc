@@ -52,6 +52,7 @@
 \contentsline {section}{Detrás del Cóndor}{53}{}%
 \contentsline {section}{Dear Thomas}{54}{}%
 \contentsline {section}{You're a Good Man, Thomas}{55}{}%
+\contentsline {section}{What's the Fun In it?}{56}{}%
 \contentsline {chapter}{\chapternumberline {5}African Empire -- Monukae}{57}{}%
 \contentsline {section}{Thrice a Prisoner}{58}{}%
 \contentsline {section}{Throne of Smoke}{60}{}%

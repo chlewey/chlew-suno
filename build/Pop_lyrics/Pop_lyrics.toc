@@ -17,157 +17,158 @@
 \contentsline {section}{A Small Season}{21}{}%
 \contentsline {section}{A Witness Carried}{23}{}%
 \contentsline {section}{Didn't You Learn Your Lesson?}{24}{}%
-\contentsline {chapter}{\chapternumberline {2}Lyrical and Essays in Hip-Hop}{25}{}%
-\contentsline {section}{Morality Ain’t Imposed}{26}{}%
-\contentsline {section}{Broken Tool}{27}{}%
-\contentsline {section}{Paper In My Hands}{28}{}%
-\contentsline {section}{Cuarto de Peluches}{29}{}%
-\contentsline {section}{La Barrera}{30}{}%
-\contentsline {section}{Efecto Locker}{31}{}%
-\contentsline {section}{Writing Ain't Easy}{32}{}%
-\contentsline {section}{Urban Signal}{33}{}%
-\contentsline {section}{No te pido una respuesta}{34}{}%
-\contentsline {section}{Nobody Would Admit}{35}{}%
-\contentsline {part}{\partnumberline {II}R\&B}{37}{}%
-\contentsline {chapter}{\chapternumberline {3}Thomas' Entourage in Rhythm and Blues}{41}{}%
-\contentsline {section}{More Honestly Than Hearts}{42}{}%
-\contentsline {section}{Gabi}{43}{}%
-\contentsline {section}{Name That Spell}{44}{}%
-\contentsline {section}{Delicate Swan}{45}{}%
-\contentsline {section}{Diana carries her own gravity}{46}{}%
-\contentsline {section}{Ibiza Hunt}{47}{}%
-\contentsline {section}{Reasonable Attribution}{48}{}%
-\contentsline {section}{Best Friends Until the Word Changed Shape}{49}{}%
-\contentsline {section}{Eyes That Met Their Equal}{50}{}%
-\contentsline {section}{February Door}{51}{}%
-\contentsline {section}{Room for Her}{52}{}%
-\contentsline {subsection}{Breakdown}{52}{}%
-\contentsline {section}{After the Lights}{53}{}%
-\contentsline {section}{When I Say Yes}{54}{}%
-\contentsline {section}{My Quiet Genius}{55}{}%
-\contentsline {section}{Half-Drawn Door}{56}{}%
-\contentsline {section}{Private Country Without a Map}{57}{}%
-\contentsline {section}{Night-long Embrace}{58}{}%
-\contentsline {section}{Dear Thomas}{59}{}%
-\contentsline {section}{Recalibrate the Space}{60}{}%
-\contentsline {section}{Overrated}{61}{}%
-\contentsline {section}{Take Your Time, Dad}{62}{}%
-\contentsline {chapter}{\chapternumberline {4}Rhythm and Blues -- Ohter Sessions}{63}{}%
-\contentsline {section}{Vuelta a Bal Harbour}{64}{}%
-\contentsline {section}{Cancelled Plans}{65}{}%
-\contentsline {section}{Early Desire}{66}{}%
-\contentsline {section}{Pío}{68}{}%
-\contentsline {section}{Cornered By Systems}{69}{}%
-\contentsline {section}{For That Moment}{70}{}%
-\contentsline {section}{Quiet Signal}{71}{}%
-\contentsline {section}{Sex Without Compromise}{72}{}%
-\contentsline {section}{Behind the Smile}{73}{}%
-\contentsline {section}{That Hug}{74}{}%
-\contentsline {section}{Two Years in Södermalm}{75}{}%
-\contentsline {section}{Still Not Fair}{76}{}%
-\contentsline {part}{\partnumberline {III}Ballads}{77}{}%
-\contentsline {chapter}{\chapternumberline {5}Thomas' Entourage through Ballads}{81}{}%
-\contentsline {section}{Official Plus One}{82}{}%
-\contentsline {section}{East Rock / The Village}{83}{}%
-\contentsline {section}{Equals}{84}{}%
-\contentsline {section}{That Kiss}{85}{}%
-\contentsline {section}{Natalia}{86}{}%
-\contentsline {section}{The Women He Chose}{87}{}%
-\contentsline {section}{Beyond the Frame}{88}{}%
-\contentsline {section}{The Fixed Point}{89}{}%
-\contentsline {section}{Nothing More}{90}{}%
-\contentsline {section}{La puerta está abierta}{91}{}%
-\contentsline {section}{Where the Tide Turns}{92}{}%
-\contentsline {section}{Stay a Little Longer}{93}{}%
-\contentsline {section}{Stay Here Beside Me}{94}{}%
-\contentsline {section}{Detrás del Cóndor}{95}{}%
-\contentsline {section}{Make a Room Your Own}{96}{}%
-\contentsline {section}{Too High to Say}{98}{}%
-\contentsline {section}{One Hand for the Smallest}{99}{}%
-\contentsline {section}{The Years Before the Ring}{100}{}%
-\contentsline {section}{The Stories We Bring In}{101}{}%
-\contentsline {section}{Places to Dwell}{102}{}%
-\contentsline {chapter}{\chapternumberline {6}Ballads in Other Narratives}{105}{}%
-\contentsline {section}{Heart to Heart}{106}{}%
-\contentsline {section}{Smoke and Steel}{107}{}%
-\contentsline {section}{Andrea in the Doorway}{108}{}%
-\contentsline {section}{Cada uno en su lugar}{109}{}%
-\contentsline {section}{Café Glance}{110}{}%
-\contentsline {section}{Strangers in the Light}{111}{}%
-\contentsline {section}{Ginger on the Bench}{112}{}%
-\contentsline {section}{Park Bench Spark}{113}{}%
-\contentsline {section}{Tangerine \& Olive}{114}{}%
-\contentsline {section}{Hotel Afterglow}{115}{}%
-\contentsline {section}{Food Truck Spark}{116}{}%
-\contentsline {section}{Stolen Office Flame}{117}{}%
-\contentsline {section}{Bachees of the Deep}{118}{}%
-\contentsline {section}{Drift Between Floaters}{119}{}%
-\contentsline {section}{Was I an Angel Once?}{120}{}%
-\contentsline {section}{A Quiet Kindness}{121}{}%
-\contentsline {section}{¡No pasó nada!}{122}{}%
-\contentsline {section}{A Light in the Pane}{123}{}%
-\contentsline {section}{El manantial}{124}{}%
-\contentsline {section}{La maleta sin hacer}{125}{}%
-\contentsline {chapter}{\chapternumberline {7}Lyrical Ballads}{127}{}%
-\contentsline {section}{Svarta Ögon-Glasbell}{128}{}%
-\contentsline {section}{Almost Enough}{129}{}%
-\contentsline {section}{Obsidian Gaze}{130}{}%
-\contentsline {section}{Amber Eyes, Six Faces}{131}{}%
-\contentsline {section}{Ute Där Vinden Vänder}{132}{}%
-\contentsline {section}{A Someone or a Someone}{133}{}%
-\contentsline {section}{The Secret Fires}{134}{}%
+\contentsline {section}{Déjala donde está}{25}{}%
+\contentsline {chapter}{\chapternumberline {2}Lyrical and Essays in Hip-Hop}{27}{}%
+\contentsline {section}{Morality Ain’t Imposed}{28}{}%
+\contentsline {section}{Broken Tool}{29}{}%
+\contentsline {section}{Paper In My Hands}{30}{}%
+\contentsline {section}{Cuarto de Peluches}{31}{}%
+\contentsline {section}{La Barrera}{32}{}%
+\contentsline {section}{Efecto Locker}{33}{}%
+\contentsline {section}{Writing Ain't Easy}{34}{}%
+\contentsline {section}{Urban Signal}{35}{}%
+\contentsline {section}{No te pido una respuesta}{36}{}%
+\contentsline {section}{Nobody Would Admit}{37}{}%
+\contentsline {part}{\partnumberline {II}R\&B}{39}{}%
+\contentsline {chapter}{\chapternumberline {3}Thomas' Entourage in Rhythm and Blues}{43}{}%
+\contentsline {section}{More Honestly Than Hearts}{44}{}%
+\contentsline {section}{Gabi}{45}{}%
+\contentsline {section}{Name That Spell}{46}{}%
+\contentsline {section}{Delicate Swan}{47}{}%
+\contentsline {section}{Diana carries her own gravity}{48}{}%
+\contentsline {section}{Ibiza Hunt}{49}{}%
+\contentsline {section}{Reasonable Attribution}{50}{}%
+\contentsline {section}{Best Friends Until the Word Changed Shape}{51}{}%
+\contentsline {section}{Eyes That Met Their Equal}{52}{}%
+\contentsline {section}{February Door}{53}{}%
+\contentsline {section}{Room for Her}{54}{}%
+\contentsline {subsection}{Breakdown}{54}{}%
+\contentsline {section}{After the Lights}{55}{}%
+\contentsline {section}{When I Say Yes}{56}{}%
+\contentsline {section}{My Quiet Genius}{57}{}%
+\contentsline {section}{Half-Drawn Door}{58}{}%
+\contentsline {section}{Private Country Without a Map}{59}{}%
+\contentsline {section}{Night-long Embrace}{60}{}%
+\contentsline {section}{Dear Thomas}{61}{}%
+\contentsline {section}{Recalibrate the Space}{62}{}%
+\contentsline {section}{Overrated}{63}{}%
+\contentsline {section}{Take Your Time, Dad}{64}{}%
+\contentsline {chapter}{\chapternumberline {4}Rhythm and Blues -- Ohter Sessions}{65}{}%
+\contentsline {section}{Vuelta a Bal Harbour}{66}{}%
+\contentsline {section}{Cancelled Plans}{67}{}%
+\contentsline {section}{Early Desire}{68}{}%
+\contentsline {section}{Pío}{70}{}%
+\contentsline {section}{Cornered By Systems}{71}{}%
+\contentsline {section}{For That Moment}{72}{}%
+\contentsline {section}{Quiet Signal}{73}{}%
+\contentsline {section}{Sex Without Compromise}{74}{}%
+\contentsline {section}{Behind the Smile}{75}{}%
+\contentsline {section}{That Hug}{76}{}%
+\contentsline {section}{Two Years in Södermalm}{77}{}%
+\contentsline {section}{Still Not Fair}{78}{}%
+\contentsline {part}{\partnumberline {III}Ballads}{79}{}%
+\contentsline {chapter}{\chapternumberline {5}Thomas' Entourage through Ballads}{83}{}%
+\contentsline {section}{Official Plus One}{84}{}%
+\contentsline {section}{East Rock / The Village}{85}{}%
+\contentsline {section}{Equals}{86}{}%
+\contentsline {section}{That Kiss}{87}{}%
+\contentsline {section}{Natalia}{88}{}%
+\contentsline {section}{The Women He Chose}{89}{}%
+\contentsline {section}{Beyond the Frame}{90}{}%
+\contentsline {section}{The Fixed Point}{91}{}%
+\contentsline {section}{Nothing More}{92}{}%
+\contentsline {section}{La puerta está abierta}{93}{}%
+\contentsline {section}{Where the Tide Turns}{94}{}%
+\contentsline {section}{Stay a Little Longer}{95}{}%
+\contentsline {section}{Stay Here Beside Me}{96}{}%
+\contentsline {section}{Detrás del Cóndor}{97}{}%
+\contentsline {section}{Make a Room Your Own}{98}{}%
+\contentsline {section}{Too High to Say}{100}{}%
+\contentsline {section}{One Hand for the Smallest}{101}{}%
+\contentsline {section}{The Years Before the Ring}{102}{}%
+\contentsline {section}{The Stories We Bring In}{103}{}%
+\contentsline {section}{Places to Dwell}{104}{}%
+\contentsline {chapter}{\chapternumberline {6}Ballads in Other Narratives}{107}{}%
+\contentsline {section}{Heart to Heart}{108}{}%
+\contentsline {section}{Smoke and Steel}{109}{}%
+\contentsline {section}{Andrea in the Doorway}{110}{}%
+\contentsline {section}{Cada uno en su lugar}{111}{}%
+\contentsline {section}{Café Glance}{112}{}%
+\contentsline {section}{Strangers in the Light}{113}{}%
+\contentsline {section}{Ginger on the Bench}{114}{}%
+\contentsline {section}{Park Bench Spark}{115}{}%
+\contentsline {section}{Tangerine \& Olive}{116}{}%
+\contentsline {section}{Hotel Afterglow}{117}{}%
+\contentsline {section}{Food Truck Spark}{118}{}%
+\contentsline {section}{Stolen Office Flame}{119}{}%
+\contentsline {section}{Bachees of the Deep}{120}{}%
+\contentsline {section}{Drift Between Floaters}{121}{}%
+\contentsline {section}{Was I an Angel Once?}{122}{}%
+\contentsline {section}{A Quiet Kindness}{123}{}%
+\contentsline {section}{¡No pasó nada!}{124}{}%
+\contentsline {section}{A Light in the Pane}{125}{}%
+\contentsline {section}{El manantial}{126}{}%
+\contentsline {section}{La maleta sin hacer}{127}{}%
+\contentsline {chapter}{\chapternumberline {7}Lyrical Ballads}{129}{}%
+\contentsline {section}{Svarta Ögon-Glasbell}{130}{}%
+\contentsline {section}{Almost Enough}{131}{}%
+\contentsline {section}{Obsidian Gaze}{132}{}%
+\contentsline {section}{Amber Eyes, Six Faces}{133}{}%
+\contentsline {section}{Ute Där Vinden Vänder}{134}{}%
 \contentsline {section}{A Someone or a Someone}{135}{}%
-\contentsline {section}{One Real Hand}{136}{}%
-\contentsline {section}{Enough, and More Than Enough}{137}{}%
-\contentsline {section}{Thoughts Are Not Crimes}{138}{}%
-\contentsline {section}{Alone or Only Alone}{139}{}%
-\contentsline {part}{\partnumberline {IV}Ska, Trap \& Funk}{141}{}%
-\contentsline {chapter}{\chapternumberline {8}Ska}{145}{}%
-\contentsline {section}{A Long Way Round the World}{146}{}%
-\contentsline {section}{Miguel, Corazón Sereno}{147}{}%
-\contentsline {section}{Forever Window Seat}{148}{}%
-\contentsline {section}{Tabby Parade}{149}{}%
-\contentsline {section}{Bogotá Backbone}{150}{}%
-\contentsline {section}{A Perfect Bad Plan}{151}{}%
-\contentsline {section}{Launch That Bathtub}{152}{}%
-\contentsline {chapter}{\chapternumberline {9}Trap}{153}{}%
-\contentsline {section}{Teal Tips On The Bed}{154}{}%
-\contentsline {section}{From the Fields to the Flood}{155}{}%
-\contentsline {section}{Water Made Us}{156}{}%
-\contentsline {section}{Temblando}{157}{}%
-\contentsline {section}{Five Rooms, One Key}{158}{}%
-\contentsline {section}{Sora Keli Muna Taro}{159}{}%
-\contentsline {section}{¿Qué busco?}{160}{}%
-\contentsline {chapter}{\chapternumberline {10}Funk}{161}{}%
-\contentsline {section}{Henry Little}{162}{}%
-\contentsline {section}{Khamid Khaled}{163}{}%
-\contentsline {section}{Beachside Boogie}{164}{}%
-\contentsline {section}{Actual and Relevant}{165}{}%
-\contentsline {section}{What Remains Where We Are}{166}{}%
-\contentsline {section}{Cincuenta metros de sol}{167}{}%
-\contentsline {part}{\partnumberline {V}Regional Pop}{169}{}%
-\contentsline {chapter}{\chapternumberline {11}Vispop}{173}{}%
-\contentsline {section}{Lilac in Utrecht}{174}{}%
-\contentsline {section}{Room for What Is Real}{175}{}%
-\contentsline {section}{Yet In Her Hands}{176}{}%
-\contentsline {section}{Luciafestens dugg}{177}{}%
-\contentsline {section}{Erika in Motion}{178}{}%
-\contentsline {section}{Inside Thomas's Orbit}{179}{}%
-\contentsline {section}{Skälvning}{180}{}%
-\contentsline {section}{Två år på Söder}{181}{}%
-\contentsline {chapter}{\chapternumberline {12}K-pop, J-pop \& C-pop}{183}{}%
-\contentsline {section}{Natalia, Raise the Colors High}{184}{}%
-\contentsline {section}{Paper Trail Heart}{185}{}%
-\contentsline {section}{Three Tongues, One Heart}{186}{}%
-\contentsline {section}{Sharp and Sweet}{187}{}%
-\contentsline {section}{Line in Gold}{188}{}%
-\contentsline {section}{Easy to Breath}{189}{}%
-\contentsline {section}{Draw The Tree}{190}{}%
-\contentsline {section}{Chiang Mai to Bangkok}{191}{}%
-\contentsline {section}{Ack-Rostica}{192}{}%
-\contentsline {section}{Awk-Rustica}{193}{}%
-\contentsline {section}{Lost in What}{194}{}%
-\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{195}{}%
+\contentsline {section}{The Secret Fires}{136}{}%
+\contentsline {section}{A Someone or a Someone}{137}{}%
+\contentsline {section}{One Real Hand}{138}{}%
+\contentsline {section}{Enough, and More Than Enough}{139}{}%
+\contentsline {section}{Thoughts Are Not Crimes}{140}{}%
+\contentsline {section}{Alone or Only Alone}{141}{}%
+\contentsline {part}{\partnumberline {IV}Ska, Trap \& Funk}{143}{}%
+\contentsline {chapter}{\chapternumberline {8}Ska}{147}{}%
+\contentsline {section}{A Long Way Round the World}{148}{}%
+\contentsline {section}{Miguel, Corazón Sereno}{149}{}%
+\contentsline {section}{Forever Window Seat}{150}{}%
+\contentsline {section}{Tabby Parade}{151}{}%
+\contentsline {section}{Bogotá Backbone}{152}{}%
+\contentsline {section}{A Perfect Bad Plan}{153}{}%
+\contentsline {section}{Launch That Bathtub}{154}{}%
+\contentsline {chapter}{\chapternumberline {9}Trap}{155}{}%
+\contentsline {section}{Teal Tips On The Bed}{156}{}%
+\contentsline {section}{From the Fields to the Flood}{157}{}%
+\contentsline {section}{Water Made Us}{158}{}%
+\contentsline {section}{Temblando}{159}{}%
+\contentsline {section}{Five Rooms, One Key}{160}{}%
+\contentsline {section}{Sora Keli Muna Taro}{161}{}%
+\contentsline {section}{¿Qué busco?}{162}{}%
+\contentsline {chapter}{\chapternumberline {10}Funk}{163}{}%
+\contentsline {section}{Henry Little}{164}{}%
+\contentsline {section}{Khamid Khaled}{165}{}%
+\contentsline {section}{Beachside Boogie}{166}{}%
+\contentsline {section}{Actual and Relevant}{167}{}%
+\contentsline {section}{What Remains Where We Are}{168}{}%
+\contentsline {section}{Cincuenta metros de sol}{169}{}%
+\contentsline {part}{\partnumberline {V}Regional Pop}{171}{}%
+\contentsline {chapter}{\chapternumberline {11}Vispop}{175}{}%
+\contentsline {section}{Lilac in Utrecht}{176}{}%
+\contentsline {section}{Room for What Is Real}{177}{}%
+\contentsline {section}{Yet In Her Hands}{178}{}%
+\contentsline {section}{Luciafestens dugg}{179}{}%
+\contentsline {section}{Erika in Motion}{180}{}%
+\contentsline {section}{Inside Thomas's Orbit}{181}{}%
+\contentsline {section}{Skälvning}{182}{}%
+\contentsline {section}{Två år på Söder}{183}{}%
+\contentsline {chapter}{\chapternumberline {12}K-pop, J-pop \& C-pop}{185}{}%
+\contentsline {section}{Natalia, Raise the Colors High}{186}{}%
+\contentsline {section}{Paper Trail Heart}{187}{}%
+\contentsline {section}{Three Tongues, One Heart}{188}{}%
+\contentsline {section}{Sharp and Sweet}{189}{}%
+\contentsline {section}{Line in Gold}{190}{}%
+\contentsline {section}{Easy to Breath}{191}{}%
+\contentsline {section}{Draw The Tree}{192}{}%
+\contentsline {section}{Chiang Mai to Bangkok}{193}{}%
+\contentsline {section}{Ack-Rostica}{194}{}%
+\contentsline {section}{Awk-Rustica}{195}{}%
+\contentsline {section}{Lost in What}{196}{}%
+\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{197}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -180,7 +181,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{196}{}%
+\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{198}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -193,7 +194,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{197}{}%
+\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{199}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -210,53 +211,57 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {part}{\partnumberline {VI}Mainstream Pop}{199}{}%
-\contentsline {chapter}{\chapternumberline {13}Symphonic \& Chamber Pop}{201}{}%
-\contentsline {section}{Parapet of Ash}{202}{}%
-\contentsline {section}{dij Schdzjarvk}{203}{}%
-\contentsline {section}{Frost in Gold}{204}{}%
-\contentsline {section}{Guiltless Flame}{205}{}%
-\contentsline {section}{Amber on the Cliff}{206}{}%
-\contentsline {section}{Copper-Fire Crown}{207}{}%
-\contentsline {section}{Purity Test}{208}{}%
-\contentsline {section}{O ku pater de nos}{209}{}%
-\contentsline {section}{A la distancia}{210}{}%
-\contentsline {section}{A Narrow Way}{211}{}%
-\contentsline {section}{A Name Passed Down Like Iron}{212}{}%
-\contentsline {section}{The Dream Stayed Out of Reach}{213}{}%
-\contentsline {section}{The Little Motor}{214}{}%
-\contentsline {section}{Qi Angbu}{215}{}%
-\contentsline {section}{The Unstated Departure}{216}{}%
-\contentsline {section}{Weird}{217}{}%
-\contentsline {section}{A Body Without a Name}{218}{}%
-\contentsline {section}{Life's What Occurs}{219}{}%
-\contentsline {section}{A Map of Ties}{220}{}%
-\contentsline {section}{Viola and Guitar Call}{221}{}%
-\contentsline {chapter}{\chapternumberline {14}Indie-Pop}{223}{}%
-\contentsline {section}{Food Truck Line}{224}{}%
-\contentsline {section}{Hallway Portraits}{225}{}%
-\contentsline {section}{Zelma in the Mist}{226}{}%
-\contentsline {section}{Terracotta View (Golden Mid-Glance)}{227}{}%
-\contentsline {section}{Golden Hour Terrace (Portrait in Light)}{228}{}%
-\contentsline {section}{Todos al mismo lado}{229}{}%
-\contentsline {section}{Signed by Don Addis}{230}{}%
-\contentsline {section}{Stop\_or\_Ellipsis}{231}{}%
-\contentsline {section}{Domestic Realism}{232}{}%
-\contentsline {section}{Si pienso en ti}{233}{}%
-\contentsline {section}{Stone Light Portrait}{234}{}%
-\contentsline {section}{Let You Sit With Me}{235}{}%
-\contentsline {section}{Put Out the Little Fires}{236}{}%
-\contentsline {section}{Stay A Little}{237}{}%
-\contentsline {section}{A Cabin Waiting Past the Palms}{238}{}%
-\contentsline {section}{Learning How to Stand Here}{239}{}%
-\contentsline {section}{Folded in My Coat}{240}{}%
-\contentsline {chapter}{\chapternumberline {15}El Final del Verano}{241}{}%
-\contentsline {section}{El final del verano}{242}{}%
-\contentsline {section}{End of the Summer}{243}{}%
-\contentsline {section}{Era o final do verão}{244}{}%
-\contentsline {section}{La Fin de l'Été}{245}{}%
-\contentsline {section}{Slutet av Sommaren}{246}{}%
-\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{247}{}%
+\contentsline {part}{\partnumberline {VI}Mainstream Pop}{201}{}%
+\contentsline {chapter}{\chapternumberline {13}Symphonic \& Chamber Pop}{203}{}%
+\contentsline {section}{Parapet of Ash}{204}{}%
+\contentsline {section}{dij Schdzjarvk}{205}{}%
+\contentsline {section}{Frost in Gold}{206}{}%
+\contentsline {section}{Guiltless Flame}{207}{}%
+\contentsline {section}{Amber on the Cliff}{208}{}%
+\contentsline {section}{Copper-Fire Crown}{209}{}%
+\contentsline {section}{Purity Test}{210}{}%
+\contentsline {section}{O ku pater de nos}{211}{}%
+\contentsline {section}{A la distancia}{212}{}%
+\contentsline {section}{A Narrow Way}{213}{}%
+\contentsline {section}{A Name Passed Down Like Iron}{214}{}%
+\contentsline {section}{The Dream Stayed Out of Reach}{215}{}%
+\contentsline {section}{The Little Motor}{216}{}%
+\contentsline {section}{Qi Angbu}{217}{}%
+\contentsline {section}{The Unstated Departure}{218}{}%
+\contentsline {section}{Weird}{219}{}%
+\contentsline {section}{A Body Without a Name}{220}{}%
+\contentsline {section}{Life's What Occurs}{221}{}%
+\contentsline {section}{A Map of Ties}{222}{}%
+\contentsline {section}{Viola and Guitar Call}{223}{}%
+\contentsline {section}{Candle Night}{224}{}%
+\contentsline {section}{Yo prendo mi vela también}{225}{}%
+\contentsline {section}{Keep the Candles Lit}{226}{}%
+\contentsline {chapter}{\chapternumberline {14}Indie-Pop}{227}{}%
+\contentsline {section}{Food Truck Line}{228}{}%
+\contentsline {section}{Hallway Portraits}{229}{}%
+\contentsline {section}{Zelma in the Mist}{230}{}%
+\contentsline {section}{Terracotta View (Golden Mid-Glance)}{231}{}%
+\contentsline {section}{Golden Hour Terrace (Portrait in Light)}{232}{}%
+\contentsline {section}{Todos al mismo lado}{233}{}%
+\contentsline {section}{Signed by Don Addis}{234}{}%
+\contentsline {section}{Stop\_or\_Ellipsis}{235}{}%
+\contentsline {section}{Domestic Realism}{236}{}%
+\contentsline {section}{Si pienso en ti}{237}{}%
+\contentsline {section}{Stone Light Portrait}{238}{}%
+\contentsline {section}{Let You Sit With Me}{239}{}%
+\contentsline {section}{Put Out the Little Fires}{240}{}%
+\contentsline {section}{Stay A Little}{241}{}%
+\contentsline {section}{A Cabin Waiting Past the Palms}{242}{}%
+\contentsline {section}{Learning How to Stand Here}{243}{}%
+\contentsline {section}{Folded in My Coat}{244}{}%
+\contentsline {section}{What's the Fun In it?}{245}{}%
+\contentsline {chapter}{\chapternumberline {15}El Final del Verano}{247}{}%
+\contentsline {section}{El final del verano}{248}{}%
+\contentsline {section}{End of the Summer}{249}{}%
+\contentsline {section}{Era o final do verão}{250}{}%
+\contentsline {section}{La Fin de l'Été}{251}{}%
+\contentsline {section}{Slutet av Sommaren}{252}{}%
+\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{253}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -277,7 +282,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{248}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{254}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -298,78 +303,82 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{Green Water Memory}{249}{}%
-\contentsline {chapter}{\chapternumberline {16}Plain Pop}{251}{}%
-\contentsline {section}{Tomorrow Morning}{252}{}%
-\contentsline {section}{Fiona at the Desk}{253}{}%
-\contentsline {section}{Carbonia in the Rear Window}{254}{}%
-\contentsline {section}{Step In Coat}{255}{}%
-\contentsline {section}{Every Step, Every Stripe}{256}{}%
-\contentsline {section}{Sin complicaciones}{257}{}%
-\contentsline {section}{Different Maps}{258}{}%
-\contentsline {section}{Don't Be Evil Yourself}{259}{}%
-\contentsline {section}{Life's What Happens}{260}{}%
-\contentsline {section}{First Train Running}{261}{}%
-\contentsline {section}{Christmas Lights and Toucan Flights}{262}{}%
-\contentsline {section}{Deep Grey Eyes}{263}{}%
-\contentsline {section}{Fail Out Loud}{264}{}%
-\contentsline {section}{Crema e Giaguaro}{265}{}%
-\contentsline {section}{Sunbeam Loaf}{266}{}%
-\contentsline {part}{\partnumberline {VII}Alternative Pop}{267}{}%
-\contentsline {chapter}{\chapternumberline {17}Dream-Pop}{269}{}%
-\contentsline {section}{The Motion and the Spark}{270}{}%
-\contentsline {section}{Diana Moves Cleanly}{271}{}%
-\contentsline {section}{Indigo Portrait (Gray-Blue Eyes)}{272}{}%
-\contentsline {section}{Le Cordon Bleu}{273}{}%
-\contentsline {section}{Uks, mis pole lahti}{274}{}%
-\contentsline {section}{Let It Stay Sweet}{275}{}%
-\contentsline {section}{Unopened Door}{276}{}%
-\contentsline {section}{The Weight of Gravity}{277}{}%
-\contentsline {section}{Right Here}{278}{}%
-\contentsline {section}{Moonstone Veil}{279}{}%
-\contentsline {section}{Entre cajas y llamadas}{280}{}%
-\contentsline {section}{Liam Guards the Light}{281}{}%
-\contentsline {section}{Perderme en el anhelo}{282}{}%
-\contentsline {section}{Autumn in Barcelona}{283}{}%
-\contentsline {section}{Frost Against My Skin}{284}{}%
-\contentsline {section}{Make-Believe World}{285}{}%
-\contentsline {section}{Dreaming Is Cheap}{286}{}%
-\contentsline {section}{After I Cross That Gate}{287}{}%
-\contentsline {section}{El lago que fue mar}{288}{}%
-\contentsline {chapter}{\chapternumberline {18}Sophisti-Pop}{289}{}%
-\contentsline {section}{Aurora On The Sofa}{290}{}%
-\contentsline {section}{Moon at the Cabin}{291}{}%
-\contentsline {section}{My Delicate Verse}{292}{}%
-\contentsline {section}{Steady Hands}{293}{}%
-\contentsline {section}{Ghost Cheek Kiss}{294}{}%
-\contentsline {section}{Worthy}{295}{}%
-\contentsline {section}{Clinical Distance}{296}{}%
-\contentsline {section}{Ego-Syntonic}{297}{}%
-\contentsline {section}{Watching the Play}{298}{}%
-\contentsline {section}{I Need My Aurora}{299}{}%
-\contentsline {section}{Vous ?! — Ça te dérange ?}{300}{}%
-\contentsline {section}{The Second Kind of Fool}{302}{}%
-\contentsline {chapter}{\chapternumberline {19}Misc}{303}{}%
-\contentsline {section}{Delicate Swan}{304}{}%
-\contentsline {section}{Seamless}{305}{}%
-\contentsline {section}{Vicky's Impossible Chart}{307}{}%
-\contentsline {section}{Public Face}{308}{}%
-\contentsline {section}{Weather and Memory}{309}{}%
-\contentsline {section}{Australian Daughter, Colombian Name}{310}{}%
-\contentsline {section}{Blue Wall Grace}{312}{}%
-\contentsline {section}{Paper Cup Kisses}{313}{}%
-\contentsline {section}{Mark of 87}{314}{}%
-\contentsline {section}{Grinder Glass}{315}{}%
-\contentsline {section}{Paper In My Teeth}{316}{}%
-\contentsline {section}{Vaina que crece}{317}{}%
-\contentsline {section}{Del establecimiento}{318}{}%
-\contentsline {section}{Easy Love}{319}{}%
-\contentsline {section}{Top of the Curve}{320}{}%
-\contentsline {section}{I Chose This Life}{321}{}%
-\contentsline {section}{Confusión}{322}{}%
-\contentsline {section}{Slow Capital}{323}{}%
-\contentsline {section}{I Learned the Measure}{324}{}%
-\contentsline {section}{You Owe Me Nought}{325}{}%
-\contentsline {section}{I Never Wrote the Rules Down}{326}{}%
-\contentsline {section}{Landing}{327}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{329}{}%
+\contentsline {section}{Green Water Memory}{255}{}%
+\contentsline {chapter}{\chapternumberline {16}Plain Pop}{257}{}%
+\contentsline {section}{Tomorrow Morning}{258}{}%
+\contentsline {section}{Fiona at the Desk}{259}{}%
+\contentsline {section}{Carbonia in the Rear Window}{260}{}%
+\contentsline {section}{Step In Coat}{261}{}%
+\contentsline {section}{Every Step, Every Stripe}{262}{}%
+\contentsline {section}{Sin complicaciones}{263}{}%
+\contentsline {section}{Different Maps}{264}{}%
+\contentsline {section}{Don't Be Evil Yourself}{265}{}%
+\contentsline {section}{Life's What Happens}{266}{}%
+\contentsline {section}{First Train Running}{267}{}%
+\contentsline {section}{Christmas Lights and Toucan Flights}{268}{}%
+\contentsline {section}{Deep Grey Eyes}{269}{}%
+\contentsline {section}{Fail Out Loud}{270}{}%
+\contentsline {section}{Holiday Shine in the Everyday}{271}{}%
+\contentsline {section}{Crema e Giaguaro}{273}{}%
+\contentsline {section}{Sunbeam Loaf}{274}{}%
+\contentsline {part}{\partnumberline {VII}Alternative Pop}{275}{}%
+\contentsline {chapter}{\chapternumberline {17}Dream-Pop}{277}{}%
+\contentsline {section}{The Motion and the Spark}{278}{}%
+\contentsline {section}{Diana Moves Cleanly}{279}{}%
+\contentsline {section}{Indigo Portrait (Gray-Blue Eyes)}{280}{}%
+\contentsline {section}{Le Cordon Bleu}{281}{}%
+\contentsline {section}{Uks, mis pole lahti}{282}{}%
+\contentsline {section}{Let It Stay Sweet}{283}{}%
+\contentsline {section}{Unopened Door}{284}{}%
+\contentsline {section}{The Weight of Gravity}{285}{}%
+\contentsline {section}{Right Here}{286}{}%
+\contentsline {section}{Moonstone Veil}{287}{}%
+\contentsline {section}{Entre cajas y llamadas}{288}{}%
+\contentsline {section}{Liam Guards the Light}{289}{}%
+\contentsline {section}{Perderme en el anhelo}{290}{}%
+\contentsline {section}{Autumn in Barcelona}{291}{}%
+\contentsline {section}{Frost Against My Skin}{292}{}%
+\contentsline {section}{Make-Believe World}{293}{}%
+\contentsline {section}{Dreaming Is Cheap}{294}{}%
+\contentsline {section}{After I Cross That Gate}{295}{}%
+\contentsline {section}{El lago que fue mar}{296}{}%
+\contentsline {chapter}{\chapternumberline {18}Sophisti-Pop}{297}{}%
+\contentsline {section}{Aurora On The Sofa}{298}{}%
+\contentsline {section}{Moon at the Cabin}{299}{}%
+\contentsline {section}{My Delicate Verse}{300}{}%
+\contentsline {section}{Steady Hands}{301}{}%
+\contentsline {section}{Ghost Cheek Kiss}{302}{}%
+\contentsline {section}{Worthy}{303}{}%
+\contentsline {section}{Clinical Distance}{304}{}%
+\contentsline {section}{Ego-Syntonic}{305}{}%
+\contentsline {section}{Watching the Play}{306}{}%
+\contentsline {section}{I Need My Aurora}{307}{}%
+\contentsline {section}{Vous ?! — Ça te dérange ?}{308}{}%
+\contentsline {section}{The Second Kind of Fool}{310}{}%
+\contentsline {chapter}{\chapternumberline {19}Adult Contemporary and Singer-Songwriter}{311}{}%
+\contentsline {section}{Delicate Swan}{312}{}%
+\contentsline {section}{Public Face}{313}{}%
+\contentsline {section}{Paper Cup Kisses}{314}{}%
+\contentsline {section}{I Chose This Life}{315}{}%
+\contentsline {section}{Slow Capital}{316}{}%
+\contentsline {section}{I Learned the Measure}{317}{}%
+\contentsline {section}{I Never Wrote the Rules Down}{318}{}%
+\contentsline {chapter}{\chapternumberline {20}Alt, Art and Bedroom Pop}{319}{}%
+\contentsline {section}{Seamless}{320}{}%
+\contentsline {section}{Blue Wall Grace}{322}{}%
+\contentsline {section}{Grinder Glass}{323}{}%
+\contentsline {section}{Paper In My Teeth}{324}{}%
+\contentsline {section}{Vaina que crece}{325}{}%
+\contentsline {section}{Del establecimiento}{326}{}%
+\contentsline {section}{You Owe Me Nought}{327}{}%
+\contentsline {section}{Professionalne hool}{328}{}%
+\contentsline {section}{Landing}{329}{}%
+\contentsline {chapter}{\chapternumberline {21}Misc}{331}{}%
+\contentsline {section}{Vicky's Impossible Chart}{332}{}%
+\contentsline {section}{Weather and Memory}{333}{}%
+\contentsline {section}{Australian Daughter, Colombian Name}{334}{}%
+\contentsline {section}{Mark of 87}{336}{}%
+\contentsline {section}{Easy Love}{337}{}%
+\contentsline {section}{Top of the Curve}{338}{}%
+\contentsline {section}{Confusión}{339}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{341}{}%

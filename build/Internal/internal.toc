@@ -195,239 +195,245 @@
 \contentsline {section}{Come to Our Souls}{210}{}%
 \contentsline {section}{By the Grace of Your Holy}{211}{}%
 \contentsline {section}{Stars Keep Watch}{212}{}%
-\contentsline {chapter}{\chapternumberline {16}Essays}{213}{}%
-\contentsline {section}{Balance of Three}{214}{}%
-\contentsline {section}{Espejo Luminoso}{215}{}%
-\contentsline {section}{Límite sincopado}{216}{}%
-\contentsline {section}{Los buenos somos más}{218}{}%
-\contentsline {section}{No Middle Seat}{219}{}%
-\contentsline {section}{Bogotá Backbone}{220}{}%
-\contentsline {section}{History Witnessed Live}{221}{}%
-\contentsline {section}{EISH5 Worlds}{222}{}%
-\contentsline {section}{Check My Privilege}{223}{}%
-\contentsline {section}{Let the Border Breathe Again}{224}{}%
-\contentsline {section}{No me vendas dolor de patria}{225}{}%
-\contentsline {section}{Draw the Line}{226}{}%
-\contentsline {section}{Barrera de inicio}{227}{}%
-\contentsline {section}{No te pido una respuesta}{228}{}%
-\contentsline {chapter}{\chapternumberline {17}Musical Essays}{229}{}%
-\contentsline {section}{Retrogrades}{230}{}%
-\contentsline {section}{Moon in the Frame}{231}{}%
-\contentsline {section}{La Casa y el Viento}{232}{}%
-\contentsline {section}{Todos al mismo lado}{233}{}%
-\contentsline {section}{Hold the Line}{234}{}%
-\contentsline {section}{Pass the Bread}{235}{}%
-\contentsline {section}{Don't Be Evil Yourself}{236}{}%
-\contentsline {section}{Make a Harbor in Your Room}{237}{}%
-\contentsline {section}{A Borrowed Beat}{238}{}%
-\contentsline {section}{Nobody Would Admit}{239}{}%
-\contentsline {chapter}{\chapternumberline {18}Dilemmas and arguments}{241}{}%
-\contentsline {section}{Critter Kin (Man's an Animal Too)}{242}{}%
-\contentsline {section}{Second Gun Salesman}{243}{}%
-\contentsline {section}{The Good Guy's Dilemma}{244}{}%
-\contentsline {section}{Draw The Tree}{245}{}%
-\contentsline {section}{What Was Left Behind}{246}{}%
-\contentsline {section}{Two Ways to Think}{247}{}%
-\contentsline {section}{Burden of Proof}{248}{}%
-\contentsline {section}{The Question Left Between Us}{249}{}%
-\contentsline {section}{Cada voz cuenta igual}{250}{}%
-\contentsline {section}{Ask Someone with the Skill}{251}{}%
-\contentsline {section}{Best Available Lens}{252}{}%
-\contentsline {part}{\partnumberline {IV}Places}{253}{}%
-\contentsline {chapter}{\chapternumberline {19}Circuits and roads}{255}{}%
-\contentsline {section}{Valdai Watershed}{256}{}%
-\contentsline {section}{Congo Ring}{257}{}%
-\contentsline {section}{Seidenstraße}{258}{}%
-\contentsline {section}{The Same Blue Field}{260}{}%
-\contentsline {section}{Mates and Rivers}{261}{}%
-\contentsline {section}{Red Bag Chichería}{262}{}%
-\contentsline {section}{From the Fields to the Flood}{263}{}%
-\contentsline {section}{Water Made Us}{264}{}%
-\contentsline {section}{Where Waters Sort}{265}{}%
-\contentsline {section}{Rif Valley Rave}{266}{}%
-\contentsline {section}{Пѣснь о Кругахъ Путей}{267}{}%
-\contentsline {section}{Ride The Circuits}{268}{}%
-\contentsline {section}{Circuit World}{269}{}%
-\contentsline {section}{Bogotá Llama}{270}{}%
-\contentsline {section}{Between Buffalo and Boston}{271}{}%
-\contentsline {section}{Build It All the Way}{272}{}%
-\contentsline {chapter}{\chapternumberline {20}Geography and spiritual travel}{273}{}%
-\contentsline {section}{Bucket List}{274}{}%
-\contentsline {section}{Bogotá}{275}{}%
-\contentsline {section}{Le cœur léger}{276}{}%
-\contentsline {section}{Canta la Ruta}{277}{}%
-\contentsline {section}{Take Me South}{278}{}%
-\contentsline {section}{Closer to the Stars}{279}{}%
-\contentsline {section}{Indiana Highway}{280}{}%
-\contentsline {part}{\partnumberline {V}Social Commentary}{281}{}%
-\contentsline {chapter}{\chapternumberline {21}Satire and mundane absurdity}{283}{}%
-\contentsline {section}{Operating Manual (For Changing a Light Bulb)}{284}{}%
-\contentsline {section}{Buba Kiki Riot}{285}{}%
-\contentsline {section}{Chiang Mai to Bangkok}{286}{}%
-\contentsline {section}{Sabor en la Mesa}{287}{}%
-\contentsline {section}{Taste the Menu}{288}{}%
-\contentsline {section}{Tiempo Real}{289}{}%
-\contentsline {section}{Cuatro Maneras}{290}{}%
-\contentsline {section}{Liberation, Mostly}{291}{}%
-\contentsline {section}{Workflow's in Charge}{292}{}%
-\contentsline {section}{Amor, sin gloria}{293}{}%
-\contentsline {section}{A Perfect Bad Plan}{294}{}%
-\contentsline {section}{Launch That Bathtub}{295}{}%
-\contentsline {chapter}{\chapternumberline {22}Modern loneliness and social critique}{297}{}%
-\contentsline {section}{Cut Me Loose}{298}{}%
-\contentsline {section}{The Toxic Ghost}{299}{}%
-\contentsline {section}{Post-Capitalist Lonely}{300}{}%
-\contentsline {section}{Signed by Don Addis}{301}{}%
-\contentsline {section}{Del establecimiento}{302}{}%
-\contentsline {section}{Mouth of the Machine}{303}{}%
-\contentsline {part}{\partnumberline {VI}Nation and Ritual}{305}{}%
-\contentsline {chapter}{\chapternumberline {23}Hymns and Chants}{307}{}%
-\contentsline {section}{Red and Yellow}{308}{}%
-\contentsline {section}{Bajo La Tricolor}{309}{}%
-\contentsline {section}{Colombia, Tu Papá}{310}{}%
-\contentsline {section}{Co Co Co Co}{311}{}%
-\contentsline {section}{Patria Invicta}{312}{}%
-\contentsline {section}{Lutz de la Tèrra}{313}{}%
-\contentsline {section}{Sal de la tierra}{314}{}%
-\contentsline {section}{Wingman}{315}{}%
-\contentsline {section}{Cuore In Guerra}{316}{}%
-\contentsline {section}{Frost in Gold}{317}{}%
-\contentsline {section}{Stellae Ex Pulvere}{318}{}%
-\contentsline {section}{No Cartagena Square}{319}{}%
-\contentsline {chapter}{\chapternumberline {24}Conlangs and Glossolalia}{321}{}%
-\contentsline {section}{E Numa Lah}{322}{}%
-\contentsline {section}{Kapu Lema}{323}{}%
-\contentsline {section}{Badiba Buka}{324}{}%
-\contentsline {section}{Parará Pa Pa}{325}{}%
-\contentsline {section}{O ku pater de nos}{326}{}%
-\contentsline {section}{Cheese Spoon Paseo}{327}{}%
-\contentsline {section}{dij Schdzjarvk}{328}{}%
-\contentsline {section}{Wetzing Sacquia}{329}{}%
-\contentsline {section}{Sora Keli Muna Taro}{330}{}%
-\contentsline {part}{\partnumberline {VII}Form and Craft}{331}{}%
-\contentsline {chapter}{\chapternumberline {25}Meta}{333}{}%
-\contentsline {section}{Writing Ain't Easy}{334}{}%
-\contentsline {section}{Weather and Memory}{335}{}%
-\contentsline {section}{Entre mundos}{336}{}%
-\contentsline {section}{Cornered By Systems}{338}{}%
-\contentsline {section}{Five Rooms, One Key}{339}{}%
-\contentsline {section}{What Remains Where We Are}{340}{}%
-\contentsline {section}{Ripping the Page}{341}{}%
-\contentsline {section}{Build It with Intention}{342}{}%
-\contentsline {chapter}{\chapternumberline {26}Enwigh Peady and Other Acrostics}{343}{}%
-\contentsline {section}{Chiq}{344}{}%
-\contentsline {section}{Doble-J}{345}{}%
-\contentsline {section}{Ack-Rostica}{346}{}%
-\contentsline {section}{Awk-Rustica}{347}{}%
-\contentsline {section}{Across-Ticks}{348}{}%
-\contentsline {section}{Pan y vino}{349}{}%
-\contentsline {section}{Canto en la memoria}{350}{}%
-\contentsline {chapter}{\chapternumberline {27}Instrumental I: Tropical groove}{351}{}%
-\contentsline {section}{Callejón Azul}{352}{}%
-\contentsline {section}{Monstruo Ciudad}{353}{}%
-\contentsline {section}{March and Tumbao}{354}{}%
-\contentsline {section}{Clave and Chrome}{355}{}%
-\contentsline {section}{Calle Tumbao}{356}{}%
-\contentsline {section}{Viejo Bambuco}{357}{}%
-\contentsline {section}{Tambor y Gaita}{358}{}%
-\contentsline {section}{Dos Pesos}{359}{}%
-\contentsline {section}{Grand Orchestra Ballad}{360}{}%
-\contentsline {section}{Timbales in Blue}{361}{}%
-\contentsline {section}{Midnight Carnival Split}{362}{}%
-\contentsline {section}{Kasha Call}{363}{}%
-\contentsline {section}{Call of Lore}{364}{}%
-\contentsline {chapter}{\chapternumberline {28}Instrumental II: Other colors}{365}{}%
-\contentsline {section}{Candy Rock Day}{366}{}%
-\contentsline {section}{Beachside Boogie}{367}{}%
-\contentsline {section}{Scraper Road}{368}{}%
-\contentsline {section}{Iron Pulse}{369}{}%
-\contentsline {section}{Stone Light Portrait}{370}{}%
-\contentsline {section}{Claim Ledger Drift}{371}{}%
-\contentsline {section}{The Great Gatsby}{372}{}%
-\contentsline {section}{Migrant Echoes}{373}{}%
-\contentsline {section}{The Last Waltz of the Northern}{374}{}%
-\contentsline {section}{Moonlit Caravan}{375}{}%
-\contentsline {section}{Purple Lace Stance}{376}{}%
-\contentsline {section}{September at the Window}{377}{}%
-\contentsline {section}{TrackB}{378}{}%
-\contentsline {section}{Rainbow Candy Parade}{379}{}%
-\contentsline {section}{Sudden Stop}{380}{}%
-\contentsline {section}{Reverent Resolution}{381}{}%
-\contentsline {section}{Chopped Call-and-Response}{382}{}%
-\contentsline {section}{Viola and Guitar Call}{383}{}%
-\contentsline {chapter}{\chapternumberline {29}Fragments}{385}{}%
-\contentsline {section}{Burn the Glass}{386}{}%
-\contentsline {section}{A Drunk Without A Drop}{387}{}%
-\contentsline {section}{The Bitter Toll}{388}{}%
-\contentsline {chapter}{\chapternumberline {30}Adaptations I: Re-genres}{389}{}%
-\contentsline {section}{The Wrong Map}{390}{}%
-\contentsline {section}{The Wrong Map}{391}{}%
-\contentsline {section}{They Multiply}{392}{}%
-\contentsline {section}{Deserve}{393}{}%
-\contentsline {section}{The Fault in Your Character (EBD)}{394}{}%
-\contentsline {section}{Vida simple}{395}{}%
-\contentsline {section}{Los buenos somos más}{396}{}%
-\contentsline {section}{Non-Aligned}{397}{}%
-\contentsline {section}{Si no te hace falta}{398}{}%
-\contentsline {section}{Crave Stimuli}{399}{}%
-\contentsline {section}{Crave Stimuli (rave)}{400}{}%
-\contentsline {section}{Sex Without Compromise}{401}{}%
-\contentsline {section}{Living Fantasies (neo soul)}{402}{}%
-\contentsline {section}{Living Fantasies (native folk)}{403}{}%
-\contentsline {section}{Skälvning}{404}{}%
-\contentsline {section}{The Decay of Hatred}{405}{}%
-\contentsline {section}{The Unreached Crush}{406}{}%
-\contentsline {section}{Domestic Realism}{407}{}%
-\contentsline {section}{Min enda röst}{408}{}%
-\contentsline {section}{Si pienso (Remastered)}{409}{}%
-\contentsline {section}{Guided Hands}{410}{}%
-\contentsline {section}{The Secret Fires}{411}{}%
-\contentsline {section}{Secret Fires (TrackB)}{412}{}%
-\contentsline {section}{Siento}{413}{}%
-\contentsline {section}{Kimi sela}{414}{}%
-\contentsline {section}{Complete By What}{415}{}%
-\contentsline {chapter}{\chapternumberline {31}Adaptations II: Adapted Lyrics}{417}{}%
-\contentsline {section}{The Hardest Toll}{418}{}%
-\contentsline {section}{Piel / Stimuli}{419}{}%
-\contentsline {section}{Soundwall}{420}{}%
-\contentsline {section}{Keep Me}{421}{}%
-\contentsline {section}{New // Old}{422}{}%
-\contentsline {section}{Buildings Worlds}{423}{}%
-\contentsline {section}{Paper in the Grinder}{424}{}%
-\contentsline {section}{Grinder Glass}{425}{}%
-\contentsline {section}{Paper In My Teeth}{426}{}%
-\contentsline {section}{Paper Cup Engine}{427}{}%
-\contentsline {section}{Headlights That Crush}{428}{}%
-\contentsline {section}{Writing Takes Its Toll}{429}{}%
-\contentsline {section}{Not a Label, Not a Part}{431}{}%
-\contentsline {section}{A Someone or a Someone}{432}{}%
-\contentsline {section}{Loose (rave)}{433}{}%
-\contentsline {section}{Thoughts Are Not Crimes}{434}{}%
-\contentsline {section}{Something to Chew On}{435}{}%
-\contentsline {section}{Landing}{436}{}%
-\contentsline {section}{The Wanting Remains}{437}{}%
-\contentsline {section}{Those Kinds of Crushes}{438}{}%
-\contentsline {section}{Urban Signal}{439}{}%
-\contentsline {section}{Too Smart for Your Own Good}{440}{}%
-\contentsline {chapter}{\chapternumberline {32}Adaptations III: Cross-language}{441}{}%
-\contentsline {section}{Carried Away}{442}{}%
-\contentsline {section}{If You Don’t Need It}{444}{}%
-\contentsline {section}{Inner Space}{445}{}%
-\contentsline {section}{Frisson}{446}{}%
-\contentsline {section}{Å finne noen andre å bebreide}{447}{}%
-\contentsline {section}{Manifest Fault}{448}{}%
-\contentsline {section}{Between Worlds}{449}{}%
-\contentsline {section}{Manet Id}{451}{}%
-\contentsline {section}{That Hug}{452}{}%
-\contentsline {section}{Sané mirando tus ojos}{453}{}%
-\contentsline {section}{Memory Wakes}{454}{}%
-\contentsline {section}{El fin de la historia}{456}{}%
-\contentsline {section}{E numa lah}{457}{}%
-\contentsline {section}{Frost Against My Skin}{458}{}%
-\contentsline {section}{Make-Believe World}{459}{}%
-\contentsline {section}{Alone or Only Alone}{460}{}%
-\contentsline {section}{It Changes}{461}{}%
-\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{462}{}%
+\contentsline {section}{Candle Night}{213}{}%
+\contentsline {section}{Yo prendo mi vela también}{214}{}%
+\contentsline {section}{Keep the Candles Lit}{215}{}%
+\contentsline {chapter}{\chapternumberline {16}Essays}{217}{}%
+\contentsline {section}{Balance of Three}{218}{}%
+\contentsline {section}{Espejo Luminoso}{219}{}%
+\contentsline {section}{Límite sincopado}{220}{}%
+\contentsline {section}{Los buenos somos más}{222}{}%
+\contentsline {section}{No Middle Seat}{223}{}%
+\contentsline {section}{Bogotá Backbone}{224}{}%
+\contentsline {section}{History Witnessed Live}{225}{}%
+\contentsline {section}{EISH5 Worlds}{226}{}%
+\contentsline {section}{Check My Privilege}{227}{}%
+\contentsline {section}{Let the Border Breathe Again}{228}{}%
+\contentsline {section}{No me vendas dolor de patria}{229}{}%
+\contentsline {section}{Draw the Line}{230}{}%
+\contentsline {section}{Barrera de inicio}{231}{}%
+\contentsline {section}{No te pido una respuesta}{232}{}%
+\contentsline {chapter}{\chapternumberline {17}Musical Essays}{233}{}%
+\contentsline {section}{Retrogrades}{234}{}%
+\contentsline {section}{Moon in the Frame}{235}{}%
+\contentsline {section}{La Casa y el Viento}{236}{}%
+\contentsline {section}{Todos al mismo lado}{237}{}%
+\contentsline {section}{Hold the Line}{238}{}%
+\contentsline {section}{Pass the Bread}{239}{}%
+\contentsline {section}{Don't Be Evil Yourself}{240}{}%
+\contentsline {section}{Make a Harbor in Your Room}{241}{}%
+\contentsline {section}{A Borrowed Beat}{242}{}%
+\contentsline {section}{Nobody Would Admit}{243}{}%
+\contentsline {section}{Ask Where He Got Stuck}{245}{}%
+\contentsline {chapter}{\chapternumberline {18}Dilemmas and arguments}{247}{}%
+\contentsline {section}{Critter Kin (Man's an Animal Too)}{248}{}%
+\contentsline {section}{Second Gun Salesman}{249}{}%
+\contentsline {section}{The Good Guy's Dilemma}{250}{}%
+\contentsline {section}{Draw The Tree}{251}{}%
+\contentsline {section}{What Was Left Behind}{252}{}%
+\contentsline {section}{Two Ways to Think}{253}{}%
+\contentsline {section}{Burden of Proof}{254}{}%
+\contentsline {section}{The Question Left Between Us}{255}{}%
+\contentsline {section}{Cada voz cuenta igual}{256}{}%
+\contentsline {section}{Ask Someone with the Skill}{257}{}%
+\contentsline {section}{Best Available Lens}{258}{}%
+\contentsline {part}{\partnumberline {IV}Places}{259}{}%
+\contentsline {chapter}{\chapternumberline {19}Circuits and roads}{261}{}%
+\contentsline {section}{Valdai Watershed}{262}{}%
+\contentsline {section}{Congo Ring}{263}{}%
+\contentsline {section}{Seidenstraße}{264}{}%
+\contentsline {section}{The Same Blue Field}{266}{}%
+\contentsline {section}{Mates and Rivers}{267}{}%
+\contentsline {section}{Red Bag Chichería}{268}{}%
+\contentsline {section}{From the Fields to the Flood}{269}{}%
+\contentsline {section}{Water Made Us}{270}{}%
+\contentsline {section}{Where Waters Sort}{271}{}%
+\contentsline {section}{Rif Valley Rave}{272}{}%
+\contentsline {section}{Пѣснь о Кругахъ Путей}{273}{}%
+\contentsline {section}{Ride The Circuits}{274}{}%
+\contentsline {section}{Circuit World}{275}{}%
+\contentsline {section}{Bogotá Llama}{276}{}%
+\contentsline {section}{Between Buffalo and Boston}{277}{}%
+\contentsline {section}{Build It All the Way}{278}{}%
+\contentsline {chapter}{\chapternumberline {20}Geography and spiritual travel}{279}{}%
+\contentsline {section}{Bucket List}{280}{}%
+\contentsline {section}{Bogotá}{281}{}%
+\contentsline {section}{Le cœur léger}{282}{}%
+\contentsline {section}{Canta la Ruta}{283}{}%
+\contentsline {section}{Take Me South}{284}{}%
+\contentsline {section}{Closer to the Stars}{285}{}%
+\contentsline {section}{Indiana Highway}{286}{}%
+\contentsline {part}{\partnumberline {V}Social Commentary}{287}{}%
+\contentsline {chapter}{\chapternumberline {21}Satire and mundane absurdity}{289}{}%
+\contentsline {section}{Operating Manual (For Changing a Light Bulb)}{290}{}%
+\contentsline {section}{Buba Kiki Riot}{291}{}%
+\contentsline {section}{Chiang Mai to Bangkok}{292}{}%
+\contentsline {section}{Sabor en la Mesa}{293}{}%
+\contentsline {section}{Taste the Menu}{294}{}%
+\contentsline {section}{Tiempo Real}{295}{}%
+\contentsline {section}{Cuatro Maneras}{296}{}%
+\contentsline {section}{Liberation, Mostly}{297}{}%
+\contentsline {section}{Workflow's in Charge}{298}{}%
+\contentsline {section}{Amor, sin gloria}{299}{}%
+\contentsline {section}{A Perfect Bad Plan}{300}{}%
+\contentsline {section}{Launch That Bathtub}{301}{}%
+\contentsline {chapter}{\chapternumberline {22}Modern loneliness and social critique}{303}{}%
+\contentsline {section}{Cut Me Loose}{304}{}%
+\contentsline {section}{The Toxic Ghost}{305}{}%
+\contentsline {section}{Post-Capitalist Lonely}{306}{}%
+\contentsline {section}{Signed by Don Addis}{307}{}%
+\contentsline {section}{Del establecimiento}{308}{}%
+\contentsline {section}{Mouth of the Machine}{309}{}%
+\contentsline {part}{\partnumberline {VI}Nation and Ritual}{311}{}%
+\contentsline {chapter}{\chapternumberline {23}Hymns and Chants}{313}{}%
+\contentsline {section}{Red and Yellow}{314}{}%
+\contentsline {section}{Bajo La Tricolor}{315}{}%
+\contentsline {section}{Colombia, Tu Papá}{316}{}%
+\contentsline {section}{Co Co Co Co}{317}{}%
+\contentsline {section}{Patria Invicta}{318}{}%
+\contentsline {section}{Lutz de la Tèrra}{319}{}%
+\contentsline {section}{Sal de la tierra}{320}{}%
+\contentsline {section}{Wingman}{321}{}%
+\contentsline {section}{Cuore In Guerra}{322}{}%
+\contentsline {section}{Frost in Gold}{323}{}%
+\contentsline {section}{Stellae Ex Pulvere}{324}{}%
+\contentsline {section}{No Cartagena Square}{325}{}%
+\contentsline {chapter}{\chapternumberline {24}Conlangs and Glossolalia}{327}{}%
+\contentsline {section}{E Numa Lah}{328}{}%
+\contentsline {section}{Kapu Lema}{329}{}%
+\contentsline {section}{Badiba Buka}{330}{}%
+\contentsline {section}{Parará Pa Pa}{331}{}%
+\contentsline {section}{O ku pater de nos}{332}{}%
+\contentsline {section}{Cheese Spoon Paseo}{333}{}%
+\contentsline {section}{dij Schdzjarvk}{334}{}%
+\contentsline {section}{Wetzing Sacquia}{335}{}%
+\contentsline {section}{Sora Keli Muna Taro}{336}{}%
+\contentsline {part}{\partnumberline {VII}Form and Craft}{337}{}%
+\contentsline {chapter}{\chapternumberline {25}Meta}{339}{}%
+\contentsline {section}{Writing Ain't Easy}{340}{}%
+\contentsline {section}{Weather and Memory}{341}{}%
+\contentsline {section}{Entre mundos}{342}{}%
+\contentsline {section}{Cornered By Systems}{344}{}%
+\contentsline {section}{Five Rooms, One Key}{345}{}%
+\contentsline {section}{What Remains Where We Are}{346}{}%
+\contentsline {section}{Ripping the Page}{347}{}%
+\contentsline {section}{Build It with Intention}{348}{}%
+\contentsline {chapter}{\chapternumberline {26}Enwigh Peady and Other Acrostics}{349}{}%
+\contentsline {section}{Chiq}{350}{}%
+\contentsline {section}{Doble-J}{351}{}%
+\contentsline {section}{Ack-Rostica}{352}{}%
+\contentsline {section}{Awk-Rustica}{353}{}%
+\contentsline {section}{Across-Ticks}{354}{}%
+\contentsline {section}{Pan y vino}{355}{}%
+\contentsline {section}{Canto en la memoria}{356}{}%
+\contentsline {chapter}{\chapternumberline {27}Instrumental I: Tropical groove}{357}{}%
+\contentsline {section}{Callejón Azul}{358}{}%
+\contentsline {section}{Monstruo Ciudad}{359}{}%
+\contentsline {section}{March and Tumbao}{360}{}%
+\contentsline {section}{Clave and Chrome}{361}{}%
+\contentsline {section}{Calle Tumbao}{362}{}%
+\contentsline {section}{Viejo Bambuco}{363}{}%
+\contentsline {section}{Tambor y Gaita}{364}{}%
+\contentsline {section}{Dos Pesos}{365}{}%
+\contentsline {section}{Grand Orchestra Ballad}{366}{}%
+\contentsline {section}{Timbales in Blue}{367}{}%
+\contentsline {section}{Midnight Carnival Split}{368}{}%
+\contentsline {section}{Kasha Call}{369}{}%
+\contentsline {section}{Call of Lore}{370}{}%
+\contentsline {chapter}{\chapternumberline {28}Instrumental II: Other colors}{371}{}%
+\contentsline {section}{Candy Rock Day}{372}{}%
+\contentsline {section}{Beachside Boogie}{373}{}%
+\contentsline {section}{Scraper Road}{374}{}%
+\contentsline {section}{Iron Pulse}{375}{}%
+\contentsline {section}{Stone Light Portrait}{376}{}%
+\contentsline {section}{Claim Ledger Drift}{377}{}%
+\contentsline {section}{The Great Gatsby}{378}{}%
+\contentsline {section}{Migrant Echoes}{379}{}%
+\contentsline {section}{The Last Waltz of the Northern}{380}{}%
+\contentsline {section}{Moonlit Caravan}{381}{}%
+\contentsline {section}{Purple Lace Stance}{382}{}%
+\contentsline {section}{September at the Window}{383}{}%
+\contentsline {section}{TrackB}{384}{}%
+\contentsline {section}{Rainbow Candy Parade}{385}{}%
+\contentsline {section}{Sudden Stop}{386}{}%
+\contentsline {section}{Reverent Resolution}{387}{}%
+\contentsline {section}{Chopped Call-and-Response}{388}{}%
+\contentsline {section}{Viola and Guitar Call}{389}{}%
+\contentsline {section}{Sidechain}{390}{}%
+\contentsline {chapter}{\chapternumberline {29}Fragments}{391}{}%
+\contentsline {section}{Burn the Glass}{392}{}%
+\contentsline {section}{A Drunk Without A Drop}{393}{}%
+\contentsline {section}{The Bitter Toll}{394}{}%
+\contentsline {chapter}{\chapternumberline {30}Adaptations I: Re-genres, Electronic}{395}{}%
+\contentsline {section}{The Wrong Map}{396}{}%
+\contentsline {section}{They Multiply}{397}{}%
+\contentsline {section}{Deserve}{398}{}%
+\contentsline {section}{The Fault in Your Character (EBD)}{399}{}%
+\contentsline {section}{Vida simple}{400}{}%
+\contentsline {section}{Si no te hace falta}{401}{}%
+\contentsline {section}{Crave Stimuli}{402}{}%
+\contentsline {section}{Crave Stimuli (rave)}{403}{}%
+\contentsline {section}{The Unreached Crush}{404}{}%
+\contentsline {section}{Secret Fires (TrackB)}{405}{}%
+\contentsline {section}{Complete By What}{406}{}%
+\contentsline {chapter}{\chapternumberline {31}Adaptations II: Re-genres, Others}{407}{}%
+\contentsline {section}{The Wrong Map}{408}{}%
+\contentsline {section}{Los buenos somos más}{409}{}%
+\contentsline {section}{Non-Aligned}{410}{}%
+\contentsline {section}{Sex Without Compromise}{411}{}%
+\contentsline {section}{Living Fantasies (neo soul)}{412}{}%
+\contentsline {section}{Living Fantasies (native folk)}{413}{}%
+\contentsline {section}{Skälvning}{414}{}%
+\contentsline {section}{The Decay of Hatred}{415}{}%
+\contentsline {section}{Domestic Realism}{416}{}%
+\contentsline {section}{Min enda röst}{417}{}%
+\contentsline {section}{Si pienso (Remastered)}{418}{}%
+\contentsline {section}{Guided Hands}{419}{}%
+\contentsline {section}{The Secret Fires}{420}{}%
+\contentsline {section}{Siento}{421}{}%
+\contentsline {section}{Kimi sela}{422}{}%
+\contentsline {chapter}{\chapternumberline {32}Adaptations III: Adapted Lyrics}{423}{}%
+\contentsline {section}{The Hardest Toll}{424}{}%
+\contentsline {section}{Piel / Stimuli}{425}{}%
+\contentsline {section}{Soundwall}{426}{}%
+\contentsline {section}{Keep Me}{427}{}%
+\contentsline {section}{New // Old}{428}{}%
+\contentsline {section}{Buildings Worlds}{429}{}%
+\contentsline {section}{Paper in the Grinder}{430}{}%
+\contentsline {section}{Grinder Glass}{431}{}%
+\contentsline {section}{Paper In My Teeth}{432}{}%
+\contentsline {section}{Paper Cup Engine}{433}{}%
+\contentsline {section}{Headlights That Crush}{434}{}%
+\contentsline {section}{Writing Takes Its Toll}{435}{}%
+\contentsline {section}{Not a Label, Not a Part}{437}{}%
+\contentsline {section}{A Someone or a Someone}{438}{}%
+\contentsline {section}{Loose (rave)}{439}{}%
+\contentsline {section}{Thoughts Are Not Crimes}{440}{}%
+\contentsline {section}{Something to Chew On}{441}{}%
+\contentsline {section}{Landing}{442}{}%
+\contentsline {section}{The Wanting Remains}{443}{}%
+\contentsline {section}{Those Kinds of Crushes}{444}{}%
+\contentsline {section}{Urban Signal}{445}{}%
+\contentsline {section}{Too Smart for Your Own Good}{446}{}%
+\contentsline {chapter}{\chapternumberline {33}Adaptations IV: Cross-language}{447}{}%
+\contentsline {section}{Carried Away}{448}{}%
+\contentsline {section}{If You Don’t Need It}{450}{}%
+\contentsline {section}{Inner Space}{451}{}%
+\contentsline {section}{Frisson}{452}{}%
+\contentsline {section}{Å finne noen andre å bebreide}{453}{}%
+\contentsline {section}{Manifest Fault}{454}{}%
+\contentsline {section}{Between Worlds}{455}{}%
+\contentsline {section}{Manet Id}{457}{}%
+\contentsline {section}{That Hug}{458}{}%
+\contentsline {section}{Sané mirando tus ojos}{459}{}%
+\contentsline {section}{Memory Wakes}{460}{}%
+\contentsline {section}{El fin de la historia}{462}{}%
+\contentsline {section}{E numa lah}{463}{}%
+\contentsline {section}{Frost Against My Skin}{464}{}%
+\contentsline {section}{Make-Believe World}{465}{}%
+\contentsline {section}{Alone or Only Alone}{466}{}%
+\contentsline {section}{It Changes}{467}{}%
+\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{468}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -446,4 +452,4 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{463}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{469}{}%

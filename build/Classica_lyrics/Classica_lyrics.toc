@@ -1,0 +1,278 @@
+\xpg@aux {}{english}
+\contentsline {part}{\partnumberline {I}Proper Classical}{1}{}%
+\contentsline {chapter}{\chapternumberline {1}Opera}{5}{}%
+\contentsline {section}{Cuore In Guerra}{6}{}%
+\contentsline {section}{Lutz de la Tèrra}{7}{}%
+\contentsline {section}{Saulon Forecast}{8}{}%
+\contentsline {chapter}{\chapternumberline {2}Symphonic}{9}{}%
+\contentsline {section}{Aconteceres}{10}{}%
+\contentsline {section}{Ugenito: A Traveler’s Götterdämmerung}{11}{}%
+\contentsline {section}{Bachees of the Deep}{13}{}%
+\contentsline {section}{Drift Between Floaters}{14}{}%
+\contentsline {section}{Columbia's Standard}{15}{}%
+\contentsline {section}{Grand Orchestra Ballad}{16}{}%
+\contentsline {section}{Moonlit Caravan}{17}{}%
+\contentsline {section}{Sunlit Gem Music}{18}{}%
+\contentsline {section}{The Great Gatsby}{19}{}%
+\contentsline {section}{Cyan Eyes in Moss (Bioluminescent Vigil)}{20}{}%
+\contentsline {section}{The Banner of Jerusalem}{21}{}%
+\contentsline {chapter}{\chapternumberline {3}Chamber}{23}{}%
+\contentsline {section}{Reverent Resolution}{24}{}%
+\contentsline {chapter}{\chapternumberline {4}Chant and Sacred Choral}{25}{}%
+\contentsline {section}{Succubus Portrait}{26}{}%
+\contentsline {section}{Antiphona: De Atheismi Utilitate}{27}{}%
+\contentsline {section}{Matena Signo}{28}{}%
+\contentsline {section}{Stellae Ex Pulvere}{29}{}%
+\contentsline {section}{Ero Cras}{30}{}%
+\contentsline {section}{Manet Id}{31}{}%
+\contentsline {part}{\partnumberline {II}Chamber and Symphonic Arrangements}{33}{}%
+\contentsline {chapter}{\chapternumberline {5}Chamber Pop and Ballads}{37}{}%
+\contentsline {section}{El manantial}{38}{}%
+\contentsline {section}{Guiltless Flame}{39}{}%
+\contentsline {section}{Strangers in the Light}{40}{}%
+\contentsline {section}{Life's What Occurs}{41}{}%
+\contentsline {section}{Purity Test}{42}{}%
+\contentsline {section}{Weird}{43}{}%
+\contentsline {section}{It's Still With Me}{44}{}%
+\contentsline {section}{Amber on the Cliff}{45}{}%
+\contentsline {section}{A la distancia}{46}{}%
+\contentsline {section}{Copper-Fire Crown}{47}{}%
+\contentsline {section}{O ku pater de nos}{48}{}%
+\contentsline {section}{A Body Without a Name}{49}{}%
+\contentsline {section}{What I'm Allowed to Need}{50}{}%
+\contentsline {section}{Name-Shaped Silence}{51}{}%
+\contentsline {section}{My Delicate Verse}{52}{}%
+\contentsline {section}{Grinder Glass}{53}{}%
+\contentsline {section}{Living Fantasies (neo soul)}{54}{}%
+\contentsline {section}{Le Rêve des Autres}{55}{}%
+\contentsline {chapter}{\chapternumberline {6}Chamber Folk, Blues and Country}{57}{}%
+\contentsline {section}{Temblando}{58}{}%
+\contentsline {section}{Paolo’s Text}{59}{}%
+\contentsline {section}{Extension of Friendship}{60}{}%
+\contentsline {section}{Some Things Survive}{61}{}%
+\contentsline {section}{Nyckelharpa Under Asfalt}{62}{}%
+\contentsline {section}{The Storage Unit}{63}{}%
+\contentsline {section}{The Ground I Find}{64}{}%
+\contentsline {section}{A Borrowed Beat}{65}{}%
+\contentsline {chapter}{\chapternumberline {7}Chamber Rock and Punk}{67}{}%
+\contentsline {section}{En julio salimos}{68}{}%
+\contentsline {section}{Three Notebooks}{69}{}%
+\contentsline {section}{The Questions Kept On Shaping}{70}{}%
+\contentsline {section}{A Narrow Way}{71}{}%
+\contentsline {section}{Abu Dhabi}{72}{}%
+\contentsline {section}{A Place to Dwell}{73}{}%
+\contentsline {section}{Where the Gentle Things Begin}{74}{}%
+\contentsline {section}{A Map of Ties}{75}{}%
+\contentsline {section}{Viola and Guitar Call}{76}{}%
+\contentsline {section}{Ciudad Punta Espada}{77}{}%
+\contentsline {section}{Candle Night}{78}{}%
+\contentsline {section}{Yo prendo mi vela también}{79}{}%
+\contentsline {section}{Keep the Candles Lit}{80}{}%
+\contentsline {section}{Buscando culpables}{81}{}%
+\contentsline {section}{Bring Claire}{82}{}%
+\contentsline {chapter}{\chapternumberline {8}Chamber Hip-Hop}{83}{}%
+\contentsline {section}{Efecto Locker}{84}{}%
+\contentsline {section}{Swim Pool Submit}{85}{}%
+\contentsline {section}{Urban Signal}{86}{}%
+\contentsline {section}{A Witness Carried}{87}{}%
+\contentsline {section}{Nobody Would Admit}{88}{}%
+\contentsline {section}{Benches Cabins Diamonds}{90}{}%
+\contentsline {section}{Paper In My Hands}{91}{}%
+\contentsline {section}{Déjala donde está}{92}{}%
+\contentsline {chapter}{\chapternumberline {9}Chamber Cisalpinia}{93}{}%
+\contentsline {section}{De duabus cameris}{94}{}%
+\contentsline {section}{Doe firme}{95}{}%
+\contentsline {section}{El giornal de sera}{96}{}%
+\contentsline {section}{La nave parte domani}{97}{}%
+\contentsline {section}{Tre casse par la Dalmazia}{98}{}%
+\contentsline {section}{Tre Italie sul biglietto}{99}{}%
+\contentsline {section}{Tri vuci ’ntâ radiu}{100}{}%
+\contentsline {section}{Turnano ’e nave}{101}{}%
+\contentsline {chapter}{\chapternumberline {10}Chamber Latin}{103}{}%
+\contentsline {section}{Villegas de Scholer}{104}{}%
+\contentsline {section}{Una locura}{105}{}%
+\contentsline {section}{Nueva Concordia}{107}{}%
+\contentsline {section}{Sané mirando tus ojos}{108}{}%
+\contentsline {section}{El final del verano (bolero)}{109}{}%
+\contentsline {section}{No me debes nada}{110}{}%
+\contentsline {chapter}{\chapternumberline {11}Symphonic Pop and Ballads}{111}{}%
+\contentsline {section}{Noche Larga}{112}{}%
+\contentsline {section}{La sombra y el futuro}{113}{}%
+\contentsline {section}{Parapet of Ash}{114}{}%
+\contentsline {section}{dij Schdzjarvk}{115}{}%
+\contentsline {section}{Frost in Gold}{116}{}%
+\contentsline {section}{Canto en la memoria}{117}{}%
+\contentsline {section}{Pan y vino}{118}{}%
+\contentsline {section}{Lo Vièlh que Soi}{119}{}%
+\contentsline {chapter}{\chapternumberline {12}Symphonic Rock}{121}{}%
+\contentsline {section}{\textjapanese {ビル・パイ ―雪と薔薇―} (Bill Pi: Snow \& Roses)}{122}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {section}{The Country That Never Was}{123}{}%
+\contentsline {section}{Midnight Carnival Split}{124}{}%
+\contentsline {section}{Greca Piras}{125}{}%
+\contentsline {section}{Kedri Petrovna Kuznetsova}{126}{}%
+\contentsline {section}{Liis Sepp Raising}{127}{}%
+\contentsline {section}{Zahra Moradi}{128}{}%
+\contentsline {section}{The Last Waltz of the Northern}{129}{}%
+\contentsline {section}{The Lens Cannot Know}{130}{}%
+\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{131}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {section}{I Keep the Fire}{132}{}%
+\contentsline {chapter}{\chapternumberline {13}Symphonic Metal}{133}{}%
+\contentsline {section}{The Hardest Toll}{134}{}%
+\contentsline {section}{Headlights That Crush}{135}{}%
+\contentsline {section}{Parked Beside the Door}{136}{}%
+\contentsline {section}{Build It with Intention}{137}{}%
+\contentsline {chapter}{\chapternumberline {14}Symphonic Crossovers}{139}{}%
+\contentsline {section}{Orinoco Crown}{140}{}%
+\contentsline {section}{Thrice a Prisoner}{141}{}%
+\contentsline {section}{Seven Bright Banners}{143}{}%
+\contentsline {section}{Sal de la tierra}{144}{}%
+\contentsline {section}{Los buenos somos más}{145}{}%
+\contentsline {section}{Broken Tool}{146}{}%
+\contentsline {section}{Seven Archetypes}{147}{}%
+\contentsline {section}{The Long Way to Paris}{148}{}%
+\contentsline {section}{Trois fois prisonnier}{149}{}%
+\contentsline {section}{Khamid Khaled}{151}{}%
+\contentsline {section}{Half-Hearted Bun}{152}{}%
+\contentsline {chapter}{\chapternumberline {15}Orchestral Epics and Folk Traditions}{153}{}%
+\contentsline {section}{Mobisarna}{154}{}%
+\contentsline {section}{Three Realms, Four Rites}{155}{}%
+\contentsline {section}{The Laws of Hospitality}{157}{}%
+\contentsline {section}{Paths of Grief}{158}{}%
+\contentsline {section}{Paths of Grief}{159}{}%
+\contentsline {section}{Abulón (The Shadow Crown)}{160}{}%
+\contentsline {section}{No Griot for Thee}{161}{}%
+\contentsline {section}{Μομπούτη, αμάν}{162}{}%
+\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{163}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {part}{\partnumberline {III}Lyrical and Theatrical Voices}{165}{}%
+\contentsline {chapter}{\chapternumberline {16}Stage Musicals}{169}{}%
+\contentsline {section}{Message trop tard}{170}{}%
+\contentsline {section}{Mirá}{171}{}%
+\contentsline {section}{In the Time of Noah's Ark}{172}{}%
+\contentsline {section}{No te pido una respuesta}{173}{}%
+\contentsline {section}{The Secret Fires}{174}{}%
+\contentsline {section}{Clumsy Hearts}{175}{}%
+\contentsline {section}{Guided Hands}{176}{}%
+\contentsline {section}{Operating Manual (For Changing a Light Bulb)}{177}{}%
+\contentsline {section}{A Chance}{178}{}%
+\contentsline {section}{Baltic and Bogotá}{180}{}%
+\contentsline {section}{Catching Up}{181}{}%
+\contentsline {section}{Promise Keeps Its Own Address}{182}{}%
+\contentsline {section}{The Pirate's Ledger}{183}{}%
+\contentsline {section}{Tuit y Ceniza}{184}{}%
+\contentsline {section}{Two Faces in the Ledger}{185}{}%
+\contentsline {section}{Two Women One Case}{186}{}%
+\contentsline {section}{Treinta y un reinos}{187}{}%
+\contentsline {section}{Candy Rock Day}{188}{}%
+\contentsline {section}{The Bitter Toll}{189}{}%
+\contentsline {section}{The Bitter Toll (Remix)}{190}{}%
+\contentsline {chapter}{\chapternumberline {17}Music-Theatre Industrial}{191}{}%
+\contentsline {section}{Serious Enquires}{192}{}%
+\contentsline {section}{Rotterdam First}{193}{}%
+\contentsline {section}{Where's the Fun}{194}{}%
+\contentsline {section}{I'm Gonna Be Boring}{195}{}%
+\contentsline {section}{Queens Changes Fast}{196}{}%
+\contentsline {section}{Refuel First}{197}{}%
+\contentsline {section}{First Checkpoint}{199}{}%
+\contentsline {section}{No Signal Yet}{200}{}%
+\contentsline {section}{Baseline Cleared}{201}{}%
+\contentsline {section}{Chicken Sandwich Deal}{202}{}%
+\contentsline {section}{Measured Sip}{203}{}%
+\contentsline {section}{Footnotes and Maps}{204}{}%
+\contentsline {section}{Private Flight}{205}{}%
+\contentsline {section}{Reasonable Attribution}{206}{}%
+\contentsline {section}{Tallinn Window}{207}{}%
+\contentsline {section}{Teterboro Tarmac}{208}{}%
+\contentsline {section}{Just Trains}{209}{}%
+\contentsline {chapter}{\chapternumberline {18}Rock and Metal Opera}{211}{}%
+\contentsline {section}{Grace in the Gale}{212}{}%
+\contentsline {section}{A Quest, a Thrill (Rock Opera)}{213}{}%
+\contentsline {section}{The Woman from the Storm}{215}{}%
+\contentsline {section}{Beyond the Frame}{217}{}%
+\contentsline {section}{The Lost Ones}{218}{}%
+\contentsline {section}{Amor, contra todo}{219}{}%
+\contentsline {section}{Amor, sin gloria}{220}{}%
+\contentsline {section}{The Fault in Your Character}{221}{}%
+\contentsline {chapter}{\chapternumberline {19}Theatrical Chamber Pop}{223}{}%
+\contentsline {section}{A Name Passed Down Like Iron}{224}{}%
+\contentsline {section}{The Dream Stayed Out of Reach}{225}{}%
+\contentsline {section}{The Little Motor}{226}{}%
+\contentsline {section}{The Unstated Departure}{227}{}%
+\contentsline {section}{Qi Angbu}{228}{}%
+\contentsline {chapter}{\chapternumberline {20}Cabaret, Art Song and Theatrical Voices}{229}{}%
+\contentsline {section}{¿Quién soy, en serio?}{230}{}%
+\contentsline {section}{Espectador de mi propia vida}{231}{}%
+\contentsline {section}{Talk for Talk's Sake}{232}{}%
+\contentsline {section}{Vous ?! — Ça te dérange ?}{233}{}%
+\contentsline {section}{Diana Moves Cleanly}{235}{}%
+\contentsline {section}{La distancia justa}{236}{}%
+\contentsline {section}{Vinterfrostleende}{237}{}%
+\contentsline {section}{Keep On Rolling}{238}{}%
+\contentsline {section}{A Mind That Craves Novelty}{239}{}%

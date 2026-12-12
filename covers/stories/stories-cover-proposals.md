@@ -78,6 +78,12 @@ A warm, dimly lit overhead photograph of a small study desk: two glasses of whis
 
 A cold, late-night photograph of a dusty Bogotá bedroom in 1990, seen from the doorway: a single bare bulb, a swollen wooden door half open, and on a narrow bed an unzipped travel bag spilling bundled foreign banknotes beside a studded black leather jacket and a chain. On the nightstand, a sealed envelope, three worn notebooks, a cassette tape and a red rose lying across a small paper packet of white powder. Through the rain-streaked window, the blurred lights of a city at night and the faint outline of mountains. The mood is restless and furtive, a homecoming with someone close behind. Photorealistic, grainy late-1980s film look, cold blue-green light against the warm bulb, shallow depth of field. No text overlay.
 
+## Republic of Jerusalem
+
+`covers/stories/republic-of-jerusalem`
+
+An overhead photograph on a worn stone market table in the old city of an alternate Jerusalem at first light: a hand-colored map of a walled city with five unlabeled quarters, five small paper tags tied with twine each bearing a different script that cannot be read, a brass crescent, a six-pointed star and a small cross laid in a row with no one above the others, a loaf of flatbread and a few olives. Soft morning light slanting between market awnings, warm limestone, brass and cloth tones, quiet and civic. Photorealistic still life, shallow depth of field. A small engraved title reading "REPUBLIC OF JERUSALEM" along the bottom edge. Square 1:1 aspect ratio.
+
 # Early Life
 
 ## Early 1990s

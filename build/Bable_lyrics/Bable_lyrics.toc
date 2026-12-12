@@ -85,25 +85,28 @@
 \contentsline {section}{Tre casse par la Dalmazia}{96}{}%
 \contentsline {section}{Turnano ’e nave}{97}{}%
 \contentsline {section}{Tri vuci ’ntâ radiu}{98}{}%
-\contentsline {chapter}{\chapternumberline {8}Other European}{99}{}%
-\contentsline {section}{Паутина Андрея}{100}{}%
-\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{101}{}%
-\contentsline {section}{Å finne noen andre å bebreide}{102}{}%
-\contentsline {section}{Laoi Ghláidial}{103}{}%
-\contentsline {section}{Petrovna // Петровна}{105}{}%
-\contentsline {section}{Uks, mis pole lahti}{106}{}%
-\contentsline {section}{Пѣснь о Кругахъ Путей}{107}{}%
-\contentsline {section}{Sabbatical}{108}{}%
-\contentsline {section}{Μομπούτη, αμάν}{109}{}%
-\contentsline {part}{\partnumberline {II}Constructed Languages}{111}{}%
-\contentsline {chapter}{\chapternumberline {9}Constructed}{113}{}%
-\contentsline {section}{Uneekwa En Urbo}{114}{}%
-\contentsline {section}{Le phases de Thomas}{115}{}%
-\contentsline {section}{Matena Signo}{116}{}%
-\contentsline {section}{Die hawe ka verander van vlag}{117}{}%
-\contentsline {part}{\partnumberline {III}Beyond Europe}{119}{}%
-\contentsline {chapter}{\chapternumberline {10}East Asia}{121}{}%
-\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{122}{}%
+\contentsline {section}{Lo Vièlh que Soi}{99}{}%
+\contentsline {chapter}{\chapternumberline {8}Other European}{101}{}%
+\contentsline {section}{Паутина Андрея}{102}{}%
+\contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{103}{}%
+\contentsline {section}{Å finne noen andre å bebreide}{104}{}%
+\contentsline {section}{Laoi Ghláidial}{105}{}%
+\contentsline {section}{Petrovna // Петровна}{107}{}%
+\contentsline {section}{Uks, mis pole lahti}{108}{}%
+\contentsline {section}{Пѣснь о Кругахъ Путей}{109}{}%
+\contentsline {section}{Sabbatical}{110}{}%
+\contentsline {section}{Μομπούτη, αμάν}{111}{}%
+\contentsline {section}{Professionalne hool}{112}{}%
+\contentsline {part}{\partnumberline {II}Constructed Languages}{113}{}%
+\contentsline {chapter}{\chapternumberline {9}Constructed}{115}{}%
+\contentsline {section}{Uneekwa En Urbo}{116}{}%
+\contentsline {section}{Le phases de Thomas}{117}{}%
+\contentsline {section}{Matena Signo}{118}{}%
+\contentsline {section}{Die hawe ka verander van vlag}{119}{}%
+\contentsline {section}{Himno Nacional de la Confederación Fortunia (La palabra dada)}{120}{}%
+\contentsline {part}{\partnumberline {III}Beyond Europe}{121}{}%
+\contentsline {chapter}{\chapternumberline {10}East Asia}{123}{}%
+\contentsline {section}{\textjapanese {湖畔フェス} (Kohan fesu)}{124}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -124,7 +127,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {止まるな影} (Tomaruna Kage)}{123}{}%
+\contentsline {section}{\textjapanese {止まるな影} (Tomaruna Kage)}{125}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -141,7 +144,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{124}{}%
+\contentsline {section}{\textkorean {여름의 끝이었어} (Yeoreum-ui kkeutieosseo)}{126}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -162,7 +165,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{125}{}%
+\contentsline {section}{\textjapanese {砂の王冠} (Suna no Ōkan)}{127}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -183,32 +186,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{126}{}%
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\contentsline {section}{\textjapanese {ビル・パイ ―雪と薔薇―} (Bill Pi: Snow \& Roses)}{127}{}%
+\contentsline {section}{\textjapanese {四つ目の扉} (Yottsume no Tobira)}{128}{}%
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
@@ -233,7 +211,32 @@
 \xpg@aux {}{english}
 \xpg@aux {}{japanese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{128}{}%
+\contentsline {section}{\textjapanese {ビル・パイ ―雪と薔薇―} (Bill Pi: Snow \& Roses)}{129}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {section}{\textchinese {夜夜尋龍} (Je je cam lung)}{130}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -246,7 +249,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{129}{}%
+\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong)}{131}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -259,7 +262,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{130}{}%
+\contentsline {section}{\textchinese {三個夏夜} (San ge xia ye)}{132}{}%
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
@@ -278,7 +281,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{chinese}
 \xpg@aux {}{english}
-\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{131}{}%
+\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{133}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -295,8 +298,8 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {chapter}{\chapternumberline {11}Middle East \& Africa}{133}{}%
-\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{134}{}%
+\contentsline {chapter}{\chapternumberline {11}Middle East \& Africa}{135}{}%
+\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{136}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -317,8 +320,8 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Kijana Msomi}{135}{}%
-\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{136}{}%
+\contentsline {section}{Kijana Msomi}{137}{}%
+\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{138}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -337,7 +340,7 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{137}{}%
+\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{139}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -350,4 +353,4 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{139}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{141}{}%

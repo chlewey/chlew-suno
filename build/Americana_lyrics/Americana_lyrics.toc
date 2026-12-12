@@ -110,111 +110,112 @@
 \contentsline {section}{What I'm Allowed to Need}{122}{}%
 \contentsline {section}{Rain Check}{123}{}%
 \contentsline {section}{Too Smart for Your Own Good}{124}{}%
-\contentsline {chapter}{\chapternumberline {7}Ballads \& Bare Folk}{125}{}%
-\contentsline {section}{No Middle Seat}{126}{}%
-\contentsline {section}{Carolina by Gate 9}{127}{}%
-\contentsline {section}{Claire Jones, My Love}{128}{}%
-\contentsline {section}{Uneekwa En Urbo}{129}{}%
-\contentsline {section}{Arrow Throwing Rat}{130}{}%
-\contentsline {section}{Badiba Buka}{131}{}%
-\contentsline {section}{Barrera de inicio}{132}{}%
-\contentsline {section}{Categorical Error}{133}{}%
-\contentsline {section}{Efficient and Charming}{134}{}%
-\contentsline {section}{Le cœur léger}{135}{}%
-\contentsline {section}{Living Fantasies (native folk)}{136}{}%
-\contentsline {section}{September at the Window}{137}{}%
-\contentsline {section}{September Night}{138}{}%
-\contentsline {section}{Stone Mason Bridge}{139}{}%
-\contentsline {section}{The Spark in Her Eyes}{140}{}%
-\contentsline {section}{Señora Rosario's House}{141}{}%
-\contentsline {section}{Five Small Scenes}{142}{}%
-\contentsline {section}{Home Until It Does}{143}{}%
-\contentsline {section}{A Ground I Choose}{144}{}%
-\contentsline {section}{Leave the Door Unlatched}{145}{}%
-\contentsline {chapter}{\chapternumberline {8}Road Folk \& Folk Anthems}{147}{}%
-\contentsline {section}{Canta la Ruta}{148}{}%
-\contentsline {section}{The Turned Back}{149}{}%
-\contentsline {section}{Indiana Highway}{150}{}%
-\contentsline {section}{On the Road to Chachagüí}{151}{}%
-\contentsline {section}{A Bag Sleeping in Jamaica}{152}{}%
-\contentsline {section}{Hold the Line}{153}{}%
-\contentsline {section}{Pass the Bread}{154}{}%
-\contentsline {section}{Dvigitt At The Table}{155}{}%
-\contentsline {section}{Lo que se ve}{156}{}%
-\contentsline {section}{A Crown With Bounds}{157}{}%
-\contentsline {section}{Where Your Yes Begins}{158}{}%
-\contentsline {section}{The Door Left Open}{159}{}%
-\contentsline {section}{Two Hard Hearts}{160}{}%
-\contentsline {section}{Don't Mistake the Bridge for Home}{161}{}%
-\contentsline {section}{Stopped Before the Edge}{163}{}%
-\contentsline {section}{Where the Water Meets Me}{164}{}%
-\contentsline {section}{Keep Your Hands Kind}{165}{}%
-\contentsline {section}{O Come}{166}{}%
-\contentsline {section}{Ask Someone with the Skill}{168}{}%
-\contentsline {section}{Steady as the Line}{169}{}%
-\contentsline {chapter}{\chapternumberline {9}British Louisiana Broadsides}{171}{}%
-\contentsline {section}{Trois pavillons sur le quai}{172}{}%
-\contentsline {section}{No Seat for Transylvania}{173}{}%
-\contentsline {section}{A King Across the Ocean}{174}{}%
-\contentsline {section}{An Island and a Northwest}{175}{}%
-\contentsline {section}{The Oath at Nashborough}{176}{}%
-\contentsline {section}{La Floride, qu’ils disaient}{177}{}%
-\contentsline {section}{The Letter Going North}{178}{}%
-\contentsline {section}{War by Precedent}{179}{}%
-\contentsline {section}{A Navy on Paper}{180}{}%
-\contentsline {section}{Savannah Still Has a Harbor}{181}{}%
-\contentsline {section}{One More River West}{182}{}%
-\contentsline {part}{\partnumberline {II}Soul}{183}{}%
-\contentsline {chapter}{\chapternumberline {10}The Jazz Wing}{187}{}%
-\contentsline {section}{Another Log About Nothing}{188}{}%
-\contentsline {section}{Digital Skies}{189}{}%
-\contentsline {section}{Andrea at Break}{190}{}%
-\contentsline {section}{Hidden Things' Keeper}{191}{}%
-\contentsline {section}{Xumi}{192}{}%
-\contentsline {section}{Aurora In Bogotá}{193}{}%
-\contentsline {section}{Aurora in Green}{194}{}%
-\contentsline {section}{Bogotá Ledger}{195}{}%
-\contentsline {section}{Punta Espada 2026}{196}{}%
-\contentsline {section}{Terms of the Split}{197}{}%
-\contentsline {section}{Teterboro Tarmac}{198}{}%
-\contentsline {section}{Third Time’s Coffee}{199}{}%
-\contentsline {section}{Tide Like Gold}{200}{}%
-\contentsline {section}{Timbales in Blue}{201}{}%
-\contentsline {section}{Under That Wide Brim}{202}{}%
-\contentsline {section}{Velvet \& Gold (Penthouse Portraits)}{203}{}%
-\contentsline {section}{Velvet File Cabinet}{204}{}%
-\contentsline {section}{Close Enough to Hear Him}{205}{}%
-\contentsline {section}{My, My—What Do I Mean?}{206}{}%
-\contentsline {section}{Tres minutos}{207}{}%
-\contentsline {chapter}{\chapternumberline {11}Pews \& Bridges}{209}{}%
-\contentsline {section}{Polilla en las flamas}{210}{}%
-\contentsline {section}{Fallen Messenger}{211}{}%
-\contentsline {section}{Fallen Messenger}{212}{}%
-\contentsline {section}{Not In The Creed}{213}{}%
-\contentsline {section}{Not Misreading Intention}{214}{}%
-\contentsline {section}{Pews and Bridges}{215}{}%
-\contentsline {section}{Talk To Me}{216}{}%
-\contentsline {section}{What The Book Leaves Out}{217}{}%
-\contentsline {section}{What Was Left Behind}{218}{}%
-\contentsline {section}{Which God Stands Still}{219}{}%
-\contentsline {section}{Yes It Can}{220}{}%
-\contentsline {section}{Show Me the Proof}{221}{}%
-\contentsline {section}{Define What You Mean}{222}{}%
-\contentsline {section}{Dwell in Us}{224}{}%
-\contentsline {section}{Make Our Hearts a Cradle}{225}{}%
-\contentsline {section}{Come to Our Souls}{226}{}%
-\contentsline {section}{Mary, Prepare Us}{227}{}%
-\contentsline {section}{Joseph, Bring Us Close to Jesus}{228}{}%
-\contentsline {section}{By the Grace of Your Holy}{229}{}%
-\contentsline {chapter}{\chapternumberline {12}Velvet \& Grit}{231}{}%
-\contentsline {section}{So Wrong}{232}{}%
-\contentsline {section}{Southern Static}{233}{}%
-\contentsline {section}{Blue Optra Morning}{234}{}%
-\contentsline {section}{Everybody Knows Henry}{235}{}%
-\contentsline {section}{Living Fantasies (neo soul)}{236}{}%
-\contentsline {section}{Private Flight}{237}{}%
-\contentsline {section}{Your Room or Mine}{238}{}%
-\contentsline {section}{It Changes}{239}{}%
-\contentsline {section}{Across the Florida Line}{240}{}%
-\contentsline {section}{For Keaton}{241}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{243}{}%
+\contentsline {section}{He Was Attentive}{125}{}%
+\contentsline {chapter}{\chapternumberline {7}Ballads \& Bare Folk}{127}{}%
+\contentsline {section}{No Middle Seat}{128}{}%
+\contentsline {section}{Carolina by Gate 9}{129}{}%
+\contentsline {section}{Claire Jones, My Love}{130}{}%
+\contentsline {section}{Uneekwa En Urbo}{131}{}%
+\contentsline {section}{Arrow Throwing Rat}{132}{}%
+\contentsline {section}{Badiba Buka}{133}{}%
+\contentsline {section}{Barrera de inicio}{134}{}%
+\contentsline {section}{Categorical Error}{135}{}%
+\contentsline {section}{Efficient and Charming}{136}{}%
+\contentsline {section}{Le cœur léger}{137}{}%
+\contentsline {section}{Living Fantasies (native folk)}{138}{}%
+\contentsline {section}{September at the Window}{139}{}%
+\contentsline {section}{September Night}{140}{}%
+\contentsline {section}{Stone Mason Bridge}{141}{}%
+\contentsline {section}{The Spark in Her Eyes}{142}{}%
+\contentsline {section}{Señora Rosario's House}{143}{}%
+\contentsline {section}{Five Small Scenes}{144}{}%
+\contentsline {section}{Home Until It Does}{145}{}%
+\contentsline {section}{A Ground I Choose}{146}{}%
+\contentsline {section}{Leave the Door Unlatched}{147}{}%
+\contentsline {chapter}{\chapternumberline {8}Road Folk \& Folk Anthems}{149}{}%
+\contentsline {section}{Canta la Ruta}{150}{}%
+\contentsline {section}{The Turned Back}{151}{}%
+\contentsline {section}{Indiana Highway}{152}{}%
+\contentsline {section}{On the Road to Chachagüí}{153}{}%
+\contentsline {section}{A Bag Sleeping in Jamaica}{154}{}%
+\contentsline {section}{Hold the Line}{155}{}%
+\contentsline {section}{Pass the Bread}{156}{}%
+\contentsline {section}{Dvigitt At The Table}{157}{}%
+\contentsline {section}{Lo que se ve}{158}{}%
+\contentsline {section}{A Crown With Bounds}{159}{}%
+\contentsline {section}{Where Your Yes Begins}{160}{}%
+\contentsline {section}{The Door Left Open}{161}{}%
+\contentsline {section}{Two Hard Hearts}{162}{}%
+\contentsline {section}{Don't Mistake the Bridge for Home}{163}{}%
+\contentsline {section}{Stopped Before the Edge}{165}{}%
+\contentsline {section}{Where the Water Meets Me}{166}{}%
+\contentsline {section}{Keep Your Hands Kind}{167}{}%
+\contentsline {section}{O Come}{168}{}%
+\contentsline {section}{Ask Someone with the Skill}{170}{}%
+\contentsline {section}{Steady as the Line}{171}{}%
+\contentsline {chapter}{\chapternumberline {9}British Louisiana Broadsides}{173}{}%
+\contentsline {section}{Trois pavillons sur le quai}{174}{}%
+\contentsline {section}{No Seat for Transylvania}{175}{}%
+\contentsline {section}{A King Across the Ocean}{176}{}%
+\contentsline {section}{An Island and a Northwest}{177}{}%
+\contentsline {section}{The Oath at Nashborough}{178}{}%
+\contentsline {section}{La Floride, qu’ils disaient}{179}{}%
+\contentsline {section}{The Letter Going North}{180}{}%
+\contentsline {section}{War by Precedent}{181}{}%
+\contentsline {section}{A Navy on Paper}{182}{}%
+\contentsline {section}{Savannah Still Has a Harbor}{183}{}%
+\contentsline {section}{One More River West}{184}{}%
+\contentsline {part}{\partnumberline {II}Soul}{185}{}%
+\contentsline {chapter}{\chapternumberline {10}The Jazz Wing}{189}{}%
+\contentsline {section}{Another Log About Nothing}{190}{}%
+\contentsline {section}{Digital Skies}{191}{}%
+\contentsline {section}{Andrea at Break}{192}{}%
+\contentsline {section}{Hidden Things' Keeper}{193}{}%
+\contentsline {section}{Xumi}{194}{}%
+\contentsline {section}{Aurora In Bogotá}{195}{}%
+\contentsline {section}{Aurora in Green}{196}{}%
+\contentsline {section}{Bogotá Ledger}{197}{}%
+\contentsline {section}{Punta Espada 2026}{198}{}%
+\contentsline {section}{Terms of the Split}{199}{}%
+\contentsline {section}{Teterboro Tarmac}{200}{}%
+\contentsline {section}{Third Time’s Coffee}{201}{}%
+\contentsline {section}{Tide Like Gold}{202}{}%
+\contentsline {section}{Timbales in Blue}{203}{}%
+\contentsline {section}{Under That Wide Brim}{204}{}%
+\contentsline {section}{Velvet \& Gold (Penthouse Portraits)}{205}{}%
+\contentsline {section}{Velvet File Cabinet}{206}{}%
+\contentsline {section}{Close Enough to Hear Him}{207}{}%
+\contentsline {section}{My, My—What Do I Mean?}{208}{}%
+\contentsline {section}{Tres minutos}{209}{}%
+\contentsline {chapter}{\chapternumberline {11}Pews \& Bridges}{211}{}%
+\contentsline {section}{Polilla en las flamas}{212}{}%
+\contentsline {section}{Fallen Messenger}{213}{}%
+\contentsline {section}{Fallen Messenger}{214}{}%
+\contentsline {section}{Not In The Creed}{215}{}%
+\contentsline {section}{Not Misreading Intention}{216}{}%
+\contentsline {section}{Pews and Bridges}{217}{}%
+\contentsline {section}{Talk To Me}{218}{}%
+\contentsline {section}{What The Book Leaves Out}{219}{}%
+\contentsline {section}{What Was Left Behind}{220}{}%
+\contentsline {section}{Which God Stands Still}{221}{}%
+\contentsline {section}{Yes It Can}{222}{}%
+\contentsline {section}{Show Me the Proof}{223}{}%
+\contentsline {section}{Define What You Mean}{224}{}%
+\contentsline {section}{Dwell in Us}{226}{}%
+\contentsline {section}{Make Our Hearts a Cradle}{227}{}%
+\contentsline {section}{Come to Our Souls}{228}{}%
+\contentsline {section}{Mary, Prepare Us}{229}{}%
+\contentsline {section}{Joseph, Bring Us Close to Jesus}{230}{}%
+\contentsline {section}{By the Grace of Your Holy}{231}{}%
+\contentsline {chapter}{\chapternumberline {12}Velvet \& Grit}{233}{}%
+\contentsline {section}{So Wrong}{234}{}%
+\contentsline {section}{Southern Static}{235}{}%
+\contentsline {section}{Blue Optra Morning}{236}{}%
+\contentsline {section}{Everybody Knows Henry}{237}{}%
+\contentsline {section}{Living Fantasies (neo soul)}{238}{}%
+\contentsline {section}{Private Flight}{239}{}%
+\contentsline {section}{Your Room or Mine}{240}{}%
+\contentsline {section}{It Changes}{241}{}%
+\contentsline {section}{Across the Florida Line}{242}{}%
+\contentsline {section}{For Keaton}{243}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{245}{}%

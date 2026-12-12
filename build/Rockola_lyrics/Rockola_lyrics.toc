@@ -166,84 +166,88 @@
 \contentsline {section}{The Quiet Tongue}{151}{}%
 \contentsline {section}{The Lost Ones}{152}{}%
 \contentsline {section}{A Quest, a Thrill (Rock Opera)}{153}{}%
-\contentsline {part}{\partnumberline {IV}Essays}{155}{}%
-\contentsline {chapter}{\chapternumberline {12}Debates, Satires \& Systems}{159}{}%
-\contentsline {section}{Cut Me Loose}{160}{}%
-\contentsline {section}{The Toxic Ghost}{161}{}%
-\contentsline {section}{El fin de la historia}{162}{}%
-\contentsline {section}{History Witnessed Live}{163}{}%
-\contentsline {section}{Пѣснь о Кругахъ Путей}{164}{}%
-\contentsline {section}{Balance of Three}{165}{}%
-\contentsline {section}{In the Time of Noah's Ark}{166}{}%
-\contentsline {section}{Dead Sea's barren dreams}{167}{}%
-\contentsline {section}{Buba Kiki Riot}{168}{}%
-\contentsline {section}{Limits of the Load}{169}{}%
-\contentsline {section}{The Country That Never Was}{170}{}%
-\contentsline {section}{Mouth of the Machine}{171}{}%
-\contentsline {section}{Draw the Line}{172}{}%
-\contentsline {section}{Liberation, Mostly}{173}{}%
-\contentsline {section}{Build It with Intention}{174}{}%
-\contentsline {section}{Build It All the Way}{175}{}%
-\contentsline {part}{\partnumberline {V}Lyrical}{177}{}%
-\contentsline {chapter}{\chapternumberline {13}ADHD Chaos \& Executive Burnout}{181}{}%
-\contentsline {section}{Skälvning}{182}{}%
-\contentsline {section}{Monoestable}{183}{}%
-\contentsline {section}{Paper in the Grinder}{184}{}%
-\contentsline {section}{The Loaded Mind}{185}{}%
-\contentsline {section}{The Loaded Mind (defiant)}{186}{}%
-\contentsline {section}{The Wrong Map}{187}{}%
-\contentsline {section}{The Bitter Toll}{188}{}%
-\contentsline {section}{The Bitter Toll (Remix)}{189}{}%
-\contentsline {section}{The Fault in Your Character}{190}{}%
-\contentsline {section}{The Hardest Toll}{191}{}%
-\contentsline {section}{Let Me Finish}{192}{}%
-\contentsline {section}{Buildings Worlds}{193}{}%
-\contentsline {section}{Burn the Glass}{194}{}%
-\contentsline {section}{The Wrong Map}{195}{}%
-\contentsline {section}{Time to Stop}{196}{}%
-\contentsline {section}{Ripping the Page}{197}{}%
-\contentsline {chapter}{\chapternumberline {14}Confessions \& Small Defeats}{199}{}%
-\contentsline {section}{Je hais}{200}{}%
-\contentsline {section}{Je hais}{201}{}%
-\contentsline {section}{La haine que je te dois}{202}{}%
-\contentsline {section}{Siento}{203}{}%
-\contentsline {section}{Lluvia En Tu Mirada}{204}{}%
-\contentsline {section}{Still Unfinished}{205}{}%
-\contentsline {section}{No Excuse}{206}{}%
-\contentsline {section}{Your Role}{208}{}%
-\contentsline {section}{A Mind That Craves Novelty}{209}{}%
-\contentsline {section}{The Last Waltz of the Northern}{210}{}%
-\contentsline {section}{Migrant Echoes}{211}{}%
-\contentsline {section}{Siento}{212}{}%
-\contentsline {section}{Those Kinds of Crushes}{213}{}%
-\contentsline {chapter}{\chapternumberline {15}Life Stories in Rock}{215}{}%
-\contentsline {section}{Every Little Letter}{216}{}%
-\contentsline {section}{The Questions Kept On Shaping}{217}{}%
-\contentsline {section}{Havana-Bound}{218}{}%
-\contentsline {section}{Three Notebooks}{219}{}%
-\contentsline {section}{Leading the Jump}{220}{}%
-\contentsline {section}{Parked Outside the Classroom}{221}{}%
-\contentsline {section}{Bogotá Cathedral}{222}{}%
-\contentsline {section}{Två år på Söder}{223}{}%
-\contentsline {section}{Between Buffalo and Boston}{224}{}%
-\contentsline {section}{Static on the Radio}{225}{}%
-\contentsline {section}{The Jingle Before the Words}{226}{}%
-\contentsline {section}{A Borrowed Time}{227}{}%
-\contentsline {section}{Parked Beside the Door}{228}{}%
-\contentsline {section}{The Bridge Before I Named It}{229}{}%
-\contentsline {section}{The Harbour Changed Its Flag}{230}{}%
-\contentsline {section}{Die hawe ka verander van vlag}{231}{}%
-\contentsline {section}{Where the Mona-Mona Ran}{232}{}%
-\contentsline {section}{En julio salimos}{233}{}%
-\contentsline {chapter}{\chapternumberline {16}Playful Escapes \& Candy Rock Parades}{235}{}%
-\contentsline {section}{Candy Rock Day}{236}{}%
-\contentsline {section}{Rainbow Candy Parade}{237}{}%
-\contentsline {section}{Peter City Walk}{238}{}%
-\contentsline {section}{Pastel Dream}{239}{}%
-\contentsline {section}{Where the Gentle Things Begin}{240}{}%
-\contentsline {section}{Keep On Rolling}{241}{}%
-\contentsline {section}{Window Seat}{242}{}%
-\contentsline {section}{Kimi sela}{243}{}%
-\contentsline {section}{Live Light, Love Loud}{244}{}%
-\contentsline {section}{Croc song}{245}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{247}{}%
+\contentsline {section}{Marcela, I Choose You}{155}{}%
+\contentsline {section}{Allison, I Love You}{156}{}%
+\contentsline {part}{\partnumberline {IV}Essays}{157}{}%
+\contentsline {chapter}{\chapternumberline {12}Debates, Satires \& Systems}{161}{}%
+\contentsline {section}{Cut Me Loose}{162}{}%
+\contentsline {section}{The Toxic Ghost}{163}{}%
+\contentsline {section}{El fin de la historia}{164}{}%
+\contentsline {section}{History Witnessed Live}{165}{}%
+\contentsline {section}{Пѣснь о Кругахъ Путей}{166}{}%
+\contentsline {section}{Balance of Three}{167}{}%
+\contentsline {section}{In the Time of Noah's Ark}{168}{}%
+\contentsline {section}{Dead Sea's barren dreams}{169}{}%
+\contentsline {section}{Buba Kiki Riot}{170}{}%
+\contentsline {section}{Limits of the Load}{171}{}%
+\contentsline {section}{The Country That Never Was}{172}{}%
+\contentsline {section}{Mouth of the Machine}{173}{}%
+\contentsline {section}{Draw the Line}{174}{}%
+\contentsline {section}{Liberation, Mostly}{175}{}%
+\contentsline {section}{Build It with Intention}{176}{}%
+\contentsline {section}{Build It All the Way}{177}{}%
+\contentsline {part}{\partnumberline {V}Lyrical}{179}{}%
+\contentsline {chapter}{\chapternumberline {13}ADHD Chaos \& Executive Burnout}{183}{}%
+\contentsline {section}{Skälvning}{184}{}%
+\contentsline {section}{Monoestable}{185}{}%
+\contentsline {section}{Paper in the Grinder}{186}{}%
+\contentsline {section}{The Loaded Mind}{187}{}%
+\contentsline {section}{The Loaded Mind (defiant)}{188}{}%
+\contentsline {section}{The Wrong Map}{189}{}%
+\contentsline {section}{The Bitter Toll}{190}{}%
+\contentsline {section}{The Bitter Toll (Remix)}{191}{}%
+\contentsline {section}{The Fault in Your Character}{192}{}%
+\contentsline {section}{The Hardest Toll}{193}{}%
+\contentsline {section}{Let Me Finish}{194}{}%
+\contentsline {section}{Buildings Worlds}{195}{}%
+\contentsline {section}{Burn the Glass}{196}{}%
+\contentsline {section}{The Wrong Map}{197}{}%
+\contentsline {section}{Time to Stop}{198}{}%
+\contentsline {section}{Ripping the Page}{199}{}%
+\contentsline {chapter}{\chapternumberline {14}Confessions \& Small Defeats}{201}{}%
+\contentsline {section}{Je hais}{202}{}%
+\contentsline {section}{Je hais}{203}{}%
+\contentsline {section}{La haine que je te dois}{204}{}%
+\contentsline {section}{Siento}{205}{}%
+\contentsline {section}{Lluvia En Tu Mirada}{206}{}%
+\contentsline {section}{Still Unfinished}{207}{}%
+\contentsline {section}{No Excuse}{208}{}%
+\contentsline {section}{Your Role}{210}{}%
+\contentsline {section}{A Mind That Craves Novelty}{211}{}%
+\contentsline {section}{The Last Waltz of the Northern}{212}{}%
+\contentsline {section}{Migrant Echoes}{213}{}%
+\contentsline {section}{Siento}{214}{}%
+\contentsline {section}{Those Kinds of Crushes}{215}{}%
+\contentsline {section}{Wrong Head, Wrong Call}{216}{}%
+\contentsline {chapter}{\chapternumberline {15}Life Stories in Rock}{217}{}%
+\contentsline {section}{Every Little Letter}{218}{}%
+\contentsline {section}{The Questions Kept On Shaping}{219}{}%
+\contentsline {section}{Havana-Bound}{220}{}%
+\contentsline {section}{Three Notebooks}{221}{}%
+\contentsline {section}{Leading the Jump}{222}{}%
+\contentsline {section}{Parked Outside the Classroom}{223}{}%
+\contentsline {section}{Bogotá Cathedral}{224}{}%
+\contentsline {section}{Två år på Söder}{225}{}%
+\contentsline {section}{Between Buffalo and Boston}{226}{}%
+\contentsline {section}{Static on the Radio}{227}{}%
+\contentsline {section}{The Jingle Before the Words}{228}{}%
+\contentsline {section}{A Borrowed Time}{229}{}%
+\contentsline {section}{Parked Beside the Door}{230}{}%
+\contentsline {section}{The Bridge Before I Named It}{231}{}%
+\contentsline {section}{The Harbour Changed Its Flag}{232}{}%
+\contentsline {section}{Die hawe ka verander van vlag}{233}{}%
+\contentsline {section}{Where the Mona-Mona Ran}{234}{}%
+\contentsline {section}{En julio salimos}{235}{}%
+\contentsline {section}{I Keep the Fire}{236}{}%
+\contentsline {chapter}{\chapternumberline {16}Playful Escapes \& Candy Rock Parades}{237}{}%
+\contentsline {section}{Candy Rock Day}{238}{}%
+\contentsline {section}{Rainbow Candy Parade}{239}{}%
+\contentsline {section}{Peter City Walk}{240}{}%
+\contentsline {section}{Pastel Dream}{241}{}%
+\contentsline {section}{Where the Gentle Things Begin}{242}{}%
+\contentsline {section}{Keep On Rolling}{243}{}%
+\contentsline {section}{Window Seat}{244}{}%
+\contentsline {section}{Kimi sela}{245}{}%
+\contentsline {section}{Live Light, Love Loud}{246}{}%
+\contentsline {section}{Croc song}{247}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{249}{}%

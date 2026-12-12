@@ -60,18 +60,6 @@ An overhead flatlay photograph on an open antique atlas page showing Northern Me
 
 # World Music
 
-## The Orchestral & Anthem Wing
-
-`covers/generos/the-orchestral-and-anthem-wing`
-
-An overhead flatlay photograph on an open antique atlas page showing a wide world map with several small brass pins marking distant cities, faintly visible beneath the objects. A French horn rests diagonally across the map, beside a red wax seal stamped with a royal crest. Warm ceremonial gold lighting, ornate and grand, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
-
-## Chant & Bardcore
-
-`covers/generos/chant-and-bardcore`
-
-An overhead flatlay photograph on an open antique atlas page showing medieval Europe and the Levant, faintly visible beneath the objects, the page bordered by fragments of illuminated manuscript script. A wooden lute rests diagonally across the map, beside a single lit taper candle. Warm flickering candlelight, solemn medieval mood, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
-
 ## Sylvia's Italian Diary
 
 `covers/generos/sylvias-italian-diary`
@@ -84,7 +72,15 @@ An overhead flatlay photograph on an open antique atlas page showing Sardinia, f
 
 An overhead flatlay photograph on an open antique atlas page showing northern Italy, the Alps and the Adriatic down to the Dalmatian coast, faintly visible beneath the objects. A black wooden clarinet rests diagonally across the map, beside a folded sheet of handwritten chamber-music score and a cello bow laid along the page's far edge. Soft gray rain light mixed with warm lamplight, intimate chamber mood, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
-## European Threads — French & Nordic
+## Mediterranean
+
+`covers/generos/mediterranean`
+
+An overhead flatlay photograph on an open antique atlas page showing the eastern Mediterranean from Athens to Tunis, faintly visible beneath the objects. A bouzouki rests diagonally across the map, beside a small glass of clear anise spirit and a string of amber worry beads. Warm harbor-evening lighting, salt-worn textures, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Northern Europe
+
+> Note: renamed (was European Threads, French and Nordic); the slug keeps the old name.
 
 `covers/generos/european-threads-french-and-nordic`
 
@@ -114,7 +110,35 @@ An overhead flatlay photograph on an open antique atlas page showing a wide swee
 
 An overhead flatlay photograph on an open antique atlas page showing the Caribbean coast of Colombia and the open Atlantic, faintly visible beneath the objects. A weathered concertina rests diagonally across the map, beside a coil of tarred rope tied in a sailor's knot. Storm-gray light warmed by one ship's-lantern glow, salt-stained paper. Eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
-## Chiptune, Ambient & the Weird Edges
+# Orchestral, Chants and the Edges
+
+## Orchestral and Opera
+
+> Note: renamed and moved to the new part "Orchestral, Chants and the Edges"; marches and anthems now have their own album. The slug keeps the old name.
+
+`covers/generos/the-orchestral-and-anthem-wing`
+
+An overhead flatlay photograph on an open antique atlas page showing a wide world map with several small brass pins marking distant cities, faintly visible beneath the objects. A French horn rests diagonally across the map, beside a red wax seal stamped with a royal crest. Warm ceremonial gold lighting, ornate and grand, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Marches and Anthems
+
+`covers/generos/marches-and-anthems`
+
+An overhead flatlay photograph on an open antique atlas page showing a wide map crossed by several small paper flags on pins, faintly visible beneath the objects. A battered brass snare drum with crossed sticks rests diagonally across the map, beside a red wax seal stamped with a crest and a folded unprinted ribbon. Warm parade-ground gold lighting, ceremonial and martial, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Fantasy and Medieval
+
+`covers/generos/fantasy-and-medieval`
+
+An overhead flatlay photograph on an open antique atlas page showing an invented continent with mountains, a forked river and a walled city drawn in medieval ink, faintly visible beneath the objects. A weathered wooden recorder rests diagonally across the map, beside a small dented pewter goblet and a cracked wax-sealed scroll. Warm firelit tavern lighting, aged parchment and iron textures, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Chants and Bardcore
+
+`covers/generos/chant-and-bardcore`
+
+An overhead flatlay photograph on an open antique atlas page showing medieval Europe and the Levant, faintly visible beneath the objects, the page bordered by fragments of illuminated manuscript script. A wooden lute rests diagonally across the map, beside a single lit taper candle. Warm flickering candlelight, solemn medieval mood, eclectic mixed textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
+## Chiptune, Ambient & Weird
 
 `covers/generos/chiptune-ambient-and-the-weird-edges`
 
