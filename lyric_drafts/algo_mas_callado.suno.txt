@@ -1,0 +1,87 @@
+Algo más callado (Something Quieter)
+Lyricist: ChatGPT
+Ricochets, ch19 Movements - Aguachica to Gamarra road, then Rionegro, est. 2005-09-27
+Source: Carlos Thompson, Ricochets, chapter 19, Movements (movements.tex), the bombing, the two reports reaching Bard and Pedro Alcántara's response. The singer's count and the wording of the dispatch are poetic adaptations.
+Voice: One Colombian male storyteller singing in Spanish. Plain, measured coastal diction. Tell the events in the narrative tradition of a narcocorrido, naming the places and the dead, keeping the singer's distance from the men in power.
+Style: Colombian paseo vallenato throughout, steady 4/4 at 106 BPM. Diatonic accordion leads with short answering phrases, caja vallenata and guacharaca lock to a lilting electric bass. Acoustic guitar marks the offbeats. Strophic narrative, same melody for each copla. Let the accordion finish the lines, never cover the words. No polka beat or brass band. Thin to caja and voice in Rionegro. No explosion effects.
+
+[Intro]
+[accordion pickup, four bars of paseo]
+
+[Verse 1]
+Por la vía de Gamarra,
+saliendo de Aguachica,
+pasaba una caravana
+cuando estalló un camión.
+Ahí lo habían dejado,
+parqueado a la orilla.
+Una Toyota Prado gris
+se llevó lo peor.
+
+[Verse 2]
+Los cuatro de la blindada
+murieron en el momento.
+Dos más de la caravana
+allí se quedaron muertos.
+Y en una moto venían
+dos que iban por su cuenta.
+Les dio uno de los carros.
+También entran en la cuenta.
+
+[Refrain]
+Cuatro y dos, que suman seis,
+y con los dos de la moto, ocho.
+Para dar la noticia
+buscaban un nombre solo.
+
+[Accordion interlude]
+[eight bars, bass walks up into the next verse]
+
+[Verse 3]
+Doce heridos en la fila
+de la misma caravana.
+Al bus que venía de frente
+lo alcanzó la metralla.
+De Aguachica a los minutos
+ya llegaban los socorros.
+De los cuatro de la Prado
+se empezaba a hablar de uno.
+
+[Verse 4]
+Que podía ser Salvador,
+que faltaba confirmar.
+Cuando a Bard le dieron parte
+ya no había que esperar.
+Era Salvador Rodríguez.
+Y casi en el mismo instante,
+de cuidados intensivos,
+la muerte de Arbeláez.
+
+[Refrain]
+Cuatro y dos, que suman seis,
+y con los dos de la moto, ocho.
+Para dar la noticia
+buscaban un nombre solo.
+
+[Verse 5]
+Que Ziegel vaya al despacho,
+que le avisen a la tripulación,
+que en cuanto aterrice Pérez
+lo llame sin dilación.
+Y en su finca en Rionegro,
+lejos de aquella carretera,
+don Pedro Alcántara escucha
+la noticia que le llega.
+
+[Outro]
+[caja and voice, accordion holds one low note]
+¿Qué se le vio a don Pablo
+cuando le confirmaron?
+¿La alegría del triunfo?
+¿El alivio de un rato?
+Algo más callado.
+[one bar]
+La cara que pone un hombre
+cuando al fin le cuadra
+la cuenta más difícil.
+[End]
