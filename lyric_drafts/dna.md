@@ -21,6 +21,8 @@
  - come to our souls -- adapted by Grok from the O Antiphons (original Latin) into ballad quatrains
  - 三個夏夜 (san ge xia ye) -- adaptation of *tres noches de verano*
  - vòli aquò -- adaptation by Grok of *i want that somehow* (Occitan)
+ - the ghost of you -- adaptation by ChatGPT of *Despertar* by Carlos Thompson (https://chlewey.net/scripts/despertar) into a Eurodance anthem, on a prompt by Carlos Thompson
+ - somebody anybody -- adaptation by ChatGPT of *Se piensa* by Carlos Thompson (https://chlewey.net/scripts/sepiensa) into a Eurodance anthem, on a prompt by Carlos Thompson
 
 ### Adapted from a recording
  - kasha call, call of lore -- different levels of adaptation of a sound fragment of a theatrical representation of the Yonna dance
@@ -100,6 +102,12 @@
 #### Suno, based on a tweet or a conversation
  - not mind readers -- Suno, from a 2026-12 tweet by Carlos Thompson on X (hyperfocus; indie pop)
  - i want that somehow -- Suno, from part of a conversation with ChatGPT written by Carlos Thompson (a writer who finished a book and asks what comes next)
+
+#### ChatGPT, based on character scenes
+ - give me a tuesday -- ChatGPT; Cat (Caterine Mares), from the beach, Paris, window and rooftop scenes in *personagem.xlsm*; Britpop
+ - the long way through the trees -- ChatGPT; Leena Vix (Eileen Victoria), from the city, forest and notebook scenes in *personagem.xlsm*; Swedish vispop
+ - three and then two -- ChatGPT; Denisse Pietro (Depi), from the courtyard, poolside, lakeside and stone staircase scenes in *personagem.xlsm*; Cuban Latin jazz
+ - your side of the phone -- ChatGPT; April Moon (aprlmoon), from the patio phone call, red teacup, river docks and hillside scenes in *personagem.xlsm*; piano pop ballad
 
 #### Suno, based on portrait prompts
  - your own weather, ashlee exactly who you are, juliana there you were, ash blonde daydream -- written by Suno from Stable Diffusion portrait prompts (Encounters / *Waifus* portrait sheets); characters of Juliana and Ash Blonde Daydream still to be identified
@@ -230,7 +238,7 @@ _(none)_
  - in private -- ChatGPT, from the story *In Private* (2026-06-27; Gabi and Claire)
  - sugar baby-sitter -- ChatGPT, from the vignette *Sugar Baby-Sitter* (2021-06-23; Sylvia's voice)
  - two redheads -- ChatGPT, from the story *Two Redheads* (2026-12-02; Claire and Aurora)
- - there you are, the eighteen-year and mary shelley, one steps wide, caldo de costilla -- ChatGPT, bonus songs from *Ricochets* chapters 2, 3, 9 and 12 (see Ricochets)
+ - there you are, the eighteen-year and mary shelley, one steps wide, caldo de costilla, rainy landing, none of his business, ay señora, still walking bocagrande, algo más callado, no marines -- ChatGPT, bonus songs from *Ricochets* chapters 2, 3, 9, 12, 17, 18, 19 and 21 (see Ricochets)
 
 #### DeepSeek, based on source material
  - the return of roosevelt (series of eight: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
@@ -333,7 +341,13 @@ _(none)_
  - there you are -- from the novel *Ricochets* by Carlos Thompson, ch2 (Miami and West Palm Beach, 2001): David Harris's recollection of meeting Sarah Carlson; ChatGPT, from the author's bonus-scene outline; David Harris's voice
  - the eighteen-year and mary shelley -- from the novel *Ricochets* by Carlos Thompson, ch3 Take-offs (Inter-Flota, Mendoza's private office, 2005-06-27); ChatGPT; third person, close to Héctor Mendoza
  - one steps wide -- from the novel *Ricochets* by Carlos Thompson, ch9 Intermezzo (Bogotá, the morning after *can you come get me?*): Lida and Carlson's walk and the bottle into the drawer; ChatGPT; third-person camera-eye narrator
- - caldo de costilla -- from the novel *Ricochets* by Carlos Thompson, ch12 Vertrek (Bogotá, est. 2005-08-22): Érika Doncel and Lida André's breakfast and goodbye; ChatGPT; Spanish-language female duet
+ - rainy landing -- from the novel *Ricochets* by Carlos Thompson, ch3 Take-offs (El Dorado, Bogotá, 2005-06-27): Carlson in the rental van, photographing the landing; ChatGPT; companion to *lucky bastard*
+ - none of his business -- from the novel *Ricochets* by Carlos Thompson, ch9 Intermezzo (Bogotá, Carlson's room, evening): the gate alert, the gathering at Müller's house, Nicolás's solitaire; ChatGPT
+ - ay, señora -- from the novel *Ricochets* by Carlos Thompson, ch17 Los Diablos (Carrera Quince, Bogotá, est. 2005-09-22): Sandra Roa and Jhon Nicolás Fuentes; ChatGPT
+ - still walking bocagrande -- from the novel *Ricochets* by Carlos Thompson, ch18 Roots (Bocagrande, Cartagena, late Sept 2005): Vincent Smith and Miguel Morocho at the arepa cart; ChatGPT
+ - algo más callado (something quieter) -- from the novel *Ricochets* by Carlos Thompson, ch19 Movements (Aguachica to Gamarra road, est. 2005-09-27): the bombing and Pedro Alcántara's response; ChatGPT; vallenato
+ - no marines -- from the novel *Ricochets* by Carlos Thompson, ch21 Closings (northbound C-130, est. 2005-09-28/29): the passengers aboard the Hercules; ChatGPT
+ - caldo de costilla -- from the novel *Ricochets* by Carlos Thompson by Carlos Thompson, ch12 Vertrek (Bogotá, est. 2005-08-22): Érika Doncel and Lida André's breakfast and goodbye; ChatGPT; Spanish-language female duet
 
 ### Monukae (African Empire)
  - 砂の王冠 (suna no ōkan) -- written as an anime theme song
@@ -426,6 +440,8 @@ _(none)_
  - keep the candles lit, yo prendo mi vela también, candle night -- one prompt by Carlos Thompson (2026-12-11, a chamber rock on celebrating Christmas as tradition and culture despite disbelief: candle night, buñuelos and natillas, the manger, the novenas, Papá Noel, family, gifts); three lyricists: Claude (English), ChatGPT (Spanish), Suno (*Candle Night*; English lyrics as intended, although Suno's style prompt says "Spanish-language", an extrapolation from the prompt)
 
 ### Other sources
+ - the ghost of you -- *Despertar*, text by Carlos Thompson (chlewey.net/scripts/despertar); see also *al despertar*
+ - somebody anybody -- *Se piensa*, text by Carlos Thompson (chlewey.net/scripts/sepiensa); see also *¿quién soy, en serio?*
  - not mind readers -- a 2026-12 tweet by Carlos Thompson on X
  - i want that somehow, vòli aquò -- part of a conversation between Carlos Thompson and ChatGPT
  - cada voz cuenta igual -- on a WhatsApp message Carlos Thompson sent into a group
