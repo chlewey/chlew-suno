@@ -20,6 +20,7 @@
  - it changes -- adapted by Claude
  - come to our souls -- adapted by Grok from the O Antiphons (original Latin) into ballad quatrains
  - 三個夏夜 (san ge xia ye) -- adaptation of *tres noches de verano*
+ - vòli aquò -- adaptation by Grok of *i want that somehow* (Occitan)
 
 ### Adapted from a recording
  - kasha call, call of lore -- different levels of adaptation of a sound fragment of a theatrical representation of the Yonna dance
@@ -95,6 +96,16 @@
  - stars keep watch
  - croc song
  - the lost ones -- detailed instructions by Carlos Thompson
+
+#### Suno, based on a tweet or a conversation
+ - not mind readers -- Suno, from a 2026-12 tweet by Carlos Thompson on X (hyperfocus; indie pop)
+ - i want that somehow -- Suno, from part of a conversation with ChatGPT written by Carlos Thompson (a writer who finished a book and asks what comes next)
+
+#### Suno, based on portrait prompts
+ - your own weather, ashlee exactly who you are, juliana there you were, ash blonde daydream -- written by Suno from Stable Diffusion portrait prompts (Encounters / *Waifus* portrait sheets); characters of Juliana and Ash Blonde Daydream still to be identified
+
+#### Grok, adaptation
+ - vòli aquò -- adaptation by Grok of *i want that somehow* into Occitan (neo-medieval ballad, troubadour *cobla* and *refranh*)
 
 #### Claude with specific instructions
  - mis brazos no a mi
@@ -215,7 +226,14 @@ _(none)_
  - turnano 'e nave -- *Cisalpinia-Pedania*
  - tri vuci 'ntâ radiu -- *Cisalpinia-Pedania*
 
+ - a line in his song -- ChatGPT, third-person answer to Thomas's songs about his crushes and his life as an architect of connections (*it was right*, *architect of connections*)
+ - in private -- ChatGPT, from the story *In Private* (2026-06-27; Gabi and Claire)
+ - sugar baby-sitter -- ChatGPT, from the vignette *Sugar Baby-Sitter* (2021-06-23; Sylvia's voice)
+ - two redheads -- ChatGPT, from the story *Two Redheads* (2026-12-02; Claire and Aurora)
+ - there you are, the eighteen-year and mary shelley, one steps wide, caldo de costilla -- ChatGPT, bonus songs from *Ricochets* chapters 2, 3, 9 and 12 (see Ricochets)
+
 #### DeepSeek, based on source material
+ - the return of roosevelt (series of eight: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
  - lines not crossed
  - shoulders
  - first train running -- with structural instructions, narrowed themes and tone by Carlos Thompson
@@ -283,6 +301,12 @@ _(none)_
  - what's the fun in it -- original lyrics by Carlos Thompson in Diana Naji's voice (2026-11-23), #diana-naji
  - marcela, i choose you; allison, i love you -- lyrics by Suno from portrait prompts of Thomas' past partners (#marcela-rincon, #allison-mercer); not canon narrative; to stories > Entourage portraits
 
+ - it was right, architect of connections -- Thomas' own songs in-universe (his crushes; his work as an architect of connections); *a line in his song* answers them
+ - a line in his song -- ChatGPT's third-person reply to Thomas's own songs about crushes and connections (draft: `a_line_in_his_song.suno.txt`)
+ - in private -- ChatGPT from *In Private* (2026-06-27); Gabi and Claire over a bottle, #gabriele-wiater, #claire-jones
+ - sugar baby-sitter -- ChatGPT from the vignette *Sugar Baby-Sitter* (2021-06-23), Sylvia's voice, #sylvia-lai
+ - two redheads -- ChatGPT from *Two Redheads* (2026-12-02); Claire and Aurora in Usaquén, #claire-jones
+
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
  - ¡no pasó nada! -- from the novel *Ricochets* by Carlos Thompson, ch6 Flashbacks (Bogotá, 2004-04-22/23)
@@ -305,6 +329,11 @@ _(none)_
  - sargento michael pierce -- from the novel *Ricochets* by Carlos Thompson, ch21 Closings (Cali, est. 2005-09-28/29), third person, borrowed ID implied
  - for keaton -- from the novel *Ricochets* by Carlos Thompson, ch22 The Stand (Brickell, est. 2005-09-29), Gonzalez's voice
  - keep your course through the blue -- written by Suno from a fragment of the novel *Ricochets* by Carlos Thompson, ch15 Game On (the Gulfstream over the Atlantic toward Marseille)
+
+ - there you are -- from the novel *Ricochets* by Carlos Thompson, ch2 (Miami and West Palm Beach, 2001): David Harris's recollection of meeting Sarah Carlson; ChatGPT, from the author's bonus-scene outline; David Harris's voice
+ - the eighteen-year and mary shelley -- from the novel *Ricochets* by Carlos Thompson, ch3 Take-offs (Inter-Flota, Mendoza's private office, 2005-06-27); ChatGPT; third person, close to Héctor Mendoza
+ - one steps wide -- from the novel *Ricochets* by Carlos Thompson, ch9 Intermezzo (Bogotá, the morning after *can you come get me?*): Lida and Carlson's walk and the bottle into the drawer; ChatGPT; third-person camera-eye narrator
+ - caldo de costilla -- from the novel *Ricochets* by Carlos Thompson, ch12 Vertrek (Bogotá, est. 2005-08-22): Érika Doncel and Lida André's breakfast and goodbye; ChatGPT; Spanish-language female duet
 
 ### Monukae (African Empire)
  - 砂の王冠 (suna no ōkan) -- written as an anime theme song
@@ -397,6 +426,8 @@ _(none)_
  - keep the candles lit, yo prendo mi vela también, candle night -- one prompt by Carlos Thompson (2026-12-11, a chamber rock on celebrating Christmas as tradition and culture despite disbelief: candle night, buñuelos and natillas, the manger, the novenas, Papá Noel, family, gifts); three lyricists: Claude (English), ChatGPT (Spanish), Suno (*Candle Night*; English lyrics as intended, although Suno's style prompt says "Spanish-language", an extrapolation from the prompt)
 
 ### Other sources
+ - not mind readers -- a 2026-12 tweet by Carlos Thompson on X
+ - i want that somehow, vòli aquò -- part of a conversation between Carlos Thompson and ChatGPT
  - cada voz cuenta igual -- on a WhatsApp message Carlos Thompson sent into a group
  - routes out space -- a document by Claude on analizing album convers for Entourage songbook, section on Stories and Arcs
  - torn out spaces & blank scraps -- a document by Claude on analizing album convers for Entourage songbook, section on Patterns
@@ -439,3 +470,4 @@ _(none)_
  - nobody would admit -- the naked emperor, the inept contender and the centrist; by Claude from a draft by Carlos Thompson
 
 ## To be explained
+_(none)_
