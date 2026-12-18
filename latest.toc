@@ -1,26 +1,44 @@
 \xpg@aux {}{english}
 \contentsline {chapter}{Carlos Th}{1}{}%
-\contentsline {section}{Candle Night}{1}{}%
-\contentsline {section}{I Keep the Fire}{3}{}%
-\contentsline {section}{Keep the Candles Lit}{5}{}%
-\contentsline {section}{Lo Vièlh que Soi}{7}{}%
-\contentsline {section}{Yo prendo mi vela también}{9}{}%
-\contentsline {chapter}{rataflechera}{13}{}%
-\contentsline {section}{Ask Where He Got Stuck}{13}{}%
-\contentsline {section}{Borrowed Minutes}{15}{}%
-\contentsline {section}{Déjala donde está}{17}{}%
-\contentsline {section}{He Was Attentive}{19}{}%
-\contentsline {section}{Holiday Shine in the Everyday}{21}{}%
-\contentsline {section}{Professionalne hool}{24}{}%
-\contentsline {section}{What's the Fun In it?}{26}{}%
-\contentsline {section}{Where We Stood}{28}{}%
-\contentsline {chapter}{Gabriel}{31}{}%
-\contentsline {section}{Himno Nacional de la Confederación Fortunia (La palabra dada)}{31}{}%
-\contentsline {chapter}{Wyomee Dank}{33}{}%
-\contentsline {section}{Allison, I Love You}{33}{}%
-\contentsline {section}{Marcela, I Choose You}{34}{}%
-\contentsline {section}{Wrong Head, Wrong Call}{36}{}%
-\contentsline {chapter}{Dvigitt}{39}{}%
-\contentsline {section}{Five Tongues, One City}{39}{}%
-\contentsline {section}{Sidechain}{40}{}%
-\contentsline {section}{The Banner of Jerusalem}{40}{}%
+\contentsline {section}{Not Mind Readers}{1}{}%
+\contentsline {section}{I Want That Somehow}{3}{}%
+\contentsline {section}{Vòli Aquò}{5}{}%
+\contentsline {section}{Somebody Anybody}{7}{}%
+\contentsline {section}{The Ghost of You}{12}{}%
+\contentsline {section}{The Pickle Jar Left Out}{17}{}%
+\contentsline {chapter}{rataflechera}{21}{}%
+\contentsline {section}{It was right}{21}{}%
+\contentsline {section}{Architect of Connections}{22}{}%
+\contentsline {section}{A Line in His Song}{24}{}%
+\contentsline {section}{In Private}{27}{}%
+\contentsline {section}{Two Redheads}{31}{}%
+\contentsline {section}{Sugar Baby-Sitter}{35}{}%
+\contentsline {chapter}{Gabriel}{39}{}%
+\contentsline {section}{The Return of Roosevelt}{39}{}%
+\contentsline {section}{The Return of Roosevelt: The Conversation Begins}{41}{}%
+\contentsline {section}{The Return of Roosevelt: Aviation and the Political Opening}{43}{}%
+\contentsline {section}{The Return of Roosevelt: The Meeting of June 29, 1914}{46}{}%
+\contentsline {section}{The Return of Roosevelt: Summer of 1914}{48}{}%
+\contentsline {section}{The Return of Roosevelt: Wilson}{50}{}%
+\contentsline {section}{The Return of Roosevelt: The Industrialist's Choice}{53}{}%
+\contentsline {section}{The Return of Roosevelt: The Prophecy of Attrition}{54}{}%
+\contentsline {chapter}{Wyomee Dank}{59}{}%
+\contentsline {section}{There You Are}{59}{}%
+\contentsline {section}{The Eighteen-Year and Mary Shelley}{61}{}%
+\contentsline {section}{Rainy Landing}{63}{}%
+\contentsline {section}{One Steps Wide}{65}{}%
+\contentsline {section}{None of His Business}{67}{}%
+\contentsline {section}{Caldo de costilla}{70}{}%
+\contentsline {section}{Ay, señora}{72}{}%
+\contentsline {section}{Still Walking Bocagrande}{75}{}%
+\contentsline {section}{Algo más callado (Something Quieter)}{77}{}%
+\contentsline {section}{No Marines}{79}{}%
+\contentsline {chapter}{Dvigitt}{83}{}%
+\contentsline {section}{Your Own Weather}{83}{}%
+\contentsline {section}{Ashlee, Exactly Who You Are}{84}{}%
+\contentsline {section}{Ash Blonde Daydream}{86}{}%
+\contentsline {section}{Juliana, There You Were}{88}{}%
+\contentsline {section}{Give Me a Tuesday}{90}{}%
+\contentsline {section}{The Long Way Through the Trees}{92}{}%
+\contentsline {section}{Three and Then Two}{94}{}%
+\contentsline {section}{Your Side of the Phone}{96}{}%

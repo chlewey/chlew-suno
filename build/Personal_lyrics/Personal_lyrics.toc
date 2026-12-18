@@ -76,4 +76,6 @@
 \contentsline {chapter}{\chapternumberline {5}Extra stuff}{81}{}%
 \contentsline {section}{Writing Ain't Easy}{82}{}%
 \contentsline {section}{Weather and Memory}{83}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{85}{}%
+\contentsline {section}{I Want That Somehow}{84}{}%
+\contentsline {section}{Vòli Aquò}{85}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{87}{}%

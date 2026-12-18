@@ -6,6 +6,12 @@
 
 An overhead flatlay photograph on an open antique atlas page showing Manhattan's theater district, its streets faintly visible beneath the objects arranged on top. A fragment of an ivory piano keyboard lies diagonally across the map, beside a torn ticket stub catching a warm spotlight glow and a small brass gavel. Warm amber theatrical lighting, eclectic mixed paper textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
+## Big-Band Musical Theatre
+
+`covers/generos/big-band-musical-theatre`
+
+An overhead flatlay photograph on an open antique atlas page showing the eastern United States and the North Atlantic, with the coastline of Long Island and the harbors of Europe faintly visible beneath the objects. A trumpet bell fragment in tarnished brass lies diagonally across the map, fitted with a straight mute, beside a pair of round wire-rimmed spectacles and a torn pale-yellow ticket stub with no readable text. Warm amber stage-light glow with a cool shadow at the edges, vintage ribbon-mic sheen, eclectic mixed paper textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
 # Tropical latina
 
 ## Montuno & Brass

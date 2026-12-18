@@ -20,6 +20,14 @@ A bright overhead flatlay photograph of a vivid yellow legal pad covered in hand
 
 A bright overhead flatlay photograph on a rich magenta velvet background: a gold vintage cassette Walkman, a single vivid red rose, and a pair of sunglasses with mirrored lenses catching a warm highlight. Deep jewel-toned but highly saturated lighting, glossy and rich. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
 
+> Note: after the split of the Thomas' Entourage R&B album, this prompt serves *Thomas' Entourage in Rhythm and Blues II: Aurora, Thomas and Others*.
+
+## Entourage I: Gabi and Mariain
+
+`covers/pop/r-and-b-entourage-gabi-and-mariain`
+
+A bright overhead flatlay photograph on a rich deep-violet velvet background: a small hand-welded steel sculpture fragment in the shape of a delicate stem, a glass jar of vivid purple dye with a fine brush resting across it, a strip of medium-format film negatives with no discernible images, and two small coffee cups cooling side by side, one with a faint lipstick mark. Deep jewel-toned but highly saturated lighting, glossy and rich. Photorealistic product photography. No text overlay. Square 1:1 aspect ratio.
+
 ## Everything Else
 
 `covers/pop/r-and-b-everything-else`

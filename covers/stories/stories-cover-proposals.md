@@ -30,6 +30,12 @@ A stately overhead photograph on a polished colonial courthouse table: an ornate
 
 A stately overhead photograph on a worn mahogany counting-house desk in eighteenth-century New Orleans: a hand-colored 1780s map of the lower Mississippi, with Louisiana washed in British red against a pale Spanish Florida, partly covered by a folded letter closed with a red wax seal. Beside it rest a brass key, a small sack of coarse salt spilling onto the map, and an iron cannonball. Through a tall shuttered window behind the desk, out of focus, a river quay with moored sailing ships under hazy Gulf light. Warm candle and daylight mix, aged paper, brass and dark wood textures, quiet tension before a siege. Photorealistic still life, shallow depth of field. No flag or banner imagery anywhere in the frame. A small engraved title reading "BRITISH LOUISIANA" along the bottom edge. Square 1:1 aspect ratio.
 
+## The Return of Roosevelt
+
+`covers/stories/the-return-of-roosevelt`
+
+An overhead photograph on the dark green leather top of a heavy oak desk in a 1914 study on Long Island: a rolled sheet of big-band arrangement paper with pencilled brass parts lies across a large map of Europe on which thin pencil lines connect capitals, with a small bronze model biplane resting on the Atlantic. Beside them a pair of round steel-rimmed spectacles, a brass pocket watch with its lid open, an unsigned typed telegram slip with no legible words, and a straight trumpet mute in dull silver. A tall sash window behind the desk, out of focus, shows late-summer light over a lawn and a distant bay. Warm lamplight and daylight mixed, aged paper, brass and polished leather, an unsettled calm on the eve of a war. Photorealistic still life, shallow depth of field. No people, portraits, faces or flags anywhere in the frame. A small engraved title reading "THE RETURN OF ROOSEVELT" along the bottom edge. Square 1:1 aspect ratio.
+
 ## Fortuna
 
 `covers/stories/fortuna`

@@ -86,6 +86,7 @@
 \contentsline {section}{Turnano ’e nave}{97}{}%
 \contentsline {section}{Tri vuci ’ntâ radiu}{98}{}%
 \contentsline {section}{Lo Vièlh que Soi}{99}{}%
+\contentsline {section}{Vòli Aquò}{100}{}%
 \contentsline {chapter}{\chapternumberline {8}Other European}{101}{}%
 \contentsline {section}{Паутина Андрея}{102}{}%
 \contentsline {section}{Se Lēoþ of Sodoma and Gomorra}{103}{}%

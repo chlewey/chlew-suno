@@ -4,10 +4,11 @@
 \contentsline {section}{¿Aceptás el trato?}{3}{}%
 \contentsline {section}{Pizza on the Table}{4}{}%
 \contentsline {section}{Inter-Flota Caerá}{5}{}%
-\contentsline {section}{Tolemaida Wedding}{6}{}%
-\contentsline {section}{Boynton Bound}{7}{}%
-\contentsline {section}{Two Bottles of Wild Turkey}{8}{}%
-\contentsline {section}{Town and Country}{9}{}%
+\contentsline {section}{There You Are}{6}{}%
+\contentsline {section}{Tolemaida Wedding}{7}{}%
+\contentsline {section}{Boynton Bound}{8}{}%
+\contentsline {section}{Two Bottles of Wild Turkey}{9}{}%
+\contentsline {section}{Town and Country}{10}{}%
 \contentsline {chapter}{\chapternumberline {2}Promotion}{11}{}%
 \contentsline {section}{Ricochets Hangover}{12}{}%
 \contentsline {section}{Destinies Overlap}{13}{}%
@@ -53,36 +54,45 @@
 \contentsline {section}{A Narrow Way}{59}{}%
 \contentsline {section}{Not Even Mine}{60}{}%
 \contentsline {section}{Lucky Bastard}{61}{}%
-\contentsline {section}{Alright, Soldier}{62}{}%
-\contentsline {section}{Can You Come Get Me?}{63}{}%
-\contentsline {chapter}{\chapternumberline {6}Fragments II: August 2005}{65}{}%
-\contentsline {section}{Hold Your Breath}{66}{}%
-\contentsline {section}{Fragments at La Dorada}{67}{}%
-\contentsline {section}{One Year No Call}{69}{}%
-\contentsline {section}{Miguel Morocho}{70}{}%
-\contentsline {section}{Valise sur le tarmac}{71}{}%
-\contentsline {section}{Hangar at Olaya}{72}{}%
-\contentsline {section}{Blue Optra Morning}{73}{}%
-\contentsline {section}{Sophie Durand}{74}{}%
-\contentsline {section}{Demasiado rola}{75}{}%
-\contentsline {section}{After I Cross That Gate}{76}{}%
-\contentsline {section}{Line of Fire}{77}{}%
-\contentsline {section}{Florida Wire}{78}{}%
-\contentsline {chapter}{\chapternumberline {7}Fragments III: September 2005}{79}{}%
-\contentsline {section}{Didn't You Learn Your Lesson?}{80}{}%
-\contentsline {section}{C'est dommage}{81}{}%
-\contentsline {section}{I Needed Him to Be Guilty}{82}{}%
-\contentsline {section}{Keep Your Course Through the Blue}{83}{}%
-\contentsline {section}{Swim Pool Submit}{84}{}%
-\contentsline {section}{Tiny Suits}{85}{}%
-\contentsline {section}{The Second Kind of Fool}{86}{}%
-\contentsline {section}{Seven-Sixteenths}{87}{}%
-\contentsline {section}{Keep Your Eyes Open}{88}{}%
-\contentsline {section}{Wrong Enough}{89}{}%
-\contentsline {section}{Still Not Fair}{90}{}%
-\contentsline {section}{Sargento Michael Pierce}{91}{}%
-\contentsline {section}{For Keaton}{92}{}%
-\contentsline {chapter}{\chapternumberline {8}Inspired}{93}{}%
-\contentsline {section}{El corrido de Carlson}{94}{}%
-\contentsline {section}{Two Faces in the Ledger}{95}{}%
-\contentsline {section}{Two Women One Case}{96}{}%
+\contentsline {section}{The Eighteen-Year and Mary Shelley}{62}{}%
+\contentsline {section}{Rainy Landing}{63}{}%
+\contentsline {section}{Alright, Soldier}{64}{}%
+\contentsline {section}{Can You Come Get Me?}{65}{}%
+\contentsline {section}{One Steps Wide}{67}{}%
+\contentsline {section}{None of His Business}{68}{}%
+\contentsline {chapter}{\chapternumberline {6}Fragments II: August 2005}{69}{}%
+\contentsline {section}{Hold Your Breath}{70}{}%
+\contentsline {section}{Fragments at La Dorada}{71}{}%
+\contentsline {section}{One Year No Call}{73}{}%
+\contentsline {section}{Miguel Morocho}{74}{}%
+\contentsline {section}{Valise sur le tarmac}{75}{}%
+\contentsline {section}{Hangar at Olaya}{76}{}%
+\contentsline {section}{Blue Optra Morning}{77}{}%
+\contentsline {section}{Sophie Durand}{78}{}%
+\contentsline {section}{Demasiado rola}{79}{}%
+\contentsline {section}{After I Cross That Gate}{80}{}%
+\contentsline {section}{Caldo de costilla}{81}{}%
+\contentsline {section}{Line of Fire}{82}{}%
+\contentsline {section}{Florida Wire}{83}{}%
+\contentsline {chapter}{\chapternumberline {7}Fragments III: September 2005}{85}{}%
+\contentsline {section}{Didn't You Learn Your Lesson?}{86}{}%
+\contentsline {section}{C'est dommage}{87}{}%
+\contentsline {section}{I Needed Him to Be Guilty}{88}{}%
+\contentsline {section}{Keep Your Course Through the Blue}{89}{}%
+\contentsline {section}{Swim Pool Submit}{90}{}%
+\contentsline {section}{Tiny Suits}{91}{}%
+\contentsline {section}{The Second Kind of Fool}{92}{}%
+\contentsline {section}{Ay, señora}{93}{}%
+\contentsline {section}{Seven-Sixteenths}{94}{}%
+\contentsline {section}{Still Walking Bocagrande}{95}{}%
+\contentsline {section}{Keep Your Eyes Open}{96}{}%
+\contentsline {section}{Wrong Enough}{97}{}%
+\contentsline {section}{Still Not Fair}{98}{}%
+\contentsline {section}{Algo más callado (Something Quieter)}{99}{}%
+\contentsline {section}{Sargento Michael Pierce}{100}{}%
+\contentsline {section}{No Marines}{101}{}%
+\contentsline {section}{For Keaton}{102}{}%
+\contentsline {chapter}{\chapternumberline {8}Inspired}{103}{}%
+\contentsline {section}{El corrido de Carlson}{104}{}%
+\contentsline {section}{Two Faces in the Ledger}{105}{}%
+\contentsline {section}{Two Women One Case}{106}{}%
