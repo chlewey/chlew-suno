@@ -11,7 +11,7 @@ Cada canción cuenta una vez por la evidencia más sólida. En los retratos cole
 ## Implicaciones para el inventario de canciones
 
 - Kimi Zukawa, Mariane Vitter, Mischa Iova y Lida André ya aparecen en retratos colectivos aunque el recuento de Scenes no les atribuyera escenas propias.
-- El autor identifica como arquetipos las 14 canciones de Archetype portraits, Golden Hour Terrace, Neon Shutter y Copper In The Pines. Ninguna se atribuye a un personaje. Las cuatro canciones de Cat, Leena, Denisse y April Moon en temp.tex están fuera de este recuento.
+- El autor identifica como arquetipos las 14 canciones de Archetype portraits, Golden Hour Terrace, Neon Shutter y Copper In The Pines. Ninguna se atribuye a un personaje. Las cuatro canciones de Cat, Leena, Denisse y April Moon en dvigitt están fuera de este recuento.
 - Una canción de grupo o una descripción física no equivale necesariamente a una declaración de amor individual. El inventario de escenas visuales sigue siendo independiente.
 
 ## Portraits

@@ -14,10 +14,10 @@ Los 14 temas de Archetype portraits y las canciones Golden Hour Terrace, Neon Sh
 
 | Personaje | Referencia | Canciones identificadas |
 |---|---|---|
-| Caterine Mares | Catira Two · personajes 148 | [Give Me a Tuesday](../temp.tex#L3399) (directa) |
-| Eileen Victoria | Leena Vix · personajes 144 | [The Long Way Through the Trees](../temp.tex#L3495) (directa) |
-| Denisse Pietro | Depi · personajes 152 | [Three and Then Two](../temp.tex#L3589) (directa) |
-| April Moon | aprlmoon · personajes 172 | [Your Side of the Phone](../temp.tex#L3677) (directa) |
+| Caterine Mares | Catira Two · personajes 148 | [Give Me a Tuesday](../dvigitt/give_me_a_tuesday.tex) (directa) |
+| Eileen Victoria | Leena Vix · personajes 144 | [The Long Way Through the Trees](../dvigitt/the_long_way_through_the_trees.tex) (directa) |
+| Denisse Pietro | Depi · personajes 152 | [Three and Then Two](../dvigitt/three_and_then_two.tex) (directa) |
+| April Moon | aprlmoon · personajes 172 | [Your Side of the Phone](../dvigitt/your_side_of_the_phone.tex) (directa) |
 | Liis Sepp | Liis · personajes 142 | [Liis Talveuks](../rataflechera/liis_talveuks.tex) (directa) · [Indigo Portrait (Gray-Blue Eyes)](../rataflechera/indigo_portrait_grayblue_eyes.tex) (directa) |
 | Tomás Gabriel García | Thomas · profiles 15, vínculo contextual | [Liis Talveuks](../rataflechera/liis_talveuks.tex) (contexto) · [Marcela, I Choose You](../wyomee/marcela_i_choose_you.tex) (contexto) · [Allison, I Love You](../wyomee/allison_i_love_you.tex) (contexto) |
 
