@@ -1,6 +1,6 @@
 # Retratos vinculados a personagem.xlsm
 
-Revisión de [stories.tex](../stories.tex#L302) y de las 72 canciones incluidas en la parte Portraits. Los siete temas del capítulo anterior se presentan aparte. El número de orden sigue la propuesta de retratos.
+Revisión de [stories.tex](../stories.tex#L302) y de las 72 canciones incluidas en la parte Portraits. Los siete temas del capítulo anterior se presentan aparte. El número de orden sigue [la propuesta de retratos](../portraits/proposal.md).
 
 **23 con referencia directa · 2 con coincidencia alta · 1 posible · 3 de contexto · 17 arquetipos · 26 sin identificación suficiente**
 

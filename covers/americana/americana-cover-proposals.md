@@ -62,6 +62,12 @@ An overhead flatlay photograph on an open antique atlas page showing the lower M
 
 An overhead flatlay photograph on an open antique atlas page showing New Orleans and Harlem, faintly visible beneath the objects. A brass saxophone rests diagonally across the map, beside a smoky martini glass with a thin curl of visible smoke. Warm low amber lounge lighting, moody and smoky, eclectic mixed paper textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
 
+## Latin Jazz
+
+`covers/americana/latin-jazz`
+
+An overhead flatlay photograph on an open antique atlas page showing the Caribbean, from Havana to Cartagena, faintly visible beneath the objects. A pair of timbales sticks and a small steel cowbell lie diagonally across the map, beside a short glass of dark rum over one clear ice cube and a half-squeezed lime wedge. Warm low amber lounge lighting with a teal shadow along one edge, moody and rhythmic, eclectic mixed paper textures, photorealistic still life. No text overlay. Square 1:1 aspect ratio.
+
 ## Pews & Bridges
 
 `covers/americana/pews-and-bridges`

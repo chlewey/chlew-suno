@@ -99,8 +99,8 @@ Current shape of the restructured books (names only, no counts):
 - Language: `spanish-lyrics`, `swedish-lyrics`, `german-lyrics`, `conlang-lyrics`, ...
   (English is the default and often untagged).
 - Universe/character tags: `thomas-entourage`, `thomas-garcia` (the Entourage's Thomas;
-  `thomas-bauer` belongs to another universe), `gabriele-wiater`, `xumi` +
-  `camila-alexander`, `pilar-venegas`, `sylvia-lai`, `claire-jones`, `zahra-moradi`, ...;
+  `thomas-bauer` belongs to another universe), `gabriele-wiater`, `camila-alexander`
+  (Xumi; the `xumi` tag is retired), `pilar-venegas`, `sylvia-lai`, `claire-jones`, `zahra-moradi`, ...;
   `african-empire`, `monukae`, `mombuto`, `abulon`, `gladiel`; `tallinn`. Check the
   existing tag before inventing one. Only tag a character when the song is about them
   (a passing mention is not enough).
@@ -229,7 +229,7 @@ Current shape of the restructured books (names only, no counts):
 - Rockola: *Operatic Portals* now holds single-character spotlights; the name no longer
   fits well. Rockola still needs a coherence pass.
 - Pautina (`temp/pautina_andreya`) is in `stories.tex` but not in `personal.tex`.
-- *Five Reasons to Celebrate* is tagged `xumi` but is not in Xumi's profile chapter.
+- *Five Reasons to Celebrate* is tagged `camila-alexander` but is not in Xumi's profile chapter.
 - Lines marked `% TODO: lyricist unverified` await the owner (Extension of Friendship,
   Catching Up, Paolo's Text, Quiet Cracked Routine, Carroll Gardens, …).
 - Nothing in this environment has been compiled; run `make` for the touched books.

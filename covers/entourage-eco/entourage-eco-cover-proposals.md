@@ -146,6 +146,14 @@ A hospital room in Worcester, Massachusetts, on an early-autumn afternoon in 202
 
 Over Thomas' shoulder at a dim hotel bar: in the foreground, the back of his head, black hair, the line of a gray-and-black beard and a suit shoulder, one hand around a glass. In the mirrored wall behind the bottles, several softly overlapping reflections of women, each resolved only by one bright detail: a streak of purple hair, a small butterfly tattoo on a shoulder, a pair of vivid green eyes, a teal pixie cut, a gold medallion. None of the faces fully drawn. Warm amber bar light, reflective glass and polished wood; watching from a slight remove. Comic-book illustration. Characters drawn in clear-line style: clean ink outlines of even weight, flat cel colours with at most one shadow tone, no hatching, no gradients on skin or clothing. Backgrounds painted in gouache and watercolour: soft, atmospheric, no outlines, visible brush texture, naturalistic light, so the crisp figures stand out against a painterly world. No text, lettering, signage or speech balloons; no panel borders. Square 1:1 aspect ratio.
 
+> Note: after the split of the album, this prompt serves *Thomas gaze II: Introspective*.
+
+## Thomas gaze I: Autobiographical
+
+`covers/entourage-eco/thomas-gaze-autobiographical`
+
+A small apartment home office in Bogotá at three in the morning, around 2010. Thomas sits at a cluttered desk seen from behind and slightly to one side, black hair and the line of a still-dark, well-groomed beard at his jaw, in a rumpled polo shirt, one hand on a laptop whose screen is a soft blank glow. On the desk a glowing baby monitor, a paper coffee cup gone cold, a printed pitch deck with its pages fanned out, and a wall map pinned above with small red pins on Tokyo, San José and Bogotá. Through the window, the lit hills of the city under a dark sky. Lonely, determined, a little reckless. Comic-book illustration. Characters drawn in clear-line style: clean ink outlines of even weight, flat cel colours with at most one shadow tone, no hatching, no gradients on skin or clothing. Backgrounds painted in gouache and watercolour: soft, atmospheric, no outlines, visible brush texture, naturalistic light, so the crisp figures stand out against a painterly world. No text, lettering, signage or speech balloons; no panel borders. Square 1:1 aspect ratio.
+
 ## Rotterdam Leg
 
 `covers/entourage-eco/rotterdam-leg`

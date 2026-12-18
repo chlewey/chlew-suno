@@ -1,68 +1,44 @@
 \xpg@aux {}{english}
 \contentsline {chapter}{Carlos Th}{1}{}%
-\contentsline {section}{Conspiracy of Breathing}{1}{}%
-\contentsline {section}{Quest and Thrill}{2}{}%
-\contentsline {section}{Company or Guide}{3}{}%
-\contentsline {section}{Stay Past Dawn}{5}{}%
-\contentsline {section}{Talk for Talk's Sake}{7}{}%
-\contentsline {section}{A Light in the Pane}{9}{}%
-\contentsline {section}{A Sunset from a Warm Day (Delta Blues)}{11}{}%
-\contentsline {section}{A Quest, a Thrill (Rock Opera)}{13}{}%
-\contentsline {section}{A Sunset from a Warm Day (Trance / Eurodance)}{16}{}%
-\contentsline {chapter}{rataflechera}{19}{}%
-\contentsline {section}{\textchinese {年輕龍} (Nin hing lung)}{19}{}%
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\contentsline {section}{\textchinese {兩種心動} (Liang zhong xindong, Riot)}{20}{}%
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\xpg@aux {}{chinese}
-\xpg@aux {}{english}
-\contentsline {section}{Sei peso}{21}{}%
-\contentsline {section}{Die gety kom nog in}{22}{}%
-\contentsline {chapter}{Gabriel}{23}{}%
-\contentsline {section}{Fortuna, Let Your Coastlines Sing}{23}{}%
-\contentsline {section}{La lengua del camino}{24}{}%
-\contentsline {section}{Die hawe ka verander van vlag}{27}{}%
-\contentsline {section}{Le vin de moro}{28}{}%
-\contentsline {section}{Stars Above the Foam}{30}{}%
-\contentsline {section}{Where the Mona-Mona Ran}{31}{}%
-\contentsline {section}{El lago que fue mar}{33}{}%
-\contentsline {section}{De Mandalay a San Carlos}{34}{}%
-\contentsline {section}{The Harbour Changed Its Flag}{36}{}%
-\contentsline {section}{Tres voces en la montaña}{38}{}%
-\contentsline {section}{Treinta y un reinos}{40}{}%
-\contentsline {section}{Lucía Saw}{41}{}%
-\contentsline {chapter}{Wyomee Dank}{45}{}%
-\contentsline {section}{Sunbeam Loaf}{45}{}%
-\contentsline {section}{Aire prestado}{46}{}%
-\contentsline {section}{Dieciséis megas}{47}{}%
-\contentsline {section}{En julio salimos}{50}{}%
-\contentsline {section}{El manantial}{51}{}%
-\contentsline {section}{Cincuenta metros de sol}{53}{}%
-\contentsline {section}{La maleta sin hacer}{55}{}%
-\contentsline {section}{Tres minutos}{57}{}%
-\contentsline {section}{Interrumpimos el boletín}{58}{}%
-\contentsline {chapter}{Dvigitt}{61}{}%
-\contentsline {section}{Keep Your Course Through the Blue}{61}{}%
-\contentsline {section}{Nobody Would Admit}{62}{}%
-\contentsline {section}{Tre Italie sul biglietto}{65}{}%
-\contentsline {section}{La nave parte domani}{67}{}%
-\contentsline {section}{El giornal de sera}{69}{}%
-\contentsline {section}{Doe firme}{70}{}%
-\contentsline {section}{Tre casse par la Dalmazia}{72}{}%
-\contentsline {section}{De duabus cameris}{73}{}%
-\contentsline {section}{Turnano ’e nave}{74}{}%
-\contentsline {section}{Tri vuci ’ntâ radiu}{76}{}%
+\contentsline {section}{Not Mind Readers}{1}{}%
+\contentsline {section}{I Want That Somehow}{3}{}%
+\contentsline {section}{Vòli Aquò}{5}{}%
+\contentsline {section}{Somebody Anybody}{7}{}%
+\contentsline {section}{The Ghost of You}{12}{}%
+\contentsline {section}{The Pickle Jar Left Out}{17}{}%
+\contentsline {chapter}{rataflechera}{21}{}%
+\contentsline {section}{It was right}{21}{}%
+\contentsline {section}{Architect of Connections}{22}{}%
+\contentsline {section}{A Line in His Song}{24}{}%
+\contentsline {section}{In Private}{27}{}%
+\contentsline {section}{Two Redheads}{31}{}%
+\contentsline {section}{Sugar Baby-Sitter}{35}{}%
+\contentsline {chapter}{Gabriel}{39}{}%
+\contentsline {section}{The Return of Roosevelt}{39}{}%
+\contentsline {section}{The Return of Roosevelt: The Conversation Begins}{41}{}%
+\contentsline {section}{The Return of Roosevelt: Aviation and the Political Opening}{43}{}%
+\contentsline {section}{The Return of Roosevelt: The Meeting of June 29, 1914}{46}{}%
+\contentsline {section}{The Return of Roosevelt: Summer of 1914}{48}{}%
+\contentsline {section}{The Return of Roosevelt: Wilson}{50}{}%
+\contentsline {section}{The Return of Roosevelt: The Industrialist's Choice}{53}{}%
+\contentsline {section}{The Return of Roosevelt: The Prophecy of Attrition}{54}{}%
+\contentsline {chapter}{Wyomee Dank}{59}{}%
+\contentsline {section}{There You Are}{59}{}%
+\contentsline {section}{The Eighteen-Year and Mary Shelley}{61}{}%
+\contentsline {section}{Rainy Landing}{63}{}%
+\contentsline {section}{One Steps Wide}{65}{}%
+\contentsline {section}{None of His Business}{67}{}%
+\contentsline {section}{Caldo de costilla}{70}{}%
+\contentsline {section}{Ay, señora}{72}{}%
+\contentsline {section}{Still Walking Bocagrande}{75}{}%
+\contentsline {section}{Algo más callado (Something Quieter)}{77}{}%
+\contentsline {section}{No Marines}{79}{}%
+\contentsline {chapter}{Dvigitt}{83}{}%
+\contentsline {section}{Your Own Weather}{83}{}%
+\contentsline {section}{Ashlee, Exactly Who You Are}{84}{}%
+\contentsline {section}{Ash Blonde Daydream}{86}{}%
+\contentsline {section}{Juliana, There You Were}{88}{}%
+\contentsline {section}{Give Me a Tuesday}{90}{}%
+\contentsline {section}{The Long Way Through the Trees}{92}{}%
+\contentsline {section}{Three and Then Two}{94}{}%
+\contentsline {section}{Your Side of the Phone}{96}{}%
