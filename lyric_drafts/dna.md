@@ -102,6 +102,7 @@
 #### Suno, based on a tweet or a conversation
  - not mind readers -- Suno, from a 2026-12 tweet by Carlos Thompson on X (hyperfocus; indie pop)
  - i want that somehow -- Suno, from part of a conversation with ChatGPT written by Carlos Thompson (a writer who finished a book and asks what comes next)
+ - the pickle jar left out -- Suno, from a 2017 phrase by Carlos Thompson, originally a tweet and a meme (home as the fridge you open without asking; singer-songwriter blues)
 
 #### ChatGPT, based on character scenes
  - give me a tuesday -- ChatGPT; Cat (Caterine Mares), from the beach, Paris, window and rooftop scenes in *personagem.xlsm*; Britpop
@@ -110,7 +111,7 @@
  - your side of the phone -- ChatGPT; April Moon (aprlmoon), from the patio phone call, red teacup, river docks and hillside scenes in *personagem.xlsm*; piano pop ballad
 
 #### Suno, based on portrait prompts
- - your own weather, ashlee exactly who you are, juliana there you were, ash blonde daydream -- written by Suno from Stable Diffusion portrait prompts (Encounters / *Waifus* portrait sheets); characters of Juliana and Ash Blonde Daydream still to be identified
+ - your own weather, ashlee exactly who you are -- portraits of Ashlee Hill (Encounters), by Suno from Stable Diffusion portrait prompts; ash blonde daydream -- portrait of Mirabeau "Beau" Voigt; juliana there you were -- portrait of Juliana Schultz (characters from *personagem.xlsm*, see `personajes_pendientes_escenas_sfw*.md`)
 
 #### Grok, adaptation
  - vòli aquò -- adaptation by Grok of *i want that somehow* into Occitan (neo-medieval ballad, troubadour *cobla* and *refranh*)
@@ -241,7 +242,7 @@ _(none)_
  - there you are, the eighteen-year and mary shelley, one steps wide, caldo de costilla, rainy landing, none of his business, ay señora, still walking bocagrande, algo más callado, no marines -- ChatGPT, bonus songs from *Ricochets* chapters 2, 3, 9, 12, 17, 18, 19 and 21 (see Ricochets)
 
 #### DeepSeek, based on source material
- - the return of roosevelt (series of eight: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
+ - the return of roosevelt (series of eight, 1914-1917; first part is the summary (1914/1917), *summer of 1914* is mistitled *summer of 2014* on Suno: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
  - lines not crossed
  - shoulders
  - first train running -- with structural instructions, narrowed themes and tone by Carlos Thompson
