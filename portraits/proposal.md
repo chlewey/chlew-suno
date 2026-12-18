@@ -1,12 +1,12 @@
 # Portraits · Propuesta visual por canción
 
-Las entradas 1–72 corresponden a la parte [Portraits](../stories.tex#L302) y las 73–79 al capítulo [Encounter and Encounter-adjacent portraits](../stories.tex#L289). Cada bloque sigue el orden del cancionero. Las propuestas se basan en las letras y notas. El [índice de imágenes generadas](prompts.md) recoge las decisiones posteriores de producción.
+Las entradas 1–72 y 80–85 corresponden a la parte [Portraits](../stories.tex#L318) y las 73–79 y 86–87 al capítulo [Encounter and Encounter-adjacent portraits](../stories.tex#L303). Cada bloque sigue el orden del cancionero. Las propuestas se basan en las letras y notas. El [índice de imágenes generadas](prompts.md) recoge las decisiones posteriores de producción.
 
 ## Qué falta definir
 
 - **Por definir (7)**. Cada fila identifica la decisión pendiente y propone una solución visual. Los detalles sugeridos sirven como punto de partida y pueden ajustarse al diseño de los personajes.
-- **Varias (14)**. Recomiendo **9 mosaicos** para comparar retratos y **5 series de imágenes individuales** para seguir una secuencia o apreciar gestos pequeños. La cifra de cada fila indica cuántas escenas o retratos propongo. Cuando la letra permite agrupar detalles de distintas maneras, el conteo refleja mi interpretación.
-- **Clara (58)**. Hay una composición dominante que puede ilustrarse directamente.
+- **Varias (18)**. Recomiendo **11 mosaicos** para comparar retratos y **7 series de imágenes individuales** para seguir una secuencia o apreciar gestos pequeños. La cifra de cada fila indica cuántas escenas o retratos propongo. Cuando la letra permite agrupar detalles de distintas maneras, el conteo refleja mi interpretación.
+- **Clara (62)**. Hay una composición dominante que puede ilustrarse directamente.
 
 ## Formatos recomendados
 
@@ -14,11 +14,11 @@ Las proporciones se expresan en **alto:ancho**. Por ejemplo, 9:16 corresponde a 
 
 | Formato (alto:ancho) | Entradas | Cuándo lo usaría |
 | --- | ---: | --- |
-| 9:16 | 14 | Panorámica para paisajes extensos, trípticos o personajes separados por una distancia significativa. |
-| 3:4 | 23 | Horizontal para retratos con entorno, grupos compactos o escenas alrededor de una mesa. |
+| 9:16 | 15 | Panorámica para paisajes extensos, trípticos o personajes separados por una distancia significativa. |
+| 3:4 | 26 | Horizontal para retratos con entorno, grupos compactos o escenas alrededor de una mesa. |
 | 1:1 | 10 | La mirada domina o la composición se organiza alrededor del centro. |
-| 4:3 | 19 | Vertical para reunir la cara, las manos y parte del vestuario en un plano medio. |
-| 16:9 | 13 | Vertical de cuerpo entero para destacar el paso, el vestuario completo o la altura del lugar. |
+| 4:3 | 22 | Vertical para reunir la cara, las manos y parte del vestuario en un plano medio. |
+| 16:9 | 14 | Vertical de cuerpo entero para destacar el paso, el vestuario completo o la altura del lugar. |
 
 ## Continuidad entre canciones
 
@@ -69,7 +69,7 @@ Las proporciones se expresan en **alto:ancho**. Por ejemplo, 9:16 corresponde a 
 | N.º | Canción | Imagen | Alto:ancho | Encuadre propuesto |
 | ---: | --- | --- | :---: | --- |
 | 28 | [Four Women One Night](../gabisson/four_women_one_night.tex) | Varias · **4 · Mosaico** | 1:1 | Cuadrícula de dos por dos. Asociar la obsidiana al fuego, la piedra roja al rincón de terciopelo, la cruz a los libros y el anj al loft. Las joyas permiten comparar los cuatro recuerdos sin situar a las mujeres en una misma habitación. |
-| 29 | [Thursday Counter](../wyomee/thursday_counter.tex) | Clara | 3:4 | Una sola persona ante el mostrador, con el desayuno intacto y la calle al fondo. Las cinco conversaciones transcurren en su memoria. |
+| 29 | [Thursday Counter](../wyomee/thursday_counter.tex) | Varias · **6 · Mosaico** | 3:4 | Tres columnas y dos filas. Abrir arriba a la izquierda con el [hombre de sobrecamisa azul](29-thursday_counter.png), la tostada intacta y la calle gris. En los otros cinco paneles, un rostro distinto por cada conversación del lunes. El mosaico permite ver a la vez lo que recuerda mientras desayuna. |
 | 30 | [Three Faces](../gabisson/three_faces.tex) | Varias · **3 · Mosaico** | 9:16 | Tríptico de encaje negro, descanso junto al río y risa en carrera. La tercera escena se infiere del puente. Repetir la altura de la mirada une las tres expresiones de una misma persona. |
 | 31 | [Hallway Portraits](../gabisson/hallway_portraits.tex) | Clara | 3:4 | Las tres siluetas en fila necesitan aire a ambos lados. Conservar el marco de la entrada y los zapatos. |
 | 32 | [Kimizu Mamba Vit](../wyomee/kimizu_mamba_vit.tex) | Por definir | 9:16 | Faltan rasgos y vestuario para distinguir al trío, y decidir si comparte un lugar. Propongo tres paneles en una misma ciudad, con Kimizu inclinada sobre una pantalla, Mischa de frente ante el espejo y Marianne de perfil con la taza de té. |
@@ -150,3 +150,27 @@ Preparar primero los retratos de referencia y reutilizarlos al componer cada pan
 | Inferior derecho | Andrea Liliana | [Andrea at Break](../rataflechera/andrea_at_break.tex) | Ojos avellana y lunar pequeño en la mejilla derecha de Andrea. Conservar su expresión amable. |
 
 En la entrada 77 la etiqueta de Thomas dice `thomas-bauer` y la nota lo llama Thomas Braun. Conviene confirmar el apellido antes de elegir una ficha de personaje.
+
+## Ampliación de Portraits
+
+| N.º | Canción | Imagen | Alto:ancho | Encuadre propuesto |
+| ---: | --- | --- | :---: | --- |
+| 80 | [Ash Blonde Daydream](../dvigitt/ash_blonde_daydream.tex) | Varias · **6 · Individuales** | 4:3 | Mirabeau «Beau» Voigt en seis tomas. ① Sentada con las piernas cruzadas en el sofá, tirantes celestes y pendientes de lágrima. ② En el jardín al anochecer, chaqueta chocolate, gafas rosas y gesto de victoria. ③ Sobre la almohada floral, gafas de carey y mariposa de plata. ④ En el césped, pantalón corto caqui y blusa floral. ⑤ Mentón entre las manos, mirada lejana. ⑥ Cuerpo entero, pantalón blanco y tacones, vegetación desenfocada. Separarlas permite alternar primeros planos y figura entera. Mantener los pómulos altos, los ojos almendrados verdes y el rubio ceniza, con variaciones de luz. |
+| 81 | [Juliana, There You Were](../dvigitt/juliana_there_you_were.tex) | Clara | 4:3 | Plano hasta medio muslo de Juliana Schultz con un hombro contra la pared y la barbilla alta. Ojos grises, pecas, mechón castaño apagado sobre la mejilla, prenda negra de corte marcado y vaqueros gastados. Dejar que el movimiento de la gente al fondo contraste con su quietud. |
+| 82 | [Give Me a Tuesday](../dvigitt/give_me_a_tuesday.tex) | Clara | 3:4 | A las seis y media en el piso superior del autobús, Caterine «Cat» Mares apoya la cabeza en el hombro del narrador. Desde el asiento de enfrente se ven su hoyuelo, el cristal lluvioso y unas patatas fritas olvidadas en primer plano. El estribillo elige este martes cotidiano entre todos los recuerdos del viaje. |
+| 83 | [The Long Way Through the Trees](../dvigitt/the_long_way_through_the_trees.tex) | Clara | 3:4 | Leena Vix (Eileen Victoria) levanta los ojos del cuaderno con elástico azul que sostiene sobre la rodilla. En el brazo se distingue la guerrera tatuada con una raya roja sobre la nariz. Tulipanes en manos del narrador al borde del cuadro y, entre los árboles, el puente que ambos evitan al atardecer. |
+| 84 | [Three and Then Two](../dvigitt/three_and_then_two.tex) | Varias · **3 · Mosaico** | 9:16 | Tríptico de Denisse Pietro. Izquierda, vestida de amarillo en el patio, marca la clave con las uñas rojas en el platillo del café. Centro, vaqueros remangados y pies en la piscina, el cantante reflejado en ambas lentes. Derecha, vestido de cerezas y carcajada en la escalera de piedra que baja al lago. Las tres columnas enlazan el gesto mínimo, la mirada y la risa. |
+| 85 | [Your Side of the Phone](../dvigitt/your_side_of_the_phone.tex) | Varias · **2 · Individuales** | 3:4 | Repetir la misma mesa del patio y el mismo ángulo. ① April Moon al teléfono, la taza roja recién apoyada y la silla que vuelve a sus cuatro patas bajo la lluvia. ② El reencuentro imaginado, con el viajero aún mojado, las manos juntas, dos tazas y ambos teléfonos boca abajo. Mostrar las imágenes por separado para que se descubra al pasar de una a otra quién ocupa la silla de enfrente. |
+
+## Ampliación de Encounter and Encounter-adjacent portraits
+
+| N.º | Canción | Imagen | Alto:ancho | Encuadre propuesto |
+| ---: | --- | --- | :---: | --- |
+| 86 | [Your Own Weather](../dvigitt/your_own_weather.tex) | Clara | 4:3 | Desde dentro de la habitación, plano medio de Ashlee Hill con una mano en la jamba. Se vuelve y apenas sonríe. La luz de la puerta abierta recorta el cuero gastado y deja ver las pecas y los ojos detrás de las gafas. |
+| 87 | [Ashlee, Exactly Who You Are](../dvigitt/ashlee_exactly_who_you_are.tex) | Clara | 16:9 | Desde el pasillo, Ashlee de cuerpo entero en el umbral de la residencia, seria y firme. Camiseta de rock, chaqueta de cuero, vaqueros rotos y botas de trabajo. Al fondo, auriculares y mandos junto a los apuntes sitúan la escena sin dividirla en viñetas. |
+
+**Continuidad de 86 y 87.** Usar la descripción de la 87 para ambas imágenes de Ashlee Hill. Conservar el mismo corte pixie pelirrojo, ojos verde oliva, gafas de montura marcada, pecas, complexión atlética y chaqueta. El cambio de punto de vista permite ver dos expresiones de la misma persona en la misma puerta.
+
+### Dirección del mosaico de Thursday Counter (29)
+
+Leer de izquierda a derecha, primero la fila superior. Tras el desayuno del jueves, mostrar a quien pide paciencia con una expresión serena y a quien espera una señal buscando la mirada del narrador. Abrir la fila inferior con quien aguarda un sí que tarda en llegar. La letra deja abiertas las últimas dos conversaciones. Propongo una persona que baja los ojos a mitad de frase y otra que se vuelve al salir por una puerta entreabierta. Variar la luz de cada recuerdo como los cinco pequeños climas del estribillo. Reservar el mostrador para el primer panel, de modo que los cinco interlocutores se entiendan como recuerdos del lunes.
