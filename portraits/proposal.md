@@ -171,6 +171,6 @@ En la entrada 77 la etiqueta de Thomas dice `thomas-bauer` y la nota lo llama Th
 
 **Continuidad de 86 y 87.** Usar la descripción de la 87 para ambas imágenes de Ashlee Hill. Conservar el mismo corte pixie pelirrojo, ojos verde oliva, gafas de montura marcada, pecas, complexión atlética y chaqueta. El cambio de punto de vista permite ver dos expresiones de la misma persona en la misma puerta.
 
-### Dirección del mosaico de Thursday Counter (29)
+### [29a · Mosaico de Thursday Counter](29a-thursday_counter.png)
 
 Leer de izquierda a derecha, primero la fila superior. Tras el desayuno del jueves, mostrar a quien pide paciencia con una expresión serena y a quien espera una señal buscando la mirada del narrador. Abrir la fila inferior con quien aguarda un sí que tarda en llegar. La letra deja abiertas las últimas dos conversaciones. Propongo una persona que baja los ojos a mitad de frase y otra que se vuelve al salir por una puerta entreabierta. Variar la luz de cada recuerdo como los cinco pequeños climas del estribillo. Reservar el mostrador para el primer panel, de modo que los cinco interlocutores se entiendan como recuerdos del lunes.

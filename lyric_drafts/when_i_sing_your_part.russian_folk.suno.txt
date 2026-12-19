@@ -1,0 +1,96 @@
+When I Sing Your Part
+Lyricist: ChatGPT
+Source: Lidzia (Lidia Sidorov), inspired by personagem.xlsm, personalities row 17 and Scenes rows 292, 293 and 295. The summer romance and the lovers' duet are imagined.
+Voice: An older man remembering the summer he fell in love with Lidzia. Sing in English, warm low baritone, intimate and unhurried. A clear female voice enters as the memory of Lidzia, singing the upper melody in the second refrain only.
+Style: Russian folk ballad in English, slow 3/4, 78 BPM, D minor. All instruments synthesized. Open with a glassy FM gusli arpeggio over a low D drone. A soft reed synth in the style of a bayan breathes between the vocal lines. Add bright synthesized balalaika tremolo and a deep round synth bass for the village dance. Let the two vocal melodies move freely apart and meet in unison on the last word. A brief lift to F major in the bridge. Return to D minor, leaving the upper voice absent. No drums. End with the singer alone.
+
+[Intro]
+[synthetic gusli plays a four-bar tune, reed synth answers a third below]
+
+[Verse 1]
+The lake is under ice again,
+The reeds are white with snow.
+I heard a girl sing on the train
+A tune I used to know.
+I carried it the whole way home,
+I hummed it on the stair.
+But when I sang the way you sang,
+My own part wasn't there.
+
+[Verse 2]
+In June you took me by the sleeve
+Beyond the village mill,
+Where water ran as green as glass
+Between the mossy hills.
+You sang a line across the pool
+And waited for the sound.
+I thought you wanted echoes back.
+You said, "An octave down."
+
+[Refrain]
+Oh, Lidzia, Lidzia,
+That summer you were mine,
+Your voice flew out across the lake,
+Mine followed close behind.
+I know each turn your voice would take,
+I know it all by heart.
+But when I sing your part, my love,
+I can't remember mine.
+
+[Verse 3]
+July, the dance, your satin blue,
+A crystal at your throat.
+It trembled when you laughed at me
+For holding one long note.
+The boys had put their music down,
+The floor was swept by then.
+You kissed me by the open door
+And said, "Hold that again."
+
+[Refrain]
+[female upper melody and male lower harmony, the two voices meet on mine]
+Oh, Lidzia, Lidzia,
+That summer you were mine,
+Your voice flew out across the lake,
+Mine followed close behind.
+I know each turn your voice would take,
+I know it all by heart.
+But when I sing your part, my love,
+I can't remember mine.
+
+[Bridge]
+[baritone alone, reed synth lifts into F major]
+The last warm evening of the year
+You wore my old brown sweater.
+We sat among the yellow reeds
+And tried to end the song together.
+You'd hold the last note out so long
+I'd have to start another.
+And that was how we spent the night
+Before you left for home.
+
+[Instrumental]
+[synthetic balalaika tremolo over the lower tune, four bars, then silence]
+
+[Verse 4]
+Tonight I set the kettle on,
+The windows cloud with steam.
+I draw the shoreline with my thumb,
+The mill, the road, the stream.
+And there beside the kitchen stove
+As clear as clear can be,
+I hear the boy I used to be
+Sing low in harmony.
+
+[Final Refrain]
+[baritone sings the recovered lower melody, leave the upper line empty]
+Oh, Lidzia, Lidzia,
+That summer you were mine,
+Your voice flew out across the lake,
+Mine followed close behind.
+Now I can sing my part again,
+Each note has found its home.
+[all instruments fall away]
+I never knew how long I held
+That last one on my own.
+[End]

@@ -485,3 +485,82 @@ Photorealistic-natural. Make one standalone full-bleed editorial photograph for 
 Referencia visual de la entrada 74.
 
 Photorealistic-natural. Make one standalone full-bleed editorial photograph for a songbook about fictional adult characters, like a beautifully observed still from an intimate independent film. Natural skin texture, tactile fabric, fine 35mm film grain, restrained color, believable anatomy, nuanced expression, motivated light, carefully composed. No text, lettering, logo, border, watermark or collage. Very wide cinematic 16:9 width:height. The woman in the attached photo is the identity reference. Reproduce the exact same adult Uneekwa, her facial features, ebony skin, long braids, dimples, silver jewelry, olive satin blouse, black denim shorts, knee-high black boots, green bag and phone. New scene. On the left she is crossing a sunny downtown intersection, turning in three-quarter profile toward a stranger on right. Adult Charly Manos in a brown cotton hoodie and tan canvas pants smiles and returns her little wave. She waves with her free hand, phone down in the other. Natural anatomically accurate hands. Open air and angled crosswalk stripes between the two, background pedestrians and traffic softly blurred, green pedestrian light. Lighthearted candid fleeting moment.
+
+
+### [29a · Thursday Counter](29a-thursday_counter.png) · 3:4
+
+Referencia visual [29-thursday_counter.png](29-thursday_counter.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 4:3 width:height. Landscape photographic mosaic exactly SIX equal portrait panels in 3 columns by 2 rows with thin ivory gutters, one different adult per panel. Top left faithfully reframe reference man in blue at breakfast with untouched toast by gray street window. Other five frames his memories of five people in five different places, seen from his point of view. Top middle calm older Black woman asking for patience in honey light. Top right young dark haired man looking directly at viewer seeking a sign, cloudy outdoor light. Bottom left woman in her forties expectantly awaiting a yes in green office light. Bottom middle bald older man dropping eyes mid sentence in amber sidelight. Bottom right younger woman looking back through half-open door in blue dusk.
+
+### [80a · Ash Blonde Daydream](80a-ash_blonde_daydream.png) · 4:3
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photograph. Mirabeau Beau Voigt, young adult woman about 27, wavy shoulder length ash blonde hair, warm undertones in fair skin, almond green eyes, oval face high cheekbones soft jaw, no makeup, gentle radiant natural smile. Afternoon light in modest apartment. Sitting cross-legged on a warm taupe sofa wearing a light blue spaghetti strap top and loose linen trousers, teardrop earrings and delicate chain, hands resting easily in lap. Include folded knees, clear face for character reference.
+
+### [80b · Ash Blonde Daydream](80b-ash_blonde_daydream.png) · 4:3
+
+Referencia visual [80a-ash_blonde_daydream.png](80a-ash_blonde_daydream.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photo. Preserve the exact face, age and wavy ash blonde hair of adult Mirabeau in the reference, completely change setting and pose. Dusk garden, medium portrait in chocolate leather jacket, low rose tinted sunglasses, playful puckered kiss toward camera and one raised hand in V peace sign.
+
+### [80c · Ash Blonde Daydream](80c-ash_blonde_daydream.png) · 4:3
+
+Referencia visual [80a-ash_blonde_daydream.png](80a-ash_blonde_daydream.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photo. Preserve the exact face, age and wavy ash blonde hair of adult Mirabeau in the reference, completely change setting and pose. Overhead intimate close portrait resting on floral pillow, tortoiseshell glasses slipped low, green hazel eyes gazing up, bold geometric print blouse with a silver butterfly pendant.
+
+### [80d · Ash Blonde Daydream](80d-ash_blonde_daydream.png) · 4:3
+
+Referencia visual [80a-ash_blonde_daydream.png](80a-ash_blonde_daydream.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photo. Preserve the exact face, age and wavy ash blonde hair of adult Mirabeau in the reference, completely change setting and pose. Sunny park, seated in lush grass legs stretched out diagonally, khaki shorts, flowing pastel floral blouse in summer breeze. Wide full seated figure, laughing in profile.
+
+### [80e · Ash Blonde Daydream](80e-ash_blonde_daydream.png) · 4:3
+
+Referencia visual [80a-ash_blonde_daydream.png](80a-ash_blonde_daydream.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photo. Preserve the exact face, age and wavy ash blonde hair of adult Mirabeau in the reference, completely change setting and pose. Thoughtful closeup chin resting lightly on both hands, elbows on a cafe table, looking far away to the side, cool grey window reflections in green eyes, faint copper rim light on hair, cream sweater.
+
+### [80f · Ash Blonde Daydream](80f-ash_blonde_daydream.png) · 4:3
+
+Referencia visual [80a-ash_blonde_daydream.png](80a-ash_blonde_daydream.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single photo. Preserve the exact face, age and wavy ash blonde hair of adult Mirabeau in the reference, completely change setting and pose. Formal cinematic head-to-toe portrait seated on wooden chair outdoors, legs crossed at knee, white tailored trousers, elegant dark heeled shoes visible, silky sage blouse, blurry green foliage and warm light.
+
+### [81 · Juliana, There You Were](81-juliana_there_you_were.png) · 4:3
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical mid-thigh single portrait. Juliana Schultz, 26, still and quietly self assured with one shoulder leaning against a rough plaster wall at an indie music gathering, chin raised, looking straight at viewer, steady gray eyes, freckles, strand of straight mouse brown hair across cheek, sharply cut black top and worn blue jeans, hands in pockets. Motion blurred people moving behind in a warm room, shaft of natural light catches her face.
+
+### [82 · Give Me a Tuesday](82-give_me_a_tuesday.png) · 3:4
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 4:3 width:height. Landscape single photo. Rainy British evening 6:30 upstairs on a London double decker bus, camera from seat in front looking back at couple. Caterine Cat Mares, young adult woman with honey blonde hair and a single dimple in a tender smile, cheek resting on her beloved young adult man’s shoulder, their coats touching. Rain streaked window with urban lights outside, abandoned paper cone of thick cut chips in soft focus foreground, intimate unposed quiet Tuesday.
+
+### [83 · The Long Way Through the Trees](83-the_long_way_through_the_trees.png) · 3:4
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 4:3 width:height. Landscape single portrait. Leena Vix, 29, short dark tousled bob, rolled sleeve linen blouse, seated on wooded hillside at Nordic summer dusk. She looks up expectantly from battered open notebook with blue elastic on her knee. Visible black ink tattoo on outer upper arm depicts a woman warrior with red paint stripe across the warrior’s nose. Leena herself has clear unpainted face. A bouquet of tulips held by unseen viewer enters lower left foreground. Path and little footbridge over stream through trees, distant town lights.
+
+### [84 · Three and Then Two](84-three_and_then_two.png) · 9:16
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 16:9 width:height. Widescreen photographic triptych THREE equal vertical panels thin ivory gutters, exactly the SAME Denisse Pietro throughout, 28, olive skin curly dark brown hair and red manicure. LEFT medium yellow dress at sunny courtyard table, smiling down as red fingernails tap saucer beside coffee cup. CENTER wider seated at pool edge jeans rolled up bare feet in blue water, mirrored sunglasses reflecting tiny male guitarist in each lens. RIGHT candid head thrown back laughing in white sundress patterned with small red cherries on stone steps down to a lake, swallows in sky. Rhythmic warm Mediterranean afternoon.
+
+### [85a · Your Side of the Phone](85a-your_side_of_the_phone.png) · 3:4
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 4:3 width:height. Landscape single picture. April Moon, 28, expressive dark brows, long dark chestnut loose waves, crooked soft smile, rust knit cardigan, seated alone on right at small round wooden breakfast table on covered riverside cafe patio. Three quarter side view, visibly empty green chair left opposite her. Holding one smartphone to her ear, listening in delighted surprise, red ceramic cup just set down. Rain falling beyond awning, river docks and hillside houses softly behind. Show tabletop and chairs.
+
+### [85b · Your Side of the Phone](85b-your_side_of_the_phone.png) · 3:4
+
+Referencia visual [85a-your_side_of_the_phone.png](85a-your_side_of_the_phone.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 4:3 width:height. Landscape single photo sequel. Preserve exact same April on right, same face, clothes, camera angle, rainy riverside patio table, flowers and red cup. Now the green chair at left is occupied by her beloved male traveler early thirties in navy coat with rain-wet hair. She has put her phone down, both gaze into each other’s eyes and smile, one of her hands gently resting on top of his hand on table. Other hands out of sight. Exactly TWO coffee cups and TWO phones lying screen down backs visible on table. Nobody holding phones.
+
+### [86 · Your Own Weather](86-your_own_weather.png) · 4:3
+
+Referencia visual [36-tres_ciutats_una_mateixa_frequencia.png](36-tres_ciutats_una_mateixa_frequencia.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 3:4 width:height. Vertical single medium waist-up portrait of ONLY Ashlee, the freckled redhead in LEFT panel of reference. Keep her exact face, tortoiseshell glasses and olive green eyes but now she has a SHORT ginger pixie haircut, worn black leather biker jacket over faded charcoal vintage rock graphic tee. From inside dorm room she turns at open oak door with a subtle half-smile, one hand resting naturally against door jamb. Warm hallway light edging her jacket. No collage.
+
+### [87 · Ashlee, Exactly Who You Are](87-ashlee_exactly_who_you_are.png) · 16:9
+
+Referencia visual [86-your_own_weather.png](86-your_own_weather.png)
+
+Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 9:16 width:height. Tall vertical 9:16 single full-length photograph. Preserve exactly the Ashlee in reference with same face freckles glasses short ginger pixie leather jacket Chicago skyline tee. Reverse angle from hallway looking into her dorm. Camera far enough back to include entire standing lean athletic figure from head to BOTH tan construction boots on floor, ripped faded jeans hands in pockets. Serious resolute direct gaze. Framed by open wooden doorway. Headphones, game controllers and notebook on little desk behind her, Chicago wall photos, warm light.
