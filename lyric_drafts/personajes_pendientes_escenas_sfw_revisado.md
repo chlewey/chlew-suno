@@ -42,8 +42,8 @@ Todas las referencias son **filas de Excel**, no identificadores de escena. En S
 |---:|---:|---|---|---|---|---|---|
 | 9 | 9 | Carlos Thompson | Gabriel Thomas | 4, 15, 18, 161, 164, 169, 192, 194, 217 | L54 | — | [Dvigitt At The Table](../dvigitt/dvigitt_at_the_table.tex) (contexto) |
 | 8 | 8 | Connie Ramírez | Niera | 67, 109, 118, 168, 174, 193, 406, 407 | L59 · P153 · G13,82 · M59 | — | — |
-| 8 | 8 | Nathaly Moore | Namora | 158, 163, 179, 181, 182, 183, 233, 242 | L68 · P173 · G8,22,92 · M68 | — | — |
-| 7 | 7 | Berenice Jacobsen | Braja | 13, 14, 64, 128, 243, 352, 372+373 | L24 · P163 · G26,106 · M24 | personalities 9 | — |
+| 8 | 8 | Nathaly Moore | Namora | 158, 163, 179, 181, 182, 183, 233, 242 | L68 · P173 · G8,22,92 · M68 | — | [Who Do I Tell About You?](who_do_i_tell_about_you.acoustic_bedroom_pop.suno.txt) (directa, borrador) |
+| 7 | 7 | Berenice Jacobsen | Braja | 13, 14, 64, 128, 243, 352, 372+373 | L24 · P163 · G26,106 · M24 | personalities 9 | [Find Me First](find_me_first.rnb.suno.txt) (directa, borrador) |
 | 7 | 7 | Melisa Benes | Melisa | 31, 88, 314, 315, 349, 350, 366+367 | L20 · P150 · G14,93 · M20 | personalities 6 | — |
 | 7 | 7 | Sonia Murphy | Sonia | 27, 87, 343, 344, 351, 362+363, 516 | L18 · P146 · G17,117 · M18 | personalities 4 | — |
 | 7 | 7 | Vanessa Redd | Vaschava | 500, 501, 502, 503, 522, 523, 524 | L76 · M76 | — | [Factory Door](../dvigitt/factory_door.tex) (alta) |
@@ -84,12 +84,12 @@ Todas las referencias son **filas de Excel**, no identificadores de escena. En S
 | 4 | 4 | Calista Gunn | Crystalina | 489, 492, 496, 497 | L41 · M41 | — | — |
 | 4 | 4 | Camila Alexander | Xumi | 11, 49, 155, 412 | L117 · P98,183 · G45,58,98 · M117 | Virtual companion 7 | [Five Reasons to Celebrate](../wyomee/five_reasons_to_celebrate.tex) (directa) · [You Are Beautiful](../wyomee/you_are_beautiful.tex) (directa) |
 | 4 | 4 | Dina Cinnamond | RollDi | 39, 108, 125, 171 | L66 · P160 · G12,88 · M66 | — | — |
-| 4 | 4 | Dolores Llinás | Dolllie | 190, 291, 294, 386+387 | L32 · G20,136 · M32 | personalities 16 | — |
+| 4 | 4 | Dolores Llinás | Dolllie | 190, 291, 294, 386+387 | L32 · G20,136 · M32 | personalities 16 | [Hold Still, Hold Me](hold_still_hold_me.bolero_pop.suno.txt) (directa, borrador) |
 | 4 | 4 | Ellie Corven | Lacrow | 199, 302, 303, 304 | L46 · G78,138 · M46 | — | — |
 | 4 | 4 | Felicia Campbell | Felicia C | 92+396, 397, 398, 399 | L8 · P6 · M8 | — | [Benches Cabins Diamonds](../temp/benches_cabins_diamonds.tex) (directa) · [Six Stories, One Room](../chlewey/six_stories_one_room.tex) (directa) · [Enough Sun to Share](../gabisson/enough_sun_to_share.tex) (directa) |
 | 4 | 4 | Isabella Dull | Isha Dull | 490, 493, 498, 499 | L42 · M42 | — | — |
 | 4 | 4 | Kaitlyn Flint | Honeystone | 287, 288, 289, 384+385 | L31 · G31,113 · M31 | personalities 15 | — |
-| 4 | 4 | Lidia Sidorov | Lidzia | 292, 293, 295, 388+389 | L33 · G27,137 · M33 | personalities 17 | — |
+| 4 | 4 | Lidia Sidorov | Lidzia | 292, 293, 295, 388+389 | L33 · G27,137 · M33 | personalities 17 | [When I Sing Your Part](when_i_sing_your_part.russian_folk.suno.txt) (directa, borrador) |
 | 4 | 4 | Margarita Pérez | Margreet | 450, 451, 452, 455 | L74 · M74 | — | — |
 | 4 | 4 | Maria del Pilar Venegas | Pilarica | 221, 222, 223, 394 | L119 · P104,185 · G48,63,127 · M119 | — | [Steady as the Line](../wyomee/steady_as_the_line.tex) (directa) |
 | 4 | 4 | Mariain Schumer | Mariain | 218, 219, 220, 413 | L118 · P101,184 · G49,68,99 · M118 | — | [Five Reasons to Celebrate](../wyomee/five_reasons_to_celebrate.tex) (directa) · [The Unfinished Line](../wyomee/the_unfinished_line.tex) (directa) |
