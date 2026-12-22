@@ -69,9 +69,9 @@
 \contentsline {section}{Hangar at Olaya}{76}{}%
 \contentsline {section}{Blue Optra Morning}{77}{}%
 \contentsline {section}{Sophie Durand}{78}{}%
-\contentsline {section}{Demasiado rola}{79}{}%
-\contentsline {section}{After I Cross That Gate}{80}{}%
-\contentsline {section}{Caldo de costilla}{81}{}%
+\contentsline {section}{Caldo de costilla}{79}{}%
+\contentsline {section}{Demasiado rola}{80}{}%
+\contentsline {section}{After I Cross That Gate}{81}{}%
 \contentsline {section}{Line of Fire}{82}{}%
 \contentsline {section}{Florida Wire}{83}{}%
 \contentsline {chapter}{\chapternumberline {7}Fragments III: September 2005}{85}{}%

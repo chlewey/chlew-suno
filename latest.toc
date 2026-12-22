@@ -1,44 +1,46 @@
 \xpg@aux {}{english}
 \contentsline {chapter}{Carlos Th}{1}{}%
-\contentsline {section}{Not Mind Readers}{1}{}%
-\contentsline {section}{I Want That Somehow}{3}{}%
-\contentsline {section}{Vòli Aquò}{5}{}%
-\contentsline {section}{Somebody Anybody}{7}{}%
-\contentsline {section}{The Ghost of You}{12}{}%
-\contentsline {section}{The Pickle Jar Left Out}{17}{}%
-\contentsline {chapter}{rataflechera}{21}{}%
-\contentsline {section}{It was right}{21}{}%
-\contentsline {section}{Architect of Connections}{22}{}%
-\contentsline {section}{A Line in His Song}{24}{}%
-\contentsline {section}{In Private}{27}{}%
-\contentsline {section}{Two Redheads}{31}{}%
-\contentsline {section}{Sugar Baby-Sitter}{35}{}%
-\contentsline {chapter}{Gabriel}{39}{}%
-\contentsline {section}{The Return of Roosevelt}{39}{}%
-\contentsline {section}{The Return of Roosevelt: The Conversation Begins}{41}{}%
-\contentsline {section}{The Return of Roosevelt: Aviation and the Political Opening}{43}{}%
-\contentsline {section}{The Return of Roosevelt: The Meeting of June 29, 1914}{46}{}%
-\contentsline {section}{The Return of Roosevelt: Summer of 1914}{48}{}%
-\contentsline {section}{The Return of Roosevelt: Wilson}{50}{}%
-\contentsline {section}{The Return of Roosevelt: The Industrialist's Choice}{53}{}%
-\contentsline {section}{The Return of Roosevelt: The Prophecy of Attrition}{54}{}%
-\contentsline {chapter}{Wyomee Dank}{59}{}%
-\contentsline {section}{There You Are}{59}{}%
-\contentsline {section}{The Eighteen-Year and Mary Shelley}{61}{}%
-\contentsline {section}{Rainy Landing}{63}{}%
-\contentsline {section}{One Steps Wide}{65}{}%
-\contentsline {section}{None of His Business}{67}{}%
-\contentsline {section}{Caldo de costilla}{70}{}%
-\contentsline {section}{Ay, señora}{72}{}%
-\contentsline {section}{Still Walking Bocagrande}{75}{}%
-\contentsline {section}{Algo más callado (Something Quieter)}{77}{}%
-\contentsline {section}{No Marines}{79}{}%
-\contentsline {chapter}{Dvigitt}{83}{}%
-\contentsline {section}{Your Own Weather}{83}{}%
-\contentsline {section}{Ashlee, Exactly Who You Are}{84}{}%
-\contentsline {section}{Ash Blonde Daydream}{86}{}%
-\contentsline {section}{Juliana, There You Were}{88}{}%
-\contentsline {section}{Give Me a Tuesday}{90}{}%
-\contentsline {section}{The Long Way Through the Trees}{92}{}%
-\contentsline {section}{Three and Then Two}{94}{}%
-\contentsline {section}{Your Side of the Phone}{96}{}%
+\contentsline {section}{The Skies Are Bright}{1}{}%
+\contentsline {section}{The Shepherds' Song}{2}{}%
+\contentsline {section}{What Do I Want?}{4}{}%
+\contentsline {section}{Comfort}{7}{}%
+\contentsline {section}{Damn That Comfort}{9}{}%
+\contentsline {section}{April's Fool, in December}{11}{}%
+\contentsline {chapter}{rataflechera}{15}{}%
+\contentsline {section}{The Christmas Stays}{15}{}%
+\contentsline {section}{Christmas on the Eve}{17}{}%
+\contentsline {section}{Every Other Christmas}{20}{}%
+\contentsline {section}{Berätta allt}{22}{}%
+\contentsline {section}{I'll Take the Pots}{25}{}%
+\contentsline {section}{Al toque pero con tacto}{27}{}%
+\contentsline {chapter}{Gabriel}{31}{}%
+\contentsline {section}{The Return of Roosevelt: The Politics of Neutrality}{31}{}%
+\contentsline {section}{The Return of Roosevelt: Private Enterprise and the Lusitania}{34}{}%
+\contentsline {section}{The Return of Roosevelt: Roostvelt is Back}{37}{}%
+\contentsline {section}{The Return of Roosevelt: American Aviation and the Outcome of the War}{39}{}%
+\contentsline {chapter}{Wyomee Dank}{43}{}%
+\contentsline {section}{\textjapanese {二つの海の太刀（ふたつのうみのたち）} (Futatsu no umi no tachi)}{43}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\contentsline {section}{Romance de la espada de los dos mares}{45}{}%
+\contentsline {chapter}{Dvigitt}{49}{}%
+\contentsline {section}{When I Sing Your Part}{49}{}%
+\contentsline {section}{Hold Still, Hold Me}{51}{}%
+\contentsline {section}{Who Do I Tell About You?}{54}{}%
+\contentsline {section}{Find Me First}{56}{}%
