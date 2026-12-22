@@ -12,6 +12,8 @@
  - conspiracy of breathing
  - quest and thrill
  - what's the fun in it
+ - it was right
+ - architect of connections
 
 ### Adapted by IA
  - urban signal -- addapted by Grok from *dreaming is cheap* by tightening meter
@@ -310,7 +312,7 @@ _(none)_
  - what's the fun in it -- original lyrics by Carlos Thompson in Diana Naji's voice (2026-11-23), #diana-naji
  - marcela, i choose you; allison, i love you -- lyrics by Suno from portrait prompts of Thomas' past partners (#marcela-rincon, #allison-mercer); not canon narrative; to stories > Entourage portraits
 
- - it was right, architect of connections -- Thomas' own songs in-universe (his crushes; his work as an architect of connections); *a line in his song* answers them
+ - it was right, architect of connections -- original lyrics by Carlos Thompson; Thomas' own songs in-universe (his crushes; his work as an architect of connections); *a line in his song* answers them
  - a line in his song -- ChatGPT's third-person reply to Thomas's own songs about crushes and connections (draft: `a_line_in_his_song.suno.txt`)
  - in private -- ChatGPT from *In Private* (2026-06-27); Gabi and Claire over a bottle, #gabriele-wiater, #claire-jones
  - sugar baby-sitter -- ChatGPT from the vignette *Sugar Baby-Sitter* (2021-06-23), Sylvia's voice, #sylvia-lai
