@@ -564,3 +564,182 @@ Photorealistic editorial song portrait, fictional adults. Beautifully observed c
 Referencia visual [86-your_own_weather.png](86-your_own_weather.png)
 
 Photorealistic editorial song portrait, fictional adults. Beautifully observed cinematic 35mm still, natural skin texture, fine grain, believable anatomy, careful hands, motivated light, restrained color. Full bleed, no text, no watermark. 9:16 width:height. Tall vertical 9:16 single full-length photograph. Preserve exactly the Ashlee in reference with same face freckles glasses short ginger pixie leather jacket Chicago skyline tee. Reverse angle from hallway looking into her dorm. Camera far enough back to include entire standing lean athletic figure from head to BOTH tan construction boots on floor, ripped faded jeans hands in pockets. Serious resolute direct gaze. Framed by open wooden doorway. Headphones, game controllers and notebook on little desk behind her, Chicago wall photos, warm light.
+
+
+## Revisión de continuidad con canon
+
+[Comparativa antes y después](revision_canon.html). Para cada edición se utilizó la imagen anterior con esta instrucción común seguida de la indicación específica.
+
+Edit the FIRST image only. Deliver one finished photorealistic editorial photograph in its exact aspect ratio, framing and panel layout. Fictional adult characters. Preserve camera position, gestures, narrative action, wardrobe, atmosphere, fine film grain, lighting and background unless specifically changed. Additional images are character identity references only. Match their facial geometry faithfully, including eyes, nose, jaw, age and distinctive features, in the lighting and pose of the first scene. Natural anatomy, correct hands, no added words, no labels or inset pictures.
+
+### [mariain schumer](canon/mariain_schumer.png)
+
+Referencias [51-the_unfinished_line.png](51-the_unfinished_line.png)
+
+Vertical 3:4. Correct the FIRST canonical portrait of Mariain, 42. Keep her recognizable eyes, platinum fringe, purple blazer, fully buttoned white blouse, gallery painting and expressive gesture. Give her the realistically fuller curvy build, fuller upper arms and softly rounded cheeks of the second portrait.
+
+### [thomas bauer](canon/thomas_bauer.png)
+
+Vertical 3:4. This is Thomas Bauer age 52. Preserve his exact face, skin tone, short curls, gray beard, fine glasses, purple polo, phone and coffee. Correct build to a moderately solid average man 5 feet 11 inches and about 200 pounds. Reduce excessive bulk of belly, waist and upper arms, retain broad shoulders and natural modest midsection.
+
+### [adriana quispe](canon/adriana_quispe.png)
+
+Referencias [36-tres_ciutats_una_mateixa_frequencia.png](36-tres_ciutats_una_mateixa_frequencia.png)
+
+Vertical 3:4. Preserve Adriana in the first photo, age 38, reading in library, long hair pink purple bangs, T-shirt and boots. Correct to a medium lean natural build with slimmer upper arms, waist, hips and thighs. The center panel of second photo shows her facial proportions. Keep her original pose and the single frame.
+
+### [carolina muller roa](canon/carolina_muller_roa.png)
+
+Vertical 3:4. Preserve adult Carolina at night leaning against the vehicle in same jacket, white shirt, black shorts and boots. Give her a naturally slim proportional lower body, narrower hips and leaner legs proportional to her torso. Clear anatomical stance, both legs visible with feet firmly on ground.
+
+### [7](7-blue_wall_grace.png)
+
+Referencias [valeria_hurtado.png](canon/valeria_hurtado.png)
+
+Wide 16:9 triptych. Change ONLY the middle panel to match the exact face and long raven hair, olive eyes and hoop earrings of Valeria Hurtado in image two. Keep red lips, black crop top, warm interior. Preserve left and right portraits intact.
+
+### [9](9-carolina_by_gate_9.png)
+
+Referencias [carolina_muller_roa.png](canon/carolina_muller_roa.png)
+
+Wide 16:9. Correct seating anatomy completely. Carolina age 19 with exact facial identity of second image, slim proportional build, black beret and dark jacket, brown trousers. Sitting upright with pelvis resting squarely on airport bench, both knees side by side BELOW waist, lower legs naturally pointing to floor, feet on floor, hands relaxed on lap. No raised knees, no crossed limbs. Keep her gaze to the right, gate sign 9, bag, coffee and sunset.
+
+### [35](35-benches_cabins_diamonds.png)
+
+Referencias [felicia_campbell.png](canon/felicia_campbell.png)
+
+Wide 16:9 triptych. Edit ONLY left panel. Make her exactly Felicia Campbell from second photo, mature 40-year-old face, long copper waves, white earbuds, gray hoodie over white tank, same water bottle and bench. Preserve center and right panels unchanged.
+
+### [36](36-tres_ciutats_una_mateixa_frequencia.png)
+
+Referencias [ashlee_hill.png](canon/ashlee_hill.png), [sylvia_lai.png](canon/sylvia_lai.png)
+
+Wide 16:9 triptych. Left is EXACT 20 year old adult Ashlee from image two. Short straight ginger pixie, glasses, headphones around neck, freckles, studying at desk. Center leave Nana exactly as is. Right use EXACT young adult Sylvia face in third image, cheek mole, but give her SHORT STRAIGHT undyed natural dark brown pixie hair, absolutely no teal or dye. Keep sunshine smile, white shirt, teddy bear at Barcelona window.
+
+### [43](43-victoria_take_the_lead.png)
+
+Referencias [victoria_ospina.png](canon/victoria_ospina.png)
+
+Tall 9:16. Exact Victoria age 23 from second image, face and natural athletic proportions, dark wavy hair in flying ponytail. Keep red athletic running top, shorts, wristbands and full stride through park gate, white laces.
+
+### [44](44-natalia.png)
+
+Referencias [natalia_kyou_park.png](canon/natalia_kyou_park.png)
+
+Vertical 3:4. Exact Natalia age 34 from second photo including eyes, face, earrings, dark hair with vivid green streaks and green choker. Black tee and jeans. Keep backward glance at bakery window.
+
+### [45](45-aurora_on_the_sofa.png)
+
+Referencias [aurora_swansen.png](canon/aurora_swansen.png)
+
+Landscape 4:3. Match Aurora age 32 in image two, copper hair, freckles, face and gold pendant. White blouse neatly buttoned, black skirt and dark tights. Keep original relaxed pose on teal sofa, fingers naturally resting, shoes on floor.
+
+### [46](46-aurora_by_the_window.png)
+
+Referencias [aurora_swansen.png](canon/aurora_swansen.png)
+
+Wide 16:9. Match Aurora age 32 in second photo, copper hair, freckles, face and gold pendant. White blouse neatly buttoned. Keep her gaze toward ferries, cheek on knuckles, elbow naturally supported by sofa.
+
+### [47](47-gabi_in_focus.png)
+
+Referencias [gabi_wiater.png](canon/gabi_wiater.png)
+
+Tall 9:16. Exact Gabi age 35 from reference two, violet eyes, purple hair and matching facial features. Maintain full length head through shoes, athletic build, black lace top over opaque lining, white shorts and sneakers against wood wall.
+
+### [49](49-grace_in_the_gale.png)
+
+Referencias [erika_czajka.png](canon/erika_czajka.png)
+
+Wide 16:9. Exact Erika age 26 from second photo with her eyes, lips, dark updo, earrings, blue choker and pink satin blouse. Keep expansive windy lake and long skirt blowing right.
+
+### [52a](52a-you_are_beautiful.png)
+
+Referencias [camila_alexander.png](canon/camila_alexander.png)
+
+Vertical 3:4. Replace face and hair with exact Camila Alexander age 35 from second image, short tousled dark pixie, freckles, delicate silver pendant, warm half smile. Keep standing in white T shirt at kitchen doorway.
+
+### [52b](52b-you_are_beautiful.png)
+
+Referencias [camila_alexander.png](canon/camila_alexander.png)
+
+Vertical 3:4. Exact Camila Alexander age 35 from second image. Short tousled dark pixie, warm freckles and tiny silver pendant. Keep her laughing over a little soil in one cupped hand in the park.
+
+### [53a](53a-steady_as_the_line.png)
+
+Referencias [maria_del_pilar_venegas.png](canon/maria_del_pilar_venegas.png)
+
+Tall 9:16. Match exact María del Pilar age 44 in second image, strong jaw, pale grey eyes, dark long straight hair, pearl earrings. Navy jacket and buttoned white blouse. Preserve original framing and action, reviewing papers outside entrance.
+
+### [53b](53b-steady_as_the_line.png)
+
+Referencias [maria_del_pilar_venegas.png](canon/maria_del_pilar_venegas.png)
+
+Tall 9:16. Match exact María del Pilar age 44 in second image, strong jaw, pale grey eyes, dark long straight hair, pearl earrings. Navy jacket and buttoned white blouse. Preserve original framing and action, walking with briefcase down glass corridor, head through shoes.
+
+### [53c](53c-steady_as_the_line.png)
+
+Referencias [maria_del_pilar_venegas.png](canon/maria_del_pilar_venegas.png)
+
+Tall 9:16. Match exact María del Pilar age 44 in second image, strong jaw, pale grey eyes, dark long straight hair, pearl earrings. Navy jacket and buttoned white blouse. Preserve original framing and action, close side view wearing safety glasses and full earmuffs, focused at indoor shooting range.
+
+### [73](73-food_truck_line.png)
+
+Referencias [martha_alvarez.png](canon/martha_alvarez.png), [ferdinand_reyes.png](canon/ferdinand_reyes.png)
+
+Landscape 4:3. Foreground right is EXACT Martha from second reference, match face, smooth black bun, dark green jacket over black, tiny gold cross and crossbody bag. Left behind her EXACT Ferdinand from third image with dark rimmed glasses, salt and pepper stubble, dark suit blue green striped tie. Keep exchanged smiles in food truck line.
+
+### [74](74-uneekwa_en_urbo.png)
+
+Referencias [uneekwa_johnson.png](canon/uneekwa_johnson.png)
+
+Tall 9:16 full length from head to boots. Keep exact face of Uneekwa in image two, braids, dark skin, dimples, olive satin, black denim shorts, green handbag, phone, tall boots. Change her silhouette to narrower hips and slimmer naturally toned legs, proportional to shoulders, realistic relaxed walking stride.
+
+### [75](75-ulla_in_the_hall.png)
+
+Referencias [ulla_lind.png](canon/ulla_lind.png)
+
+Vertical 3:4. Exact Ulla Lind age 38 from second reference including face proportions, hazel eyes and lip stud. Keep damp wavy hair, soft half smile, oversized gray hoodie and hallway of first picture.
+
+### [76](76-six_stories_one_room.png)
+
+Referencias [brittany_summers.png](canon/brittany_summers.png), [felicia_campbell.png](canon/felicia_campbell.png), [martha_alvarez.png](canon/martha_alvarez.png)
+
+Landscape 4:3 mosaic exactly 3 columns and 2 rows. Top left replace with exact Brittany from second photo, long loose blonde hair, freckles, same floral dress and trench coat holding hat. Top center exact 40 year old Felicia from third photo with long loose copper waves gray hoodie and earbud. Bottom left exact Martha from fourth photo, smooth black bun, defined brows, dark green jacket and gold cross. Preserve other three panels exactly as first image including both children in bottom right.
+
+### [77](77-a_quiet_kindness.png)
+
+Referencias [brittany_summers.png](canon/brittany_summers.png), [thomas_bauer.png](canon/thomas_bauer.png)
+
+Landscape 4:3. Replace BOTH people. Left EXACT Brittany from second photo, long blonde hair, freckles, straw hat, yellow and green floral dress, tiny collarbone tattoo. Right EXACT Black man Thomas Bauer age 52 from third photo, short curly black hair, trimmed gray beard, medium solid build 200 pounds at 5ft11, purple polo. Keep exchanging glances at cafe table, cups and lowering his phone.
+
+### [78](78-enough_sun_to_share.png)
+
+Referencias [felicia_campbell.png](canon/felicia_campbell.png), [gabriel_moreno.png](canon/gabriel_moreno.png)
+
+Landscape 4:3. Replace woman left with EXACT 40 year old Felicia from second photo, long loose copper waves, white earbud, gray open hoodie and tank, offering bottle. Replace male cyclist right with EXACT 52 year old Gabriel in third photo, broad face, very short black hair, clean shaven, white polo, winded but smiling gratefully, bicycle helmet tipped back.
+
+### [79](79-a_little_more_welcome.png)
+
+Referencias [uneekwa_johnson.png](canon/uneekwa_johnson.png), [charly_manos.png](canon/charly_manos.png)
+
+Wide 16:9. Woman on left has exact face of Uneekwa in photo two. Reduce hip width and thigh volume clearly to a narrower proportional build with lean naturally shaped legs. Same black denim shorts, olive blouse, tall boots. Preserve exchanged wave with man in brown hoodie, walking across crosswalk.
+
+Wide horizontal 16:9. Change ONLY the head of the man on the right, matching Charly Manos in second image, mature 50 years old, visibly graying dark hair and salt and pepper stubble, crow’s feet, smiling warmly looking at the woman. Keep his brown hoodie and raised hand waving. Leave the woman completely unchanged with same slim legs and narrow hips. Preserve street, framing and distance.
+
+### [81](81-juliana_there_you_were.png)
+
+Referencias [juliana_schultz.png](canon/juliana_schultz.png)
+
+Vertical 3:4. Match the exact adult Juliana Schultz of second image, youthful diamond face, freckles, gray eyes and straight brown hair, asymmetrical black one shoulder top and worn jeans. Keep one shoulder against wall, chin lifted, blurred people moving behind.
+
+### [86](86-your_own_weather.png)
+
+Referencias [ashlee_hill.png](canon/ashlee_hill.png)
+
+Vertical 3:4. Replace her with the exact 20 year old adult Ashlee of second image. Short straight choppy ginger pixie, freckles, her glasses, youthful angular features and her worn leather jacket. Keep half smile, standing turned in doorway, one natural hand on door frame, no headphones.
+
+### [87](87-ashlee_exactly_who_you_are.png)
+
+Referencias [ashlee_hill.png](canon/ashlee_hill.png)
+
+Tall 9:16 full length head to boots. Exact 20 year old adult Ashlee from second reference standing in doorway, serious, short straight ginger pixie, glasses, freckles, worn black leather jacket, ripped jeans and boots. No headphones on her. Preserve dorm room and hands in pockets.

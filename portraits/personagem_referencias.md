@@ -2,7 +2,7 @@
 
 Revisión de [stories.tex](../stories.tex#L302) y de las 72 canciones incluidas en la parte Portraits. Los siete temas del capítulo anterior se presentan aparte. El número de orden sigue [la propuesta de retratos](../portraits/proposal.md).
 
-**23 con referencia directa · 2 con coincidencia alta · 1 posible · 3 de contexto · 17 arquetipos · 26 sin identificación suficiente**
+**23 con referencia directa · 2 con coincidencia alta · 3 de contexto · 17 arquetipos · 27 sin identificación suficiente**
 
 Cada canción cuenta una vez por la evidencia más sólida. En los retratos colectivos el grado puede variar según la persona. Una referencia directa puede venir de la letra, un encabezado de estrofa, las notas o una etiqueta de personaje. Cuando solo figura el nombre de pila, se exige además respaldo en las escenas o en el contexto del grupo. La coincidencia alta es una atribución interpretativa. Las menciones al autor o al intérprete por sí solas se excluyen.
 
@@ -24,7 +24,7 @@ Cada canción cuenta una vez por la evidencia más sólida. En los retratos cole
 | 4 | [311](../stories.tex#L311) | [Neon Shutter // Only Herself](../wyomee/neon_shutter_only_herself.tex) | Arquetipo | — | — | El autor confirma que es un arquetipo sin personaje específico. |
 | 5 | [312](../stories.tex#L312) | [Copper In The Pines](../wyomee/copper_in_the_pines.tex) | Arquetipo | — | — | El autor confirma que es un arquetipo sin personaje específico. |
 | 6 | [313](../stories.tex#L313) | [Saffron Roof Smile](../chlewey/saffron_roof_smile.tex) | Directa | Zelma Lobe | L97, S569 y 586 | Nombre completo en la letra y etiqueta. Sombrero, rizos, aretes y falda de flores. |
-| 7 | [314](../stories.tex#L314) | [Blue Wall Grace](../chlewey/blue_wall_grace.tex) | Directa | Vivian Chiara (Vianchi) · también Irina Khan (alta) y Valeria Hurtado (posible) | L27, 63 y 94, S17, 566 y 583 | Vianchi figura en la letra. La primera mujer coincide con Irushi por la pared azul, cabello rojo oscuro, aros y gafas violetas. La segunda se llama Valeria, pero faltan el apellido y una escena inequívoca. |
+| 7 | [314](../stories.tex#L314) | [Blue Wall Grace](../chlewey/blue_wall_grace.tex) | Directa | Vivian Chiara (Vianchi) · también Irina Khan (alta) y Valeria Hurtado (confirmada) | L27, 63 y 94, S17, 566 y 583 | Vianchi figura en la letra. La primera mujer coincide con Irushi por la pared azul, cabello rojo oscuro, aros y gafas violetas. El autor confirma que la segunda es Valeria Hurtado. |
 | 8 | [315](../stories.tex#L315) | [Purple Under Dye](../temp/purple_under_dye.tex) | Sin vínculo | — | — | Sin nombre, alias o conjunto de detalles que identifique a un personaje del libro. |
 | 9 | [316](../stories.tex#L316) | [Carolina by Gate 9](../dvigitt/carolina_by_gate_9.tex) | Directa | Carolina Müller Roa | P82 | Nombre en notas y etiqueta. Puerta de embarque y sala de espera. |
 | 10 | [317](../stories.tex#L317) | [Five Small Scenes](../rataflechera/five_small_scenes.tex) | Directa | Ágata García (AgGirl) | L56, S33, 116, 140, 157 y 244 | Agata y cinco motivos en orden: peluche, montañas, elfa en la nieve, parque infantil y encaje negro. |
@@ -99,7 +99,7 @@ Cada canción cuenta una vez por la evidencia más sólida. En los retratos cole
 | 59 | [390](../stories.tex#L390) | [Fallen Messenger](../temp/fallen_messenger.tex) | Sin vínculo | — | — | Sin nombre, alias o conjunto de detalles que identifique a un personaje del libro. |
 | 60 | [391](../stories.tex#L391) | [Fallen Messenger](../temp/fallen_messenger_2.tex) | Sin vínculo | — | — | Sin nombre, alias o conjunto de detalles que identifique a un personaje del libro. |
 | 61 | [392](../stories.tex#L392) | [Ute Där Vinden Vänder](../temp/ute_dar_vinden_vander.tex) | Sin vínculo | — | — | Sin nombre, alias o conjunto de detalles que identifique a un personaje del libro. |
-| 62 | [393](../stories.tex#L393) | [Zelma in the Mist](../chlewey/zelma_in_the_mist.tex) | Posible | Zelma Lobe | L97, S569 y 586 | Solo aparece el nombre Zelma. Las ruinas, la niebla y el abrigo se apartan de las dos escenas conocidas. |
+| 62 | [393](../stories.tex#L393) | [Zelma in the Mist](../chlewey/zelma_in_the_mist.tex) | Sin vínculo | — | — | El autor confirma que esta Zelma es distinta de Zelma Lobe de la entrada 6. |
 | 63 | [394](../stories.tex#L394) | [Crimson Wall Portrait](../chlewey/crimson_wall_portrait.tex) | Sin vínculo | — | alt scenes E23 | Motivos de ojos rojos y estética de estudio en un prompt sin asignación individual. |
 | 64 | [395](../stories.tex#L395) | [Moonstone Veil](../chlewey/moonstone_veil.tex) | Sin vínculo | — | — | Sin nombre, alias o conjunto de detalles que identifique a un personaje del libro. |
 | 65 | [396](../stories.tex#L396) | [Brass Eyed Siren](../temp/brass_eyed_siren.tex) | Sin vínculo | — | alt scenes B34, S16 y 211 | Las gafas y la estética steampunk se repiten en varios prompts. No bastan para atribuir el tema a Depi. |
