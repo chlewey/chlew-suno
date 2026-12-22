@@ -26,6 +26,7 @@
 \contentsline {section}{Från Stockholm till Punta Espada}{27}{}%
 \contentsline {section}{Mörkret i Punta Espada}{28}{}%
 \contentsline {section}{En julio salimos}{29}{}%
+\contentsline {section}{Berätta allt}{30}{}%
 \contentsline {chapter}{\chapternumberline {3}French}{31}{}%
 \contentsline {section}{Je hais}{32}{}%
 \contentsline {section}{Je hais}{33}{}%
@@ -298,6 +299,25 @@
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
+\xpg@aux {}{english}
+\contentsline {section}{\textjapanese {二つの海の太刀（ふたつのうみのたち）} (Futatsu no umi no tachi)}{134}{}%
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
+\xpg@aux {}{english}
+\xpg@aux {}{japanese}
 \xpg@aux {}{english}
 \contentsline {chapter}{\chapternumberline {11}Middle East \& Africa}{135}{}%
 \contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{136}{}%

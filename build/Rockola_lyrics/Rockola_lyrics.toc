@@ -176,6 +176,7 @@
 \contentsline {section}{Marcela, I Choose You}{163}{}%
 \contentsline {section}{Allison, I Love You}{164}{}%
 \contentsline {section}{Juliana, There You Were}{165}{}%
+\contentsline {section}{April's Fool, in December}{166}{}%
 \contentsline {part}{\partnumberline {IV}Essays}{167}{}%
 \contentsline {chapter}{\chapternumberline {12}Debates, Satires \& Systems}{171}{}%
 \contentsline {section}{Cut Me Loose}{172}{}%
@@ -212,51 +213,55 @@
 \contentsline {section}{The Wrong Map}{207}{}%
 \contentsline {section}{Time to Stop}{208}{}%
 \contentsline {section}{Ripping the Page}{209}{}%
-\contentsline {chapter}{\chapternumberline {14}Confessions \& Small Defeats}{211}{}%
-\contentsline {section}{Je hais}{212}{}%
-\contentsline {section}{Je hais}{213}{}%
-\contentsline {section}{La haine que je te dois}{214}{}%
-\contentsline {section}{Siento}{215}{}%
-\contentsline {section}{Lluvia En Tu Mirada}{216}{}%
-\contentsline {section}{Still Unfinished}{217}{}%
-\contentsline {section}{No Excuse}{218}{}%
-\contentsline {section}{Your Role}{220}{}%
-\contentsline {section}{A Mind That Craves Novelty}{221}{}%
-\contentsline {section}{The Last Waltz of the Northern}{222}{}%
-\contentsline {section}{Migrant Echoes}{223}{}%
-\contentsline {section}{Siento}{224}{}%
-\contentsline {section}{Those Kinds of Crushes}{225}{}%
-\contentsline {section}{Wrong Head, Wrong Call}{226}{}%
-\contentsline {chapter}{\chapternumberline {15}Life Stories in Rock}{227}{}%
-\contentsline {section}{Every Little Letter}{228}{}%
-\contentsline {section}{The Questions Kept On Shaping}{229}{}%
-\contentsline {section}{Havana-Bound}{230}{}%
-\contentsline {section}{Three Notebooks}{231}{}%
-\contentsline {section}{Leading the Jump}{232}{}%
-\contentsline {section}{Parked Outside the Classroom}{233}{}%
-\contentsline {section}{Bogotá Cathedral}{234}{}%
-\contentsline {section}{Två år på Söder}{235}{}%
-\contentsline {section}{Between Buffalo and Boston}{236}{}%
-\contentsline {section}{Static on the Radio}{237}{}%
-\contentsline {section}{The Jingle Before the Words}{238}{}%
-\contentsline {section}{A Borrowed Time}{239}{}%
-\contentsline {section}{Parked Beside the Door}{240}{}%
-\contentsline {section}{The Bridge Before I Named It}{241}{}%
-\contentsline {section}{The Harbour Changed Its Flag}{242}{}%
-\contentsline {section}{Die hawe ka verander van vlag}{243}{}%
-\contentsline {section}{Where the Mona-Mona Ran}{244}{}%
-\contentsline {section}{En julio salimos}{245}{}%
-\contentsline {section}{I Keep the Fire}{246}{}%
-\contentsline {chapter}{\chapternumberline {16}Playful Escapes \& Candy Rock Parades}{247}{}%
-\contentsline {section}{Candy Rock Day}{248}{}%
-\contentsline {section}{Rainbow Candy Parade}{249}{}%
-\contentsline {section}{Peter City Walk}{250}{}%
-\contentsline {section}{Pastel Dream}{251}{}%
-\contentsline {section}{Where the Gentle Things Begin}{252}{}%
-\contentsline {section}{Keep On Rolling}{253}{}%
-\contentsline {section}{Window Seat}{254}{}%
-\contentsline {section}{Kimi sela}{255}{}%
-\contentsline {section}{Live Light, Love Loud}{256}{}%
-\contentsline {section}{Croc song}{257}{}%
-\contentsline {section}{Give Me a Tuesday}{258}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{259}{}%
+\contentsline {section}{What Do I Want?}{210}{}%
+\contentsline {chapter}{\chapternumberline {14}Confessions \& Small Defeats}{213}{}%
+\contentsline {section}{Je hais}{214}{}%
+\contentsline {section}{Je hais}{215}{}%
+\contentsline {section}{La haine que je te dois}{216}{}%
+\contentsline {section}{Siento}{217}{}%
+\contentsline {section}{Lluvia En Tu Mirada}{218}{}%
+\contentsline {section}{Still Unfinished}{219}{}%
+\contentsline {section}{No Excuse}{220}{}%
+\contentsline {section}{Your Role}{222}{}%
+\contentsline {section}{A Mind That Craves Novelty}{223}{}%
+\contentsline {section}{The Last Waltz of the Northern}{224}{}%
+\contentsline {section}{Migrant Echoes}{225}{}%
+\contentsline {section}{Siento}{226}{}%
+\contentsline {section}{Those Kinds of Crushes}{227}{}%
+\contentsline {section}{Wrong Head, Wrong Call}{228}{}%
+\contentsline {section}{Comfort}{229}{}%
+\contentsline {chapter}{\chapternumberline {15}Life Stories in Rock}{231}{}%
+\contentsline {section}{Every Little Letter}{232}{}%
+\contentsline {section}{The Questions Kept On Shaping}{233}{}%
+\contentsline {section}{Havana-Bound}{234}{}%
+\contentsline {section}{Three Notebooks}{235}{}%
+\contentsline {section}{Leading the Jump}{236}{}%
+\contentsline {section}{Parked Outside the Classroom}{237}{}%
+\contentsline {section}{Bogotá Cathedral}{238}{}%
+\contentsline {section}{Två år på Söder}{239}{}%
+\contentsline {section}{Between Buffalo and Boston}{240}{}%
+\contentsline {section}{Static on the Radio}{241}{}%
+\contentsline {section}{The Jingle Before the Words}{242}{}%
+\contentsline {section}{A Borrowed Time}{243}{}%
+\contentsline {section}{Parked Beside the Door}{244}{}%
+\contentsline {section}{The Bridge Before I Named It}{245}{}%
+\contentsline {section}{The Harbour Changed Its Flag}{246}{}%
+\contentsline {section}{Die hawe ka verander van vlag}{247}{}%
+\contentsline {section}{Where the Mona-Mona Ran}{248}{}%
+\contentsline {section}{En julio salimos}{249}{}%
+\contentsline {section}{I Keep the Fire}{250}{}%
+\contentsline {section}{Every Other Christmas}{251}{}%
+\contentsline {chapter}{\chapternumberline {16}Playful Escapes \& Candy Rock Parades}{253}{}%
+\contentsline {section}{Candy Rock Day}{254}{}%
+\contentsline {section}{Rainbow Candy Parade}{255}{}%
+\contentsline {section}{Peter City Walk}{256}{}%
+\contentsline {section}{Pastel Dream}{257}{}%
+\contentsline {section}{Where the Gentle Things Begin}{258}{}%
+\contentsline {section}{Keep On Rolling}{259}{}%
+\contentsline {section}{Window Seat}{260}{}%
+\contentsline {section}{Kimi sela}{261}{}%
+\contentsline {section}{Live Light, Love Loud}{262}{}%
+\contentsline {section}{Croc song}{263}{}%
+\contentsline {section}{Give Me a Tuesday}{264}{}%
+\contentsline {section}{Christmas on the Eve}{265}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{267}{}%

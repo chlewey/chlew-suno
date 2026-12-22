@@ -52,30 +52,32 @@
 \contentsline {section}{What I'm Allowed to Need}{55}{}%
 \contentsline {section}{A Body Without a Name}{56}{}%
 \contentsline {section}{Longing Is Safe}{57}{}%
-\contentsline {chapter}{\chapternumberline {4}The self}{59}{}%
-\contentsline {section}{Temblando}{60}{}%
-\contentsline {section}{Vulnerable}{61}{}%
-\contentsline {section}{The Loaded Mind}{62}{}%
-\contentsline {section}{Modo Pararrayos}{63}{}%
-\contentsline {section}{Lightning Rod Mode}{64}{}%
-\contentsline {section}{Multiply the Delay}{65}{}%
-\contentsline {section}{The Fault in Your Character}{66}{}%
-\contentsline {section}{The Wrong Map}{67}{}%
-\contentsline {section}{Time to Stop}{68}{}%
-\contentsline {section}{Entre mundos}{69}{}%
-\contentsline {section}{Used to Say}{71}{}%
-\contentsline {section}{Buscando culpables}{72}{}%
-\contentsline {section}{Kvar i mig}{73}{}%
-\contentsline {section}{Se Acabó la Discusión}{74}{}%
-\contentsline {section}{Soledad y Compañía}{75}{}%
-\contentsline {section}{Let You Sit With Me}{76}{}%
-\contentsline {section}{The Quiet Tongue}{77}{}%
-\contentsline {section}{Too Smart for Your Own Good}{78}{}%
-\contentsline {section}{Espectador de mi propia vida}{79}{}%
-\contentsline {section}{Ask Where He Got Stuck}{80}{}%
-\contentsline {chapter}{\chapternumberline {5}Extra stuff}{81}{}%
-\contentsline {section}{Writing Ain't Easy}{82}{}%
-\contentsline {section}{Weather and Memory}{83}{}%
-\contentsline {section}{I Want That Somehow}{84}{}%
-\contentsline {section}{Vòli Aquò}{85}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{87}{}%
+\contentsline {section}{What Do I Want?}{58}{}%
+\contentsline {section}{Comfort}{60}{}%
+\contentsline {chapter}{\chapternumberline {4}The self}{61}{}%
+\contentsline {section}{Temblando}{62}{}%
+\contentsline {section}{Vulnerable}{63}{}%
+\contentsline {section}{The Loaded Mind}{64}{}%
+\contentsline {section}{Modo Pararrayos}{65}{}%
+\contentsline {section}{Lightning Rod Mode}{66}{}%
+\contentsline {section}{Multiply the Delay}{67}{}%
+\contentsline {section}{The Fault in Your Character}{68}{}%
+\contentsline {section}{The Wrong Map}{69}{}%
+\contentsline {section}{Time to Stop}{70}{}%
+\contentsline {section}{Entre mundos}{71}{}%
+\contentsline {section}{Used to Say}{73}{}%
+\contentsline {section}{Buscando culpables}{74}{}%
+\contentsline {section}{Kvar i mig}{75}{}%
+\contentsline {section}{Se Acabó la Discusión}{76}{}%
+\contentsline {section}{Soledad y Compañía}{77}{}%
+\contentsline {section}{Let You Sit With Me}{78}{}%
+\contentsline {section}{The Quiet Tongue}{79}{}%
+\contentsline {section}{Too Smart for Your Own Good}{80}{}%
+\contentsline {section}{Espectador de mi propia vida}{81}{}%
+\contentsline {section}{Ask Where He Got Stuck}{82}{}%
+\contentsline {chapter}{\chapternumberline {5}Extra stuff}{83}{}%
+\contentsline {section}{Writing Ain't Easy}{84}{}%
+\contentsline {section}{Weather and Memory}{85}{}%
+\contentsline {section}{I Want That Somehow}{86}{}%
+\contentsline {section}{Vòli Aquò}{87}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{89}{}%

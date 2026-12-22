@@ -14,6 +14,7 @@
  - what's the fun in it
  - it was right
  - architect of connections
+ - comfort
 
 ### Adapted by IA
  - urban signal -- addapted by Grok from *dreaming is cheap* by tightening meter
@@ -111,6 +112,10 @@
  - the long way through the trees -- ChatGPT; Leena Vix (Eileen Victoria), from the city, forest and notebook scenes in *personagem.xlsm*; Swedish vispop
  - three and then two -- ChatGPT; Denisse Pietro (Depi), from the courtyard, poolside, lakeside and stone staircase scenes in *personagem.xlsm*; Cuban Latin jazz
  - your side of the phone -- ChatGPT; April Moon (aprlmoon), from the patio phone call, red teacup, river docks and hillside scenes in *personagem.xlsm*; piano pop ballad
+ - find me first -- ChatGPT; Berenice Jacobsen (Braja), from *personagem.xlsm* (Scenes rows 14, 64, 352, 372–373; personalities row 9); the friendship, the move and the photographs are imagined; contemporary R&B
+ - hold still, hold me -- ChatGPT; Dolores Llinás (Dolllie), from *personagem.xlsm* (personalities row 16; Scenes rows 190, 290, 291, 386, 387); the performance and the couple's private life are imagined; bolero pop
+ - when i sing your part -- ChatGPT; Lidzia (Lidia Sidorov), from *personagem.xlsm* (personalities row 17; Scenes rows 292, 293, 295); the summer romance and the lovers' duet are imagined; Russian folk ballad in English
+ - who do i tell about you? -- ChatGPT; Nathaly Moore (Namora), from *personagem.xlsm* (Scenes rows 163, 179, 183: purple couch, birthday candles, waterfront); the friendship and unspoken crush are imagined; acoustic bedroom pop
 
 #### Suno, based on portrait prompts
  - your own weather, ashlee exactly who you are -- portraits of Ashlee Hill (Encounters), by Suno from Stable Diffusion portrait prompts; ash blonde daydream -- portrait of Mirabeau "Beau" Voigt; juliana there you were -- portrait of Juliana Schultz (characters from *personagem.xlsm*, see `personajes_pendientes_escenas_sfw*.md`)
@@ -244,7 +249,7 @@ _(none)_
  - there you are, the eighteen-year and mary shelley, one steps wide, caldo de costilla, rainy landing, none of his business, ay señora, still walking bocagrande, algo más callado, no marines -- ChatGPT, bonus songs from *Ricochets* chapters 2, 3, 9, 12, 17, 18, 19 and 21 (see Ricochets)
 
 #### DeepSeek, based on source material
- - the return of roosevelt (series of eight, 1914-1917; first part is the summary (1914/1917), *summer of 1914* is mistitled *summer of 2014* on Suno: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
+ - the return of roosevelt (series of twelve, 1914-1917; the last four, *the politics of neutrality*, *private enterprise and the lusitania*, *roostvelt is back* and *american aviation and the outcome of the war*, still to be placed in the sequence; first part is the summary (1914/1917), *summer of 1914* is mistitled *summer of 2014* on Suno: *the conversation begins*, *aviation and the political opening*, *the meeting of june 29, 1914*, *summer of 2014*, *wilson*, *the industrialist's choice*, *the prophecy of attrition*) -- DeepSeek, ongoing, from an alternate history by Carlos Thompson co-written with ChatGPT (Archibald Butt, Astor, 1914)
  - lines not crossed
  - shoulders
  - first train running -- with structural instructions, narrowed themes and tone by Carlos Thompson
@@ -317,6 +322,12 @@ _(none)_
  - in private -- ChatGPT from *In Private* (2026-06-27); Gabi and Claire over a bottle, #gabriele-wiater, #claire-jones
  - sugar baby-sitter -- ChatGPT from the vignette *Sugar Baby-Sitter* (2021-06-23), Sylvia's voice, #sylvia-lai
  - two redheads -- ChatGPT from *Two Redheads* (2026-12-02); Claire and Aurora in Usaquén, #claire-jones
+ - christmas on the eve -- ChatGPT from Claire's Christmas Eve (2021-12-24, Mayfair, London), close third person following Claire, #claire-jones; Britpop
+ - every other christmas -- ChatGPT from Claire's Christmas in London and Cardiff (2025-12-24/26) as outlined by Carlos Thompson, #claire-jones; Cool Cymru
+ - the christmas stays -- ChatGPT from the planned Christmas road trip in South Wales (2026-12-23/29; castles and stops still open), following Claire, #claire-jones; winter folk-pop
+ - al toque pero con tacto -- ChatGPT from `input/incheon.txt` (Susana in Incheon and aboard Tucanito, 2024-06-08 and 2024-06-10); Spanish (Buenos Aires voseo); rock nacional, blues funk
+ - berätta allt -- ChatGPT from `input/wrong-call.txt` (Erika on friendship and watching); Swedish indie pop, #erika-czajka
+ - i'll take the pots -- ChatGPT from `input/wrong-call.txt` (Thomas in Clapham, 2023-06-03, between Vicky and Erika); acoustic soul
 
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
@@ -398,6 +409,7 @@ _(none)_
  - aire prestado -- lyrics by ChatGPT from Carlos Thompson's 1990? short story *Selenita*; Rodríguez, a Moon-born traveler; trip-hop
  - cincuenta metros de sol -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *En Punta*; the young restaurant worker; Caribbean funk
  - en julio salimos -- lyrics by ChatGPT from Carlos Thompson's 1991 short story *Atrapados*; Krolen and an ensemble, Swedish, English and Spanish; multilingual chamber rock
+ - futatsu no umi no tachi (二つの海の太刀), romance de la espada de los dos mares -- ChatGPT, original lyrics from Carlos Thompson's alternate-history scenario (Re-creations project, compiled in *The Opening of the Pacific: Indigenous navigation, Japanese commerce and the encounter with Iberia, c. 1300–1543*): a ceremonial Japanese sword through Mesoamerica, Santo Domingo and Seville; kōwakamai chant in Japanese and a Spanish romance
  - tres minutos -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *Contra el León*; Sergeant Scott; noir jazz
  - la maleta sin hacer -- lyrics by ChatGPT from Carlos Thompson's 1992 short story *En un verano*; the two travelers in the car; nocturnal pop ballad
  - el manantial -- lyrics by ChatGPT from Carlos Thompson's 1994 short story *Heidi*; Eliana from her diary's fables and the narrator from his own diary; chamber-pop duet
@@ -429,6 +441,7 @@ _(none)_
  - parked beside the door -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
  - the bridge before i named it -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
  - october calls -- from Claude-produced excerpts of *A Life in World Events*, narrating different events
+ - damn that comfort -- adapted by ChatGPT from *comfort* (Spanish original) into English; Appalachian country blues
 
 ### Christmas Carols
  - celebrate the child -- on Santa, the Wise Men, and Befana
@@ -441,6 +454,8 @@ _(none)_
  - joseph, bring us close to jesus -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Joseph
  - by the grace of your holy -- From *Novena de Aguinaldos*, using Claude translation into KJV-style English of the prayer to Jesus
  - keep the candles lit, yo prendo mi vela también, candle night -- one prompt by Carlos Thompson (2026-12-11, a chamber rock on celebrating Christmas as tradition and culture despite disbelief: candle night, buñuelos and natillas, the manger, the novenas, Papá Noel, family, gifts); three lyricists: Claude (English), ChatGPT (Spanish), Suno (*Candle Night*; English lyrics as intended, although Suno's style prompt says "Spanish-language", an extrapolation from the prompt)
+ - the skies are bright, the shepherds' song -- lyrics by Suno following detailed instructions by Carlos Thompson (the nativity: shepherds, the donkey, the star; pastoral folk ballad and acoustic hip-hop)
+ - april's fool, in december -- lyrics by Suno based on a prompt by Carlos Thompson (*Día de los Inocentes*, 28 December); theatrical gothic metal
 
 ### Other sources
  - the ghost of you -- *Despertar*, text by Carlos Thompson (chlewey.net/scripts/despertar); see also *al despertar*
@@ -464,6 +479,7 @@ _(none)_
  - make a harbor in your room & a borrowed beat -- a prompt written for Gemini Notebook about genre purism
  - sunbeam loaf -- written by Suno from a photo of a cat
  - ask where he got stuck -- lyrics by Suno from a conversation with ChatGPT about Carlos Thompson himself (how to talk with him); deep-house ballad
+ - what do i want? -- lyrics by ChatGPT, from a conversation with ChatGPT about drawing a blank when asked for New Year's resolutions; garage rock
 
 ### Independent
  - lo vièlh que soi, wrong head wrong call, sidechain -- lyrics by Suno on specific prompts by Carlos Thompson (Occitan symphonic ballad; garage-punk; instrumental)
