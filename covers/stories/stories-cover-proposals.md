@@ -24,6 +24,12 @@ A warm, candlelit overhead still-life photograph on a dark wooden table: a West 
 
 A stately overhead photograph on a polished colonial courthouse table: an ornate royal crown resting atop an open parliamentary charter with elegant handwritten script, a white quill pen and a red wax seal beside it. Warm brass candlelight and deep red velvet cloth beneath the crown add ceremonial richness. Behind the table, out of focus through a tall window, a wide tidewater river is visible under soft daylight, evoking a Williamsburg-style colonial setting. No flag or banner imagery anywhere in the frame. Photorealistic still life, warm wood tones, brass and velvet textures, dignified and formal mood, shallow depth of field. A small engraved title reading "KINGDOM OF COLUMBIA" along the bottom edge. Square 1:1 aspect ratio.
 
+## The Opening of the Pacific
+
+`covers/stories/the-opening-of-the-pacific`
+
+An overhead photograph of a large unrolled hand-drawn sea chart of the Pacific on weathered rice paper, with fine ink currents, star-path lines and tiny island marks, lying on dark lacquered wood. Across the chart lies a Japanese ceremonial tachi in a black lacquer scabbard with a faded silk cord, its pale steel showing a hand's width at the hilt; beside it a small lacquered box open to show raw silk, a woven reed navigation stick-chart of knotted shells, a curved obsidian blade, and a pair of simple iron Spanish spurs. A biwa plectrum rests on the chart's edge. Soft warm window light from one side, quiet and ceremonial, aged paper, lacquer and metal textures. Photorealistic still life, shallow depth of field. No people, portraits, faces or flags anywhere in the frame. A small engraved title reading "THE OPENING OF THE PACIFIC" along the bottom edge. Square 1:1 aspect ratio.
+
 ## British Louisiana
 
 `covers/stories/british-louisiana`
@@ -125,6 +131,12 @@ A close-up overhead photograph of an open sketchbook page covered in quick, unfi
 `covers/stories/portraits`
 
 A gently angled photograph of a plaster wall covered in an eclectic array of small framed photographs and portraits of different people, softly lit by warm afternoon window light streaming in from one side. No single frame dominates the composition; the arrangement feels lived-in and personal, mismatched frame styles in warm woods and thin brass. Photorealistic interior photography, soft shadows, warm neutral color grading. No text overlay. Square 1:1 aspect ratio.
+
+## Character Scenes
+
+`covers/stories/character-scenes`
+
+An overhead photograph on a long worn wooden table in late afternoon light: a spread of printed spreadsheet pages with pencilled notes in the margins, small cut-out photographs of a rooftop, a forest path, a courtyard and a waterfront, a red teacup with a faint lip mark, a purple velvet cushion corner, a handful of birthday candles, a flowered paper fan with a scarlet belt folded beside it, a vintage film camera, and a pair of headphones with a tangle of cable. Soft warm window light, gentle shadows, a sense of many small private scenes gathered into one tabletop. Photorealistic still life, shallow depth of field. No people, portraits or faces anywhere in the frame. A small engraved title reading "CHARACTER SCENES" along the bottom edge. Square 1:1 aspect ratio.
 
 ## Archetype portraits
 
