@@ -32,52 +32,57 @@
 \contentsline {section}{Bogotá Cathedral}{33}{}%
 \contentsline {section}{History Witnessed Live}{34}{}%
 \contentsline {section}{Life's What Happens}{35}{}%
-\contentsline {chapter}{\chapternumberline {3}Soul and craves}{37}{}%
-\contentsline {section}{No Excuse}{38}{}%
-\contentsline {section}{Irrelevant Conversations}{40}{}%
-\contentsline {section}{A Mind That Craves Novelty}{41}{}%
-\contentsline {section}{Dejándome llevar}{42}{}%
-\contentsline {section}{Stimuli}{43}{}%
-\contentsline {section}{Piel}{44}{}%
-\contentsline {section}{Connection}{45}{}%
-\contentsline {section}{Living Fantasies (electronic)}{46}{}%
-\contentsline {section}{Vueltas y vueltas}{47}{}%
-\contentsline {section}{Mundos internos}{48}{}%
-\contentsline {section}{A Coffee Not Shared}{49}{}%
-\contentsline {section}{Perderme en el anhelo}{50}{}%
-\contentsline {section}{Easy Love}{51}{}%
-\contentsline {section}{Loose}{52}{}%
-\contentsline {section}{Victless Crime}{53}{}%
-\contentsline {section}{¿Qué busco?}{54}{}%
-\contentsline {section}{What I'm Allowed to Need}{55}{}%
-\contentsline {section}{A Body Without a Name}{56}{}%
-\contentsline {section}{Longing Is Safe}{57}{}%
-\contentsline {section}{What Do I Want?}{58}{}%
-\contentsline {section}{Comfort}{60}{}%
-\contentsline {chapter}{\chapternumberline {4}The self}{61}{}%
-\contentsline {section}{Temblando}{62}{}%
-\contentsline {section}{Vulnerable}{63}{}%
-\contentsline {section}{The Loaded Mind}{64}{}%
-\contentsline {section}{Modo Pararrayos}{65}{}%
-\contentsline {section}{Lightning Rod Mode}{66}{}%
-\contentsline {section}{Multiply the Delay}{67}{}%
-\contentsline {section}{The Fault in Your Character}{68}{}%
-\contentsline {section}{The Wrong Map}{69}{}%
-\contentsline {section}{Time to Stop}{70}{}%
-\contentsline {section}{Entre mundos}{71}{}%
-\contentsline {section}{Used to Say}{73}{}%
-\contentsline {section}{Buscando culpables}{74}{}%
-\contentsline {section}{Kvar i mig}{75}{}%
-\contentsline {section}{Se Acabó la Discusión}{76}{}%
-\contentsline {section}{Soledad y Compañía}{77}{}%
-\contentsline {section}{Let You Sit With Me}{78}{}%
-\contentsline {section}{The Quiet Tongue}{79}{}%
-\contentsline {section}{Too Smart for Your Own Good}{80}{}%
-\contentsline {section}{Espectador de mi propia vida}{81}{}%
-\contentsline {section}{Ask Where He Got Stuck}{82}{}%
-\contentsline {chapter}{\chapternumberline {5}Extra stuff}{83}{}%
-\contentsline {section}{Writing Ain't Easy}{84}{}%
-\contentsline {section}{Weather and Memory}{85}{}%
-\contentsline {section}{I Want That Somehow}{86}{}%
-\contentsline {section}{Vòli Aquò}{87}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{89}{}%
+\contentsline {chapter}{\chapternumberline {3}Soul and craves I: Body and appetite}{37}{}%
+\contentsline {section}{A Mind That Craves Novelty}{38}{}%
+\contentsline {section}{Dejándome llevar}{39}{}%
+\contentsline {section}{Stimuli}{40}{}%
+\contentsline {section}{Piel}{41}{}%
+\contentsline {section}{Connection}{42}{}%
+\contentsline {section}{Vueltas y vueltas}{43}{}%
+\contentsline {section}{A Coffee Not Shared}{44}{}%
+\contentsline {section}{Easy Love}{45}{}%
+\contentsline {section}{Loose}{46}{}%
+\contentsline {section}{A Body Without a Name}{47}{}%
+\contentsline {section}{Longing Is Safe}{48}{}%
+\contentsline {chapter}{\chapternumberline {4}Soul and craves II: Wanting, fault and fresh starts}{49}{}%
+\contentsline {section}{No Excuse}{50}{}%
+\contentsline {section}{Irrelevant Conversations}{52}{}%
+\contentsline {section}{Living Fantasies (electronic)}{53}{}%
+\contentsline {section}{Mundos internos}{54}{}%
+\contentsline {section}{Perderme en el anhelo}{55}{}%
+\contentsline {section}{Victless Crime}{56}{}%
+\contentsline {section}{¿Qué busco?}{57}{}%
+\contentsline {section}{What I'm Allowed to Need}{58}{}%
+\contentsline {section}{What Do I Want?}{59}{}%
+\contentsline {section}{Comfort}{61}{}%
+\contentsline {section}{Quiet Reflections}{62}{}%
+\contentsline {section}{Junto a Vos}{63}{}%
+\contentsline {section}{Still I Start}{64}{}%
+\contentsline {section}{A Jury of Skin}{65}{}%
+\contentsline {chapter}{\chapternumberline {5}The self}{67}{}%
+\contentsline {section}{Temblando}{68}{}%
+\contentsline {section}{Vulnerable}{69}{}%
+\contentsline {section}{The Loaded Mind}{70}{}%
+\contentsline {section}{Modo Pararrayos}{71}{}%
+\contentsline {section}{Lightning Rod Mode}{72}{}%
+\contentsline {section}{Multiply the Delay}{73}{}%
+\contentsline {section}{The Fault in Your Character}{74}{}%
+\contentsline {section}{The Wrong Map}{75}{}%
+\contentsline {section}{Time to Stop}{76}{}%
+\contentsline {section}{Entre mundos}{77}{}%
+\contentsline {section}{Used to Say}{79}{}%
+\contentsline {section}{Buscando culpables}{80}{}%
+\contentsline {section}{Kvar i mig}{81}{}%
+\contentsline {section}{Se Acabó la Discusión}{82}{}%
+\contentsline {section}{Soledad y Compañía}{83}{}%
+\contentsline {section}{Let You Sit With Me}{84}{}%
+\contentsline {section}{The Quiet Tongue}{85}{}%
+\contentsline {section}{Too Smart for Your Own Good}{86}{}%
+\contentsline {section}{Espectador de mi propia vida}{87}{}%
+\contentsline {section}{Ask Where He Got Stuck}{88}{}%
+\contentsline {chapter}{\chapternumberline {6}Extra stuff}{89}{}%
+\contentsline {section}{Writing Ain't Easy}{90}{}%
+\contentsline {section}{Weather and Memory}{91}{}%
+\contentsline {section}{I Want That Somehow}{92}{}%
+\contentsline {section}{Vòli Aquò}{93}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{95}{}%

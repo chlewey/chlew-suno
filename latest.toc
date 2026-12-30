@@ -1,46 +1,26 @@
 \xpg@aux {}{english}
 \contentsline {chapter}{Carlos Th}{1}{}%
-\contentsline {section}{The Skies Are Bright}{1}{}%
-\contentsline {section}{The Shepherds' Song}{2}{}%
-\contentsline {section}{What Do I Want?}{4}{}%
-\contentsline {section}{Comfort}{7}{}%
-\contentsline {section}{Damn That Comfort}{9}{}%
-\contentsline {section}{April's Fool, in December}{11}{}%
-\contentsline {chapter}{rataflechera}{15}{}%
-\contentsline {section}{The Christmas Stays}{15}{}%
-\contentsline {section}{Christmas on the Eve}{17}{}%
-\contentsline {section}{Every Other Christmas}{20}{}%
-\contentsline {section}{Berätta allt}{22}{}%
-\contentsline {section}{I'll Take the Pots}{25}{}%
-\contentsline {section}{Al toque pero con tacto}{27}{}%
-\contentsline {chapter}{Gabriel}{31}{}%
-\contentsline {section}{The Return of Roosevelt: The Politics of Neutrality}{31}{}%
-\contentsline {section}{The Return of Roosevelt: Private Enterprise and the Lusitania}{34}{}%
-\contentsline {section}{The Return of Roosevelt: Roostvelt is Back}{37}{}%
-\contentsline {section}{The Return of Roosevelt: American Aviation and the Outcome of the War}{39}{}%
-\contentsline {chapter}{Wyomee Dank}{43}{}%
-\contentsline {section}{\textjapanese {二つの海の太刀（ふたつのうみのたち）} (Futatsu no umi no tachi)}{43}{}%
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\xpg@aux {}{japanese}
-\xpg@aux {}{english}
-\contentsline {section}{Romance de la espada de los dos mares}{45}{}%
-\contentsline {chapter}{Dvigitt}{49}{}%
-\contentsline {section}{When I Sing Your Part}{49}{}%
-\contentsline {section}{Hold Still, Hold Me}{51}{}%
-\contentsline {section}{Who Do I Tell About You?}{54}{}%
-\contentsline {section}{Find Me First}{56}{}%
+\contentsline {section}{Quiet Reflections}{1}{}%
+\contentsline {section}{Junto a Vos}{3}{}%
+\contentsline {section}{Still I Start}{5}{}%
+\contentsline {section}{A Jury of Skin}{7}{}%
+\contentsline {chapter}{rataflechera}{11}{}%
+\contentsline {section}{Ask Me About You}{11}{}%
+\contentsline {section}{Draw It In}{13}{}%
+\contentsline {section}{A Long Gaze}{16}{}%
+\contentsline {section}{The Same Side of the Table}{18}{}%
+\contentsline {chapter}{Gabriel}{21}{}%
+\contentsline {section}{The People Keep the Right}{21}{}%
+\contentsline {section}{The Borrowed Light}{23}{}%
+\contentsline {section}{More Than Mere Belief}{25}{}%
+\contentsline {section}{Whatever Truth May Be}{26}{}%
+\contentsline {chapter}{Wyomee Dank}{29}{}%
+\contentsline {section}{The Secrets of the Sea}{29}{}%
+\contentsline {section}{A Cricket's Big Idea}{32}{}%
+\contentsline {section}{Raven, Keeper of the Park}{35}{}%
+\contentsline {section}{Twenty-Seven, Nice and Prime}{37}{}%
+\contentsline {chapter}{Dvigitt}{41}{}%
+\contentsline {section}{Stuck on Almost}{41}{}%
+\contentsline {section}{The Same Smile Twice}{43}{}%
+\contentsline {section}{Miss Another Bus}{45}{}%
+\contentsline {section}{Why, Are You Asking?}{47}{}%

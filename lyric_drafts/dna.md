@@ -101,11 +101,16 @@
  - stars keep watch
  - croc song
  - the lost ones -- detailed instructions by Carlos Thompson
+ - quiet reflections -- specific prompt by Carlos Thompson; the lyrics were then mapped over a voice-to-instrumental Suno track (new-age style)
+ - junto a vos, still i start -- specific prompt by Carlos Thompson; *Junto a vos* has the chorus rhyme fixed by Claude, *Still I start* is a variant of the same prompt
+ - a jury of skin -- specific prompt by Carlos Thompson
+ - a cricket's big idea, raven keeper of the park, twenty-seven nice and prime -- specific prompts by Carlos Thompson
 
 #### Suno, based on a tweet or a conversation
  - not mind readers -- Suno, from a 2026-12 tweet by Carlos Thompson on X (hyperfocus; indie pop)
  - i want that somehow -- Suno, from part of a conversation with ChatGPT written by Carlos Thompson (a writer who finished a book and asks what comes next)
  - the pickle jar left out -- Suno, from a 2017 phrase by Carlos Thompson, originally a tweet and a meme (home as the fridge you open without asking; singer-songwriter blues)
+ - the people keep the right -- Suno, from a 2024 ChatGPT conversation on the Lady of the Lake quote from Monty Python and the Holy Grail (legitimacy of power); dark satirical hip-hop
 
 #### ChatGPT, based on character scenes
  - give me a tuesday -- ChatGPT; Cat (Caterine Mares), from the beach, Paris, window and rooftop scenes in *personagem.xlsm*; Britpop
@@ -116,6 +121,10 @@
  - hold still, hold me -- ChatGPT; Dolores Llinás (Dolllie), from *personagem.xlsm* (personalities row 16; Scenes rows 190, 290, 291, 386, 387); the performance and the couple's private life are imagined; bolero pop
  - when i sing your part -- ChatGPT; Lidzia (Lidia Sidorov), from *personagem.xlsm* (personalities row 17; Scenes rows 292, 293, 295); the summer romance and the lovers' duet are imagined; Russian folk ballad in English
  - who do i tell about you? -- ChatGPT; Nathaly Moore (Namora), from *personagem.xlsm* (Scenes rows 163, 179, 183: purple couch, birthday candles, waterfront); the friendship and unspoken crush are imagined; acoustic bedroom pop
+ - stuck on almost -- ChatGPT; Kelly Saeli (KSaeli), from *personagem.xlsm* (personajes row 124, Scenes row 576) and the canon portrait; the lifelong friendship and unspoken attraction come from Carlos Thompson's brief; acoustic soul ballad
+ - the same smile twice -- ChatGPT; Catia Novak (Catira One), from *personagem.xlsm* (personajes row 147, Scenes row 28); her husband, children and the narrator's longing come from Carlos Thompson's brief; guitar-pop ballad
+ - miss another bus -- ChatGPT; Odence Arazabal (Odysabal), from *personagem.xlsm* (Scenes rows 505, 507-509: kitchen, autumn park, books, café street); the shared moments and bus rides are imagined; grunge ballad
+ - why, are you asking? -- ChatGPT; Alejandra De Ossa (Ale), María Camila Montes (Mariaca) and Valentina Falla, from the canon portraits and *personagem.xlsm* (personajes rows 135-137); the night out and the half-serious question come from Carlos Thompson's brief, the dialogue is original; candy pop
 
 #### Suno, based on portrait prompts
  - your own weather, ashlee exactly who you are -- portraits of Ashlee Hill (Encounters), by Suno from Stable Diffusion portrait prompts; ash blonde daydream -- portrait of Mirabeau "Beau" Voigt; juliana there you were -- portrait of Juliana Schultz (characters from *personagem.xlsm*, see `personajes_pendientes_escenas_sfw*.md`)
@@ -328,6 +337,10 @@ _(none)_
  - al toque pero con tacto -- ChatGPT from `input/incheon.txt` (Susana in Incheon and aboard Tucanito, 2024-06-08 and 2024-06-10); Spanish (Buenos Aires voseo); rock nacional, blues funk
  - berätta allt -- ChatGPT from `input/wrong-call.txt` (Erika on friendship and watching); Swedish indie pop, #erika-czajka
  - i'll take the pots -- ChatGPT from `input/wrong-call.txt` (Thomas in Clapham, 2023-06-03, between Vicky and Erika); acoustic soul
+ - ask me about you -- ChatGPT, from Sandra Alonso's profile, Claire's assessment, the crew's evaluation of Claire, the berth incident and Jean's growing responsibilities (*In Private*, *La galesa*, *The Berth*); a veteran flight attendant, first person; alternative rock
+ - draw it in -- ChatGPT, from Samuel Foreman's early career and his recollections of planning in Britain and East Africa (dossier and Samuel's notes); Samuel in first person; British folk punk
+ - a long gaze -- ChatGPT, from *A Long Gaze* (original text and narrative adaptation; the narrator addresses Alicia); adult contemporary
+ - the same side of the table -- ChatGPT, from Erika and Natalia's early collaboration, Erika's account of their friction and Samuel's notes on the walk to school; third-person storyteller, the second man left unnamed; country pop ballad
 
 ### Ricochets
  - two bottles of wild turkey -- from the novel *Ricochets* by Carlos Thompson, ch13 flashback (Boynton Beach, 2004-04-19), and the summary *wildturkey.txt*
@@ -410,6 +423,7 @@ _(none)_
  - cincuenta metros de sol -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *En Punta*; the young restaurant worker; Caribbean funk
  - en julio salimos -- lyrics by ChatGPT from Carlos Thompson's 1991 short story *Atrapados*; Krolen and an ensemble, Swedish, English and Spanish; multilingual chamber rock
  - futatsu no umi no tachi (二つの海の太刀), romance de la espada de los dos mares -- ChatGPT, original lyrics from Carlos Thompson's alternate-history scenario (Re-creations project, compiled in *The Opening of the Pacific: Indigenous navigation, Japanese commerce and the encounter with Iberia, c. 1300–1543*): a ceremonial Japanese sword through Mesoamerica, Santo Domingo and Seville; kōwakamai chant in Japanese and a Spanish romance
+ - the secrets of the sea -- ChatGPT, from the alternate-history narrative *The Opening of the Pacific* (the Spanish shipwreck of 1543 and the Japanese acquisition of European technology); sixteenth-century-style English maritime broadside ballad
  - tres minutos -- lyrics by ChatGPT from Carlos Thompson's 1991? short story *Contra el León*; Sergeant Scott; noir jazz
  - la maleta sin hacer -- lyrics by ChatGPT from Carlos Thompson's 1992 short story *En un verano*; the two travelers in the car; nocturnal pop ballad
  - el manantial -- lyrics by ChatGPT from Carlos Thompson's 1994 short story *Heidi*; Eliana from her diary's fables and the narrator from his own diary; chamber-pop duet
@@ -480,6 +494,7 @@ _(none)_
  - sunbeam loaf -- written by Suno from a photo of a cat
  - ask where he got stuck -- lyrics by Suno from a conversation with ChatGPT about Carlos Thompson himself (how to talk with him); deep-house ballad
  - what do i want? -- lyrics by ChatGPT, from a conversation with ChatGPT about drawing a blank when asked for New Year's resolutions; garage rock
+ - more than mere belief, the borrowed light, whatever truth may be -- lyrics by ChatGPT (opening quatrain by Claude), from Carlos Thompson's published Quora answer to a question on whether most evolutionists understand the theory, and the following ChatGPT discussion on faith, epistemic trust and evolution (Dec 2026); indie rock with boom-bap drums
 
 ### Independent
  - lo vièlh que soi, wrong head wrong call, sidechain -- lyrics by Suno on specific prompts by Carlos Thompson (Occitan symphonic ballad; garage-punk; instrumental)
