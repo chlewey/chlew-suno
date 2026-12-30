@@ -21,68 +21,69 @@
 \contentsline {section}{Vor Barcelona (Deutsch)}{24}{}%
 \contentsline {section}{Uks, mis pole lahti}{25}{}%
 \contentsline {section}{Nomad Butterfly}{26}{}%
-\contentsline {section}{Fiona at the Desk}{28}{}%
-\contentsline {section}{Su peccadu meu}{29}{}%
-\contentsline {section}{Lilac-eyed Demon}{30}{}%
-\contentsline {section}{East Rock / The Village}{31}{}%
-\contentsline {section}{Mariain, You Arrive Right on}{32}{}%
-\contentsline {section}{Whiteboard Queen}{33}{}%
-\contentsline {section}{Pilar Venegas}{34}{}%
-\contentsline {section}{Rough Diamond}{35}{}%
-\contentsline {section}{Petrovna // Петровна}{36}{}%
-\contentsline {section}{Kedri Petrovna Kuznetsova}{37}{}%
-\contentsline {section}{Greca Piras}{38}{}%
-\contentsline {section}{Liis Sepp Raising}{39}{}%
-\contentsline {section}{Zahra Moradi}{40}{}%
-\contentsline {section}{Double Register}{41}{}%
-\contentsline {section}{My Quiet Genius}{42}{}%
-\contentsline {section}{Mein blinder Polyhistor}{43}{}%
-\contentsline {section}{Every Step, Every Stripe}{44}{}%
-\contentsline {chapter}{\chapternumberline {4}Character profile: Thomas}{45}{}%
-\contentsline {section}{Thomas, baja del pedestal}{46}{}%
-\contentsline {section}{Thomas}{48}{}%
-\contentsline {section}{Some Things Survive}{49}{}%
-\contentsline {section}{I Understand}{50}{}%
-\contentsline {section}{Detrás del Cóndor}{51}{}%
-\contentsline {section}{Lucía Saw}{52}{}%
-\contentsline {section}{A Line in His Song}{53}{}%
-\contentsline {chapter}{\chapternumberline {5}Character profile: Diana}{55}{}%
-\contentsline {section}{Diana porte sa propre gravité}{56}{}%
-\contentsline {section}{Le Cordon Bleu}{57}{}%
-\contentsline {section}{Diana Moves Cleanly}{58}{}%
-\contentsline {section}{Let It Stay Sweet}{59}{}%
-\contentsline {section}{The Weight of Gravity}{60}{}%
-\contentsline {section}{Eyes from the Dance Floor}{61}{}%
-\contentsline {section}{What's the Fun In it?}{62}{}%
-\contentsline {chapter}{\chapternumberline {6}Character profile: Aurora}{63}{}%
-\contentsline {section}{Hidden Things' Keeper}{64}{}%
-\contentsline {section}{More Honestly Than Hearts}{65}{}%
-\contentsline {section}{Glass on File}{66}{}%
-\contentsline {section}{Terms of the Split}{67}{}%
-\contentsline {section}{Aurora In Bogotá}{68}{}%
-\contentsline {section}{Bogotá Ledger}{69}{}%
-\contentsline {section}{Velvet File Cabinet}{70}{}%
-\contentsline {section}{Aurora in Green}{71}{}%
-\contentsline {section}{Explicit Agreements}{72}{}%
-\contentsline {section}{No Reassessment}{73}{}%
-\contentsline {section}{Clinical Distance}{74}{}%
-\contentsline {section}{Ego-Syntonic}{75}{}%
-\contentsline {section}{The Talk and the Warm}{76}{}%
-\contentsline {section}{Overrated}{77}{}%
-\contentsline {section}{The Lamp Is On}{78}{}%
-\contentsline {section}{My, My—What Do I Mean?}{79}{}%
-\contentsline {section}{The Stories We Bring In}{80}{}%
-\contentsline {section}{A Map of Ties}{81}{}%
-\contentsline {chapter}{\chapternumberline {7}Character profile: Natalia}{83}{}%
-\contentsline {section}{Kyou Park}{84}{}%
-\contentsline {section}{Three Tongues, One Heart}{85}{}%
-\contentsline {section}{Sharp and Sweet}{86}{}%
-\contentsline {section}{Paper Trail Heart}{87}{}%
-\contentsline {section}{Easy to Breath}{88}{}%
-\contentsline {section}{Line in Gold}{89}{}%
-\contentsline {section}{Natalia, Raise the Colors High}{90}{}%
-\contentsline {section}{When I Say Yes}{91}{}%
-\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{92}{}%
+\contentsline {section}{Su peccadu meu}{28}{}%
+\contentsline {section}{Lilac-eyed Demon}{29}{}%
+\contentsline {section}{East Rock / The Village}{30}{}%
+\contentsline {section}{Mariain, You Arrive Right on}{31}{}%
+\contentsline {section}{Whiteboard Queen}{32}{}%
+\contentsline {section}{Pilar Venegas}{33}{}%
+\contentsline {section}{Rough Diamond}{34}{}%
+\contentsline {section}{Petrovna // Петровна}{35}{}%
+\contentsline {section}{Kedri Petrovna Kuznetsova}{36}{}%
+\contentsline {section}{Greca Piras}{37}{}%
+\contentsline {section}{Liis Sepp Raising}{38}{}%
+\contentsline {section}{Zahra Moradi}{39}{}%
+\contentsline {section}{Double Register}{40}{}%
+\contentsline {section}{My Quiet Genius}{41}{}%
+\contentsline {section}{Mein blinder Polyhistor}{42}{}%
+\contentsline {section}{Every Step, Every Stripe}{43}{}%
+\contentsline {section}{Ask Me About You}{44}{}%
+\contentsline {section}{Draw It In}{45}{}%
+\contentsline {chapter}{\chapternumberline {4}Character profile: Thomas}{47}{}%
+\contentsline {section}{Thomas, baja del pedestal}{48}{}%
+\contentsline {section}{Thomas}{50}{}%
+\contentsline {section}{Some Things Survive}{51}{}%
+\contentsline {section}{I Understand}{52}{}%
+\contentsline {section}{Detrás del Cóndor}{53}{}%
+\contentsline {section}{Lucía Saw}{54}{}%
+\contentsline {section}{A Line in His Song}{55}{}%
+\contentsline {chapter}{\chapternumberline {5}Character profile: Diana}{57}{}%
+\contentsline {section}{Diana porte sa propre gravité}{58}{}%
+\contentsline {section}{Le Cordon Bleu}{59}{}%
+\contentsline {section}{Diana Moves Cleanly}{60}{}%
+\contentsline {section}{Let It Stay Sweet}{61}{}%
+\contentsline {section}{The Weight of Gravity}{62}{}%
+\contentsline {section}{Eyes from the Dance Floor}{63}{}%
+\contentsline {section}{What's the Fun In it?}{64}{}%
+\contentsline {chapter}{\chapternumberline {6}Character profile: Aurora}{65}{}%
+\contentsline {section}{Hidden Things' Keeper}{66}{}%
+\contentsline {section}{More Honestly Than Hearts}{67}{}%
+\contentsline {section}{Glass on File}{68}{}%
+\contentsline {section}{Terms of the Split}{69}{}%
+\contentsline {section}{Aurora In Bogotá}{70}{}%
+\contentsline {section}{Bogotá Ledger}{71}{}%
+\contentsline {section}{Velvet File Cabinet}{72}{}%
+\contentsline {section}{Aurora in Green}{73}{}%
+\contentsline {section}{Explicit Agreements}{74}{}%
+\contentsline {section}{No Reassessment}{75}{}%
+\contentsline {section}{Clinical Distance}{76}{}%
+\contentsline {section}{Ego-Syntonic}{77}{}%
+\contentsline {section}{The Talk and the Warm}{78}{}%
+\contentsline {section}{Overrated}{79}{}%
+\contentsline {section}{The Lamp Is On}{80}{}%
+\contentsline {section}{My, My—What Do I Mean?}{81}{}%
+\contentsline {section}{The Stories We Bring In}{82}{}%
+\contentsline {section}{A Map of Ties}{83}{}%
+\contentsline {chapter}{\chapternumberline {7}Character profile: Natalia}{85}{}%
+\contentsline {section}{Kyou Park}{86}{}%
+\contentsline {section}{Three Tongues, One Heart}{87}{}%
+\contentsline {section}{Sharp and Sweet}{88}{}%
+\contentsline {section}{Paper Trail Heart}{89}{}%
+\contentsline {section}{Easy to Breath}{90}{}%
+\contentsline {section}{Line in Gold}{91}{}%
+\contentsline {section}{Natalia, Raise the Colors High}{92}{}%
+\contentsline {section}{When I Say Yes}{93}{}%
+\contentsline {section}{\textkorean {애매한 선} (Blurry Line)}{94}{}%
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
@@ -99,80 +100,80 @@
 \xpg@aux {}{english}
 \xpg@aux {}{korean}
 \xpg@aux {}{english}
-\contentsline {section}{Recalibrate the Space}{93}{}%
-\contentsline {chapter}{\chapternumberline {8}Character profile: Erika}{95}{}%
-\contentsline {section}{Mellan is och hård betong}{96}{}%
-\contentsline {section}{Love's Final Name}{97}{}%
-\contentsline {section}{Lilac in Utrecht}{98}{}%
-\contentsline {section}{Erika in Motion}{99}{}%
-\contentsline {section}{Room for What Is Real}{100}{}%
-\contentsline {section}{Inside Thomas's Orbit}{101}{}%
-\contentsline {section}{Yet In Her Hands}{102}{}%
-\contentsline {section}{The Same Colombia}{103}{}%
-\contentsline {section}{Från Stockholm till Punta Espada}{104}{}%
-\contentsline {section}{Mörkret i Punta Espada}{105}{}%
-\contentsline {section}{Berätta allt}{106}{}%
-\contentsline {chapter}{\chapternumberline {9}Character profile: Vicky}{107}{}%
-\contentsline {section}{Australian Daughter, Colombian Name}{108}{}%
-\contentsline {section}{Tomorrow Morning}{110}{}%
-\contentsline {section}{Sydney to London (Vicky's Theme)}{111}{}%
-\contentsline {section}{Go}{112}{}%
-\contentsline {section}{He Was Attentive}{113}{}%
-\contentsline {section}{Christmas Lights and Toucan Flights}{114}{}%
-\contentsline {section}{Deep Grey Eyes}{115}{}%
-\contentsline {chapter}{\chapternumberline {10}Character profile: Susana}{117}{}%
-\contentsline {section}{Cuando despega la tormenta}{118}{}%
-\contentsline {section}{Minutes Home}{119}{}%
-\contentsline {section}{Every Reason Why}{120}{}%
-\contentsline {section}{Este mar es azul sin disculpa}{121}{}%
-\contentsline {section}{La frazada}{122}{}%
-\contentsline {section}{Vuelvo al sillón}{123}{}%
-\contentsline {section}{Pieza en vuelo}{124}{}%
-\contentsline {section}{La sabana y el cerro}{125}{}%
-\contentsline {section}{El Air Jaguar}{126}{}%
-\contentsline {section}{Ninguno de los dos}{127}{}%
-\contentsline {section}{The Turned Back}{128}{}%
-\contentsline {section}{Al toque pero con tacto}{129}{}%
-\contentsline {chapter}{\chapternumberline {11}Character profile: Claire}{131}{}%
-\contentsline {section}{Beside the Storm}{132}{}%
-\contentsline {section}{Full Semester Data}{133}{}%
-\contentsline {section}{Airport Hotel Bar}{134}{}%
-\contentsline {section}{Two Separate Rooms}{135}{}%
-\contentsline {section}{Tallinn, Standing Still}{136}{}%
-\contentsline {section}{Barcelona Turnaround}{137}{}%
-\contentsline {section}{All Good}{138}{}%
-\contentsline {section}{Seamless}{139}{}%
-\contentsline {section}{Royal Docks}{141}{}%
-\contentsline {section}{Ciudad Prestada}{143}{}%
-\contentsline {section}{Worthy}{145}{}%
-\contentsline {section}{Christmas on the Eve}{146}{}%
-\contentsline {section}{Every Other Christmas}{147}{}%
-\contentsline {section}{The Christmas Stays}{148}{}%
-\contentsline {chapter}{\chapternumberline {12}Character profile: Xumi}{149}{}%
-\contentsline {section}{Call Me Xumi}{150}{}%
-\contentsline {section}{Slow Capital}{151}{}%
-\contentsline {section}{I Learned the Measure}{152}{}%
-\contentsline {section}{Autumn in Barcelona}{153}{}%
-\contentsline {section}{I Chose This Life}{154}{}%
-\contentsline {section}{Open Hearts}{155}{}%
-\contentsline {section}{De igual pra igual}{156}{}%
-\contentsline {section}{Abu Dhabi}{157}{}%
-\contentsline {section}{Not a Favor}{158}{}%
-\contentsline {section}{Founding Footing in Barcelona}{159}{}%
-\contentsline {section}{I Never Wrote the Rules Down}{160}{}%
-\contentsline {section}{We Knew the Terms}{161}{}%
-\contentsline {section}{Dividir a cama}{162}{}%
-\contentsline {chapter}{\chapternumberline {13}Orbits}{163}{}%
-\contentsline {section}{Eyes That Met Their Equal}{164}{}%
-\contentsline {section}{Equals}{165}{}%
-\contentsline {section}{Then There's You}{166}{}%
-\contentsline {section}{Room for Her}{167}{}%
-\contentsline {subsection}{Breakdown}{167}{}%
-\contentsline {section}{Unspoken Rhythm}{168}{}%
-\contentsline {section}{Asleep in His Arms}{169}{}%
-\contentsline {section}{Different Maps}{170}{}%
-\contentsline {section}{Watching the Play}{171}{}%
-\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{172}{}%
+\contentsline {section}{Recalibrate the Space}{95}{}%
+\contentsline {chapter}{\chapternumberline {8}Character profile: Erika}{97}{}%
+\contentsline {section}{Mellan is och hård betong}{98}{}%
+\contentsline {section}{Love's Final Name}{99}{}%
+\contentsline {section}{Lilac in Utrecht}{100}{}%
+\contentsline {section}{Erika in Motion}{101}{}%
+\contentsline {section}{Room for What Is Real}{102}{}%
+\contentsline {section}{Inside Thomas's Orbit}{103}{}%
+\contentsline {section}{Yet In Her Hands}{104}{}%
+\contentsline {section}{The Same Colombia}{105}{}%
+\contentsline {section}{Från Stockholm till Punta Espada}{106}{}%
+\contentsline {section}{Mörkret i Punta Espada}{107}{}%
+\contentsline {section}{Berätta allt}{108}{}%
+\contentsline {chapter}{\chapternumberline {9}Character profile: Vicky}{109}{}%
+\contentsline {section}{Australian Daughter, Colombian Name}{110}{}%
+\contentsline {section}{Tomorrow Morning}{112}{}%
+\contentsline {section}{Sydney to London (Vicky's Theme)}{113}{}%
+\contentsline {section}{Go}{114}{}%
+\contentsline {section}{He Was Attentive}{115}{}%
+\contentsline {section}{Christmas Lights and Toucan Flights}{116}{}%
+\contentsline {section}{Deep Grey Eyes}{117}{}%
+\contentsline {chapter}{\chapternumberline {10}Character profile: Susana}{119}{}%
+\contentsline {section}{Cuando despega la tormenta}{120}{}%
+\contentsline {section}{Minutes Home}{121}{}%
+\contentsline {section}{Every Reason Why}{122}{}%
+\contentsline {section}{Este mar es azul sin disculpa}{123}{}%
+\contentsline {section}{La frazada}{124}{}%
+\contentsline {section}{Vuelvo al sillón}{125}{}%
+\contentsline {section}{Pieza en vuelo}{126}{}%
+\contentsline {section}{La sabana y el cerro}{127}{}%
+\contentsline {section}{El Air Jaguar}{128}{}%
+\contentsline {section}{Ninguno de los dos}{129}{}%
+\contentsline {section}{The Turned Back}{130}{}%
+\contentsline {section}{Al toque pero con tacto}{131}{}%
+\contentsline {chapter}{\chapternumberline {11}Character profile: Claire}{133}{}%
+\contentsline {section}{Beside the Storm}{134}{}%
+\contentsline {section}{Full Semester Data}{135}{}%
+\contentsline {section}{Airport Hotel Bar}{136}{}%
+\contentsline {section}{Two Separate Rooms}{137}{}%
+\contentsline {section}{Tallinn, Standing Still}{138}{}%
+\contentsline {section}{Barcelona Turnaround}{139}{}%
+\contentsline {section}{All Good}{140}{}%
+\contentsline {section}{Seamless}{141}{}%
+\contentsline {section}{Royal Docks}{143}{}%
+\contentsline {section}{Ciudad Prestada}{145}{}%
+\contentsline {section}{Worthy}{147}{}%
+\contentsline {section}{Christmas on the Eve}{148}{}%
+\contentsline {section}{Every Other Christmas}{149}{}%
+\contentsline {section}{The Christmas Stays}{150}{}%
+\contentsline {chapter}{\chapternumberline {12}Character profile: Xumi}{151}{}%
+\contentsline {section}{Call Me Xumi}{152}{}%
+\contentsline {section}{Slow Capital}{153}{}%
+\contentsline {section}{I Learned the Measure}{154}{}%
+\contentsline {section}{Autumn in Barcelona}{155}{}%
+\contentsline {section}{I Chose This Life}{156}{}%
+\contentsline {section}{Open Hearts}{157}{}%
+\contentsline {section}{De igual pra igual}{158}{}%
+\contentsline {section}{Abu Dhabi}{159}{}%
+\contentsline {section}{Not a Favor}{160}{}%
+\contentsline {section}{Founding Footing in Barcelona}{161}{}%
+\contentsline {section}{I Never Wrote the Rules Down}{162}{}%
+\contentsline {section}{We Knew the Terms}{163}{}%
+\contentsline {section}{Dividir a cama}{164}{}%
+\contentsline {chapter}{\chapternumberline {13}Orbits}{165}{}%
+\contentsline {section}{Eyes That Met Their Equal}{166}{}%
+\contentsline {section}{Equals}{167}{}%
+\contentsline {section}{Then There's You}{168}{}%
+\contentsline {section}{Room for Her}{169}{}%
+\contentsline {subsection}{Breakdown}{169}{}%
+\contentsline {section}{Unspoken Rhythm}{170}{}%
+\contentsline {section}{Asleep in His Arms}{171}{}%
+\contentsline {section}{Different Maps}{172}{}%
+\contentsline {section}{Watching the Play}{173}{}%
+\contentsline {section}{\textarabic {\sffamily لایە‌لایەی جان‌ئالان} (Laye-layey Jan-Alan)}{174}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -185,238 +186,89 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{The Fixed Point}{173}{}%
-\contentsline {section}{Public Knowledge}{174}{}%
-\contentsline {section}{Somewhere Between Flights}{175}{}%
-\contentsline {part}{\partnumberline {III}Stories and Biographies}{177}{}%
-\contentsline {chapter}{\chapternumberline {14}Stories - Part I}{179}{}%
-\contentsline {section}{La puerta está abierta}{180}{}%
-\contentsline {section}{Potsdam Leeres Büro}{181}{}%
-\contentsline {section}{Best Friends Until the Word Changed Shape}{182}{}%
-\contentsline {section}{Xumi}{183}{}%
-\contentsline {section}{Déjala donde está}{184}{}%
-\contentsline {section}{Una locura}{185}{}%
-\contentsline {section}{Seat 14C}{187}{}%
-\contentsline {section}{Name That Spell}{189}{}%
-\contentsline {section}{The Motion and the Spark}{190}{}%
-\contentsline {section}{Reading Too Much}{191}{}%
-\contentsline {section}{A Modest Castle}{192}{}%
-\contentsline {section}{Right Here}{193}{}%
-\contentsline {section}{Official Plus One}{194}{}%
-\contentsline {section}{Back Seat Proposal}{195}{}%
-\contentsline {chapter}{\chapternumberline {15}Stories - Part II}{197}{}%
-\contentsline {section}{February Door}{198}{}%
-\contentsline {section}{Half-Drawn Door}{199}{}%
-\contentsline {section}{Private Country Without a Map}{200}{}%
-\contentsline {section}{Promise Keeps Its Own Address}{201}{}%
-\contentsline {section}{Breakfast in My Bed}{202}{}%
-\contentsline {section}{Breakfast on a Tray}{203}{}%
-\contentsline {section}{Sugar Baby-Sitter}{204}{}%
-\contentsline {section}{Last Night's Extranger}{206}{}%
-\contentsline {section}{A Long Way Round the World}{208}{}%
-\contentsline {section}{A Chance}{209}{}%
-\contentsline {section}{Pacifica Miles}{211}{}%
-\contentsline {section}{Villa Jaguar}{212}{}%
-\contentsline {section}{La distancia justa}{213}{}%
-\contentsline {section}{Holiday Shine in the Everyday}{214}{}%
-\contentsline {section}{White Hat (Same Weight)}{216}{}%
-\contentsline {section}{Too High to Say}{218}{}%
-\contentsline {section}{Everyone Says Yes}{219}{}%
-\contentsline {section}{Gabi’s Shoulder}{220}{}%
-\contentsline {section}{After the Lights}{222}{}%
-\contentsline {section}{Borrowed Minutes}{223}{}%
-\contentsline {chapter}{\chapternumberline {16}Stories - Part III}{225}{}%
-\contentsline {section}{Melgar Table}{226}{}%
-\contentsline {section}{In Private}{228}{}%
-\contentsline {section}{Public Face}{230}{}%
-\contentsline {section}{Moon at the Cabin}{231}{}%
-\contentsline {section}{Cabin at Sunrise}{232}{}%
-\contentsline {section}{Dear Thomas}{233}{}%
-\contentsline {section}{Where the Tide Turns}{234}{}%
-\contentsline {section}{Not an Infrastructure Guy}{235}{}%
-\contentsline {section}{Stay a Little Longer}{236}{}%
-\contentsline {section}{Weird}{237}{}%
-\contentsline {section}{Night-long Embrace}{238}{}%
-\contentsline {section}{Stay Here Beside Me}{239}{}%
-\contentsline {section}{Well-Meaning Conspiracies}{240}{}%
-\contentsline {section}{Ciudad Punta Espada}{241}{}%
-\contentsline {section}{Meet Me at Punta Espada}{242}{}%
-\contentsline {section}{Two Roads Refusing to Divide}{243}{}%
-\contentsline {chapter}{\chapternumberline {17}Stories - Part IV}{245}{}%
-\contentsline {section}{Mis brazos, no a mí}{246}{}%
-\contentsline {section}{When It Falls Apart}{247}{}%
-\contentsline {section}{Her Own Place}{249}{}%
-\contentsline {section}{Not a Messenger}{250}{}%
-\contentsline {section}{Shoulders}{251}{}%
-\contentsline {section}{You're a Good Man, Thomas}{252}{}%
-\contentsline {section}{Two Redheads}{253}{}%
-\contentsline {section}{Places to Dwell}{255}{}%
-\contentsline {section}{Don't Mistake the Bridge for Home}{257}{}%
-\contentsline {section}{Stopped Before the Edge}{259}{}%
-\contentsline {section}{Where the Water Meets Me}{260}{}%
-\contentsline {section}{Keep Your Hands Kind}{261}{}%
-\contentsline {section}{Lines Not Crossed}{262}{}%
-\contentsline {chapter}{\chapternumberline {18}Tallin Stories}{263}{}%
-\contentsline {section}{Steel \& Violet}{264}{}%
-\contentsline {section}{Warm Hidden in the Cold}{265}{}%
-\contentsline {section}{So Wrong}{266}{}%
-\contentsline {section}{Extension of Friendship}{267}{}%
-\contentsline {section}{Catching Up}{268}{}%
-\contentsline {section}{Carroll Gardens}{269}{}%
-\contentsline {section}{Sincere}{271}{}%
-\contentsline {section}{I Thought We Were Home}{272}{}%
-\contentsline {section}{Carbonia Villa Blues}{273}{}%
-\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{274}{}%
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\xpg@aux {}{arabic}
-\xpg@aux {}{english}
-\contentsline {section}{Paolo’s Text}{275}{}%
-\contentsline {section}{Quiet Cracked Routine}{276}{}%
-\contentsline {chapter}{\chapternumberline {19}Thomas gaze I: Autobiographical}{277}{}%
-\contentsline {section}{La puerta abierta}{278}{}%
-\contentsline {section}{It was right}{279}{}%
-\contentsline {section}{Wheels Up}{280}{}%
-\contentsline {section}{Architect of Connections}{281}{}%
-\contentsline {section}{Line of Credit}{282}{}%
-\contentsline {section}{Last Kiss at Potsdam}{283}{}%
-\contentsline {section}{Borrowed Time}{284}{}%
-\contentsline {section}{Carbonia in the Rear Window}{286}{}%
-\contentsline {section}{Devirtualizing}{287}{}%
-\contentsline {section}{Just Out of Range}{288}{}%
-\contentsline {section}{Little Guajiro}{289}{}%
-\contentsline {section}{I'll Take the Pots}{290}{}%
-\contentsline {chapter}{\chapternumberline {20}Thomas gaze II: Introspective}{291}{}%
-\contentsline {section}{Where We Stood}{292}{}%
-\contentsline {section}{Ibiza Hunt}{293}{}%
-\contentsline {section}{Landscape}{294}{}%
-\contentsline {section}{Efficient and Charming}{295}{}%
-\contentsline {section}{That Night}{296}{}%
-\contentsline {section}{Vicky's Impossible Chart}{297}{}%
-\contentsline {section}{Delicate Swan}{298}{}%
-\contentsline {section}{A Night To Remember}{299}{}%
-\contentsline {section}{Tracing the Ink}{300}{}%
-\contentsline {section}{The Woman from the Storm}{301}{}%
-\contentsline {section}{My Delicate Verse}{303}{}%
-\contentsline {section}{After the Bliss}{304}{}%
-\contentsline {chapter}{\chapternumberline {21}Sylvia's diary}{305}{}%
-\contentsline {section}{Il più bello del liceo}{306}{}%
-\contentsline {section}{Peccato d'aprile}{307}{}%
-\contentsline {section}{Casa non è}{309}{}%
-\contentsline {section}{Qualcosa di vero}{311}{}%
-\contentsline {section}{Sa fiamma}{313}{}%
-\contentsline {section}{Stay A Little}{315}{}%
-\contentsline {section}{A Cabin Waiting Past the Palms}{316}{}%
-\contentsline {section}{Learning How to Stand Here}{317}{}%
-\contentsline {section}{Folded in My Coat}{318}{}%
-\contentsline {section}{Elmetto azzurro}{319}{}%
-\contentsline {section}{Sin complicaciones}{320}{}%
-\contentsline {section}{She Notices}{321}{}%
-\contentsline {section}{Resto qui}{322}{}%
-\contentsline {chapter}{\chapternumberline {22}Kadri's Ledger}{325}{}%
-\contentsline {section}{Professionalne hool}{326}{}%
-\contentsline {section}{By the Office Door}{327}{}%
-\contentsline {section}{Beyond the Frame}{328}{}%
-\contentsline {section}{Winter Moves, and I Remain}{329}{}%
-\contentsline {section}{Filed Under Fine}{330}{}%
-\contentsline {section}{Borrowed Calm}{331}{}%
-\contentsline {section}{Keep the Thread}{332}{}%
-\contentsline {chapter}{\chapternumberline {23}Gabi's bio}{333}{}%
-\contentsline {section}{Potsdam After the Fall}{334}{}%
-\contentsline {section}{Garage Lines}{335}{}%
-\contentsline {section}{Welding Certificate}{336}{}%
-\contentsline {section}{Queens Weld Shop}{337}{}%
-\contentsline {section}{Summer of Potsdam}{338}{}%
-\contentsline {section}{Summer Of Thirteen}{339}{}%
-\contentsline {section}{Mariain}{340}{}%
-\contentsline {section}{Inherited Heat}{341}{}%
-\contentsline {section}{Clean Cut Winter}{342}{}%
-\contentsline {section}{Thomas In August}{343}{}%
-\contentsline {section}{What Thomas Gave}{344}{}%
-\contentsline {section}{Official Partner}{345}{}%
-\contentsline {section}{Potsdam 2021}{346}{}%
-\contentsline {section}{Queens Studio Key}{347}{}%
-\contentsline {section}{The Cleaner Exit}{348}{}%
-\contentsline {section}{Before Barcelona}{349}{}%
-\contentsline {section}{Still A Promise}{350}{}%
-\contentsline {part}{\partnumberline {IV}Arcs}{351}{}%
-\contentsline {chapter}{\chapternumberline {24}Rotterdam Leg}{353}{}%
-\contentsline {section}{Serious Enquires}{354}{}%
-\contentsline {section}{Private Flight}{355}{}%
-\contentsline {section}{Teterboro Tarmac}{356}{}%
-\contentsline {section}{Rotterdam First}{357}{}%
-\contentsline {section}{Reasonable Attribution}{358}{}%
-\contentsline {section}{Tallinn Window}{359}{}%
-\contentsline {section}{Where's the Fun}{360}{}%
-\contentsline {section}{I'm Gonna Be Boring}{361}{}%
-\contentsline {section}{For Now}{362}{}%
-\contentsline {section}{Baguettine}{363}{}%
-\contentsline {section}{That Kind}{364}{}%
-\contentsline {section}{Footnotes and Maps}{365}{}%
-\contentsline {section}{Measured Sip}{366}{}%
-\contentsline {section}{Just Trains}{367}{}%
-\contentsline {section}{Queens Changes Fast}{368}{}%
-\contentsline {section}{Refuel First}{369}{}%
-\contentsline {section}{First Checkpoint}{371}{}%
-\contentsline {section}{No Signal Yet}{372}{}%
-\contentsline {section}{Baseline Cleared}{373}{}%
-\contentsline {section}{Chicken Sandwich Deal}{374}{}%
-\contentsline {chapter}{\chapternumberline {25}Tallin Series}{375}{}%
-\contentsline {section}{Tucanito to Tallinn}{376}{}%
-\contentsline {section}{Semestermap in Tallinn}{377}{}%
-\contentsline {section}{Tallinn By January}{378}{}%
-\contentsline {section}{Tallinn To Riga}{379}{}%
-\contentsline {section}{Villa in Sardinia}{380}{}%
-\contentsline {section}{Eight March Locked In}{381}{}%
-\contentsline {section}{Teal in Carbonia}{382}{}%
-\contentsline {chapter}{\chapternumberline {26}Summer 2019}{383}{}%
-\contentsline {section}{Roads Run North}{384}{}%
-\contentsline {section}{Where Your Yes Begins}{385}{}%
-\contentsline {section}{Just the Road}{386}{}%
-\contentsline {section}{Going with the Tenderness}{387}{}%
-\contentsline {section}{Between the Ground and the Clouds}{388}{}%
-\contentsline {section}{Make a Room Your Own}{389}{}%
-\contentsline {section}{The Night Say What It Knew}{391}{}%
-\contentsline {section}{Noted and Continued}{392}{}%
-\contentsline {section}{A Small Season}{393}{}%
-\contentsline {section}{Small Season}{395}{}%
-\contentsline {chapter}{\chapternumberline {27}London To Punta}{397}{}%
-\contentsline {section}{Crema e Giaguaro}{398}{}%
-\contentsline {section}{London to Punta}{399}{}%
-\contentsline {section}{Air Jaguar}{400}{}%
-\contentsline {section}{Punta Espada}{402}{}%
-\contentsline {chapter}{\chapternumberline {28}A New York Night}{403}{}%
-\contentsline {section}{Carry On Reset}{404}{}%
-\contentsline {section}{Jersey Summers}{405}{}%
-\contentsline {section}{Thursday's Plans}{406}{}%
-\contentsline {section}{Five Sharp Dinner}{407}{}%
-\contentsline {section}{Bring Claire}{408}{}%
-\contentsline {section}{East Side Table}{409}{}%
-\contentsline {section}{Ross Dock Lunch}{410}{}%
-\contentsline {section}{Hell's Kitchen Dress}{411}{}%
-\contentsline {chapter}{\chapternumberline {29}Worcester}{413}{}%
-\contentsline {section}{Take Your Time, Dad}{414}{}%
-\contentsline {section}{One Hand for the Smallest}{415}{}%
-\contentsline {section}{The Years Before the Ring}{416}{}%
-\contentsline {section}{Close Enough to Hear Him}{417}{}%
-\contentsline {part}{\partnumberline {V}Extras}{419}{}%
-\contentsline {chapter}{\chapternumberline {30}Translations}{421}{}%
-\contentsline {section}{Diana carries her own gravity}{422}{}%
-\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{423}{}%
+\contentsline {section}{The Fixed Point}{175}{}%
+\contentsline {section}{Public Knowledge}{176}{}%
+\contentsline {section}{Somewhere Between Flights}{177}{}%
+\contentsline {section}{The Same Side of the Table}{178}{}%
+\contentsline {part}{\partnumberline {III}Stories and Biographies}{179}{}%
+\contentsline {chapter}{\chapternumberline {14}Stories - Part I}{181}{}%
+\contentsline {section}{La puerta está abierta}{182}{}%
+\contentsline {section}{Potsdam Leeres Büro}{183}{}%
+\contentsline {section}{Best Friends Until the Word Changed Shape}{184}{}%
+\contentsline {section}{Xumi}{185}{}%
+\contentsline {section}{Déjala donde está}{186}{}%
+\contentsline {section}{Una locura}{187}{}%
+\contentsline {section}{Seat 14C}{189}{}%
+\contentsline {section}{Name That Spell}{191}{}%
+\contentsline {section}{The Motion and the Spark}{192}{}%
+\contentsline {section}{Reading Too Much}{193}{}%
+\contentsline {section}{A Modest Castle}{194}{}%
+\contentsline {section}{Right Here}{195}{}%
+\contentsline {section}{Official Plus One}{196}{}%
+\contentsline {section}{Back Seat Proposal}{197}{}%
+\contentsline {chapter}{\chapternumberline {15}Stories - Part II}{199}{}%
+\contentsline {section}{February Door}{200}{}%
+\contentsline {section}{Half-Drawn Door}{201}{}%
+\contentsline {section}{Private Country Without a Map}{202}{}%
+\contentsline {section}{Promise Keeps Its Own Address}{203}{}%
+\contentsline {section}{Breakfast in My Bed}{204}{}%
+\contentsline {section}{Breakfast on a Tray}{205}{}%
+\contentsline {section}{Sugar Baby-Sitter}{206}{}%
+\contentsline {section}{Last Night's Extranger}{208}{}%
+\contentsline {section}{A Long Way Round the World}{210}{}%
+\contentsline {section}{A Chance}{211}{}%
+\contentsline {section}{Pacifica Miles}{213}{}%
+\contentsline {section}{Villa Jaguar}{214}{}%
+\contentsline {section}{La distancia justa}{215}{}%
+\contentsline {section}{Holiday Shine in the Everyday}{216}{}%
+\contentsline {section}{White Hat (Same Weight)}{218}{}%
+\contentsline {section}{Too High to Say}{220}{}%
+\contentsline {section}{Everyone Says Yes}{221}{}%
+\contentsline {section}{Gabi’s Shoulder}{222}{}%
+\contentsline {section}{After the Lights}{224}{}%
+\contentsline {section}{Borrowed Minutes}{225}{}%
+\contentsline {chapter}{\chapternumberline {16}Stories - Part III}{227}{}%
+\contentsline {section}{Melgar Table}{228}{}%
+\contentsline {section}{In Private}{230}{}%
+\contentsline {section}{Public Face}{232}{}%
+\contentsline {section}{Moon at the Cabin}{233}{}%
+\contentsline {section}{Cabin at Sunrise}{234}{}%
+\contentsline {section}{Dear Thomas}{235}{}%
+\contentsline {section}{Where the Tide Turns}{236}{}%
+\contentsline {section}{Not an Infrastructure Guy}{237}{}%
+\contentsline {section}{Stay a Little Longer}{238}{}%
+\contentsline {section}{Weird}{239}{}%
+\contentsline {section}{Night-long Embrace}{240}{}%
+\contentsline {section}{Stay Here Beside Me}{241}{}%
+\contentsline {section}{Well-Meaning Conspiracies}{242}{}%
+\contentsline {section}{Ciudad Punta Espada}{243}{}%
+\contentsline {section}{Meet Me at Punta Espada}{244}{}%
+\contentsline {section}{Two Roads Refusing to Divide}{245}{}%
+\contentsline {chapter}{\chapternumberline {17}Stories - Part IV}{247}{}%
+\contentsline {section}{Mis brazos, no a mí}{248}{}%
+\contentsline {section}{When It Falls Apart}{249}{}%
+\contentsline {section}{Her Own Place}{251}{}%
+\contentsline {section}{Not a Messenger}{252}{}%
+\contentsline {section}{Shoulders}{253}{}%
+\contentsline {section}{You're a Good Man, Thomas}{254}{}%
+\contentsline {section}{Two Redheads}{255}{}%
+\contentsline {section}{Places to Dwell}{257}{}%
+\contentsline {section}{Don't Mistake the Bridge for Home}{259}{}%
+\contentsline {section}{Stopped Before the Edge}{261}{}%
+\contentsline {section}{Where the Water Meets Me}{262}{}%
+\contentsline {section}{Keep Your Hands Kind}{263}{}%
+\contentsline {section}{Lines Not Crossed}{264}{}%
+\contentsline {chapter}{\chapternumberline {18}Tallin Stories}{265}{}%
+\contentsline {section}{Steel \& Violet}{266}{}%
+\contentsline {section}{Warm Hidden in the Cold}{267}{}%
+\contentsline {section}{So Wrong}{268}{}%
+\contentsline {section}{Extension of Friendship}{269}{}%
+\contentsline {section}{Catching Up}{270}{}%
+\contentsline {section}{Carroll Gardens}{271}{}%
+\contentsline {section}{Sincere}{273}{}%
+\contentsline {section}{I Thought We Were Home}{274}{}%
+\contentsline {section}{Carbonia Villa Blues}{275}{}%
+\contentsline {section}{\textarabic {\sffamily کوچه‌ی دیگر} (Kuche-ye Digar)}{276}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
@@ -435,43 +287,193 @@
 \xpg@aux {}{english}
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
+\contentsline {section}{Paolo’s Text}{277}{}%
+\contentsline {section}{Quiet Cracked Routine}{278}{}%
+\contentsline {chapter}{\chapternumberline {19}Thomas gaze I: Autobiographical}{279}{}%
+\contentsline {section}{La puerta abierta}{280}{}%
+\contentsline {section}{It was right}{281}{}%
+\contentsline {section}{Wheels Up}{282}{}%
+\contentsline {section}{Architect of Connections}{283}{}%
+\contentsline {section}{Line of Credit}{284}{}%
+\contentsline {section}{Last Kiss at Potsdam}{285}{}%
+\contentsline {section}{Borrowed Time}{286}{}%
+\contentsline {section}{Carbonia in the Rear Window}{288}{}%
+\contentsline {section}{Devirtualizing}{289}{}%
+\contentsline {section}{Just Out of Range}{290}{}%
+\contentsline {section}{Little Guajiro}{291}{}%
+\contentsline {section}{I'll Take the Pots}{292}{}%
+\contentsline {chapter}{\chapternumberline {20}Thomas gaze II: Introspective}{293}{}%
+\contentsline {section}{Where We Stood}{294}{}%
+\contentsline {section}{Ibiza Hunt}{295}{}%
+\contentsline {section}{Landscape}{296}{}%
+\contentsline {section}{Efficient and Charming}{297}{}%
+\contentsline {section}{That Night}{298}{}%
+\contentsline {section}{Vicky's Impossible Chart}{299}{}%
+\contentsline {section}{Delicate Swan}{300}{}%
+\contentsline {section}{A Night To Remember}{301}{}%
+\contentsline {section}{Tracing the Ink}{302}{}%
+\contentsline {section}{The Woman from the Storm}{303}{}%
+\contentsline {section}{My Delicate Verse}{305}{}%
+\contentsline {section}{After the Bliss}{306}{}%
+\contentsline {chapter}{\chapternumberline {21}Sylvia's diary}{307}{}%
+\contentsline {section}{Il più bello del liceo}{308}{}%
+\contentsline {section}{Peccato d'aprile}{309}{}%
+\contentsline {section}{Casa non è}{311}{}%
+\contentsline {section}{Qualcosa di vero}{313}{}%
+\contentsline {section}{Sa fiamma}{315}{}%
+\contentsline {section}{Stay A Little}{317}{}%
+\contentsline {section}{A Cabin Waiting Past the Palms}{318}{}%
+\contentsline {section}{Learning How to Stand Here}{319}{}%
+\contentsline {section}{Folded in My Coat}{320}{}%
+\contentsline {section}{Elmetto azzurro}{321}{}%
+\contentsline {section}{Sin complicaciones}{322}{}%
+\contentsline {section}{She Notices}{323}{}%
+\contentsline {section}{Resto qui}{324}{}%
+\contentsline {chapter}{\chapternumberline {22}Kadri's Ledger}{327}{}%
+\contentsline {section}{Professionalne hool}{328}{}%
+\contentsline {section}{By the Office Door}{329}{}%
+\contentsline {section}{Beyond the Frame}{330}{}%
+\contentsline {section}{Winter Moves, and I Remain}{331}{}%
+\contentsline {section}{Filed Under Fine}{332}{}%
+\contentsline {section}{Borrowed Calm}{333}{}%
+\contentsline {section}{Keep the Thread}{334}{}%
+\contentsline {chapter}{\chapternumberline {23}Gabi's bio}{335}{}%
+\contentsline {section}{Potsdam After the Fall}{336}{}%
+\contentsline {section}{Garage Lines}{337}{}%
+\contentsline {section}{Welding Certificate}{338}{}%
+\contentsline {section}{Queens Weld Shop}{339}{}%
+\contentsline {section}{Summer of Potsdam}{340}{}%
+\contentsline {section}{Summer Of Thirteen}{341}{}%
+\contentsline {section}{Mariain}{342}{}%
+\contentsline {section}{Inherited Heat}{343}{}%
+\contentsline {section}{Clean Cut Winter}{344}{}%
+\contentsline {section}{Thomas In August}{345}{}%
+\contentsline {section}{What Thomas Gave}{346}{}%
+\contentsline {section}{Official Partner}{347}{}%
+\contentsline {section}{Potsdam 2021}{348}{}%
+\contentsline {section}{Queens Studio Key}{349}{}%
+\contentsline {section}{The Cleaner Exit}{350}{}%
+\contentsline {section}{Before Barcelona}{351}{}%
+\contentsline {section}{Still A Promise}{352}{}%
+\contentsline {part}{\partnumberline {IV}Arcs}{353}{}%
+\contentsline {chapter}{\chapternumberline {24}Rotterdam Leg}{355}{}%
+\contentsline {section}{Serious Enquires}{356}{}%
+\contentsline {section}{Private Flight}{357}{}%
+\contentsline {section}{Teterboro Tarmac}{358}{}%
+\contentsline {section}{Rotterdam First}{359}{}%
+\contentsline {section}{Reasonable Attribution}{360}{}%
+\contentsline {section}{Tallinn Window}{361}{}%
+\contentsline {section}{Where's the Fun}{362}{}%
+\contentsline {section}{I'm Gonna Be Boring}{363}{}%
+\contentsline {section}{For Now}{364}{}%
+\contentsline {section}{Baguettine}{365}{}%
+\contentsline {section}{That Kind}{366}{}%
+\contentsline {section}{Footnotes and Maps}{367}{}%
+\contentsline {section}{Measured Sip}{368}{}%
+\contentsline {section}{Just Trains}{369}{}%
+\contentsline {section}{Queens Changes Fast}{370}{}%
+\contentsline {section}{Refuel First}{371}{}%
+\contentsline {section}{First Checkpoint}{373}{}%
+\contentsline {section}{No Signal Yet}{374}{}%
+\contentsline {section}{Baseline Cleared}{375}{}%
+\contentsline {section}{Chicken Sandwich Deal}{376}{}%
+\contentsline {chapter}{\chapternumberline {25}Tallin Series}{377}{}%
+\contentsline {section}{Tucanito to Tallinn}{378}{}%
+\contentsline {section}{Semestermap in Tallinn}{379}{}%
+\contentsline {section}{Tallinn By January}{380}{}%
+\contentsline {section}{Tallinn To Riga}{381}{}%
+\contentsline {section}{Villa in Sardinia}{382}{}%
+\contentsline {section}{Eight March Locked In}{383}{}%
+\contentsline {section}{Teal in Carbonia}{384}{}%
+\contentsline {chapter}{\chapternumberline {26}Summer 2019}{385}{}%
+\contentsline {section}{Roads Run North}{386}{}%
+\contentsline {section}{Where Your Yes Begins}{387}{}%
+\contentsline {section}{Just the Road}{388}{}%
+\contentsline {section}{Going with the Tenderness}{389}{}%
+\contentsline {section}{Between the Ground and the Clouds}{390}{}%
+\contentsline {section}{Make a Room Your Own}{391}{}%
+\contentsline {section}{The Night Say What It Knew}{393}{}%
+\contentsline {section}{Noted and Continued}{394}{}%
+\contentsline {section}{A Small Season}{395}{}%
+\contentsline {section}{Small Season}{397}{}%
+\contentsline {chapter}{\chapternumberline {27}London To Punta}{399}{}%
+\contentsline {section}{Crema e Giaguaro}{400}{}%
+\contentsline {section}{London to Punta}{401}{}%
+\contentsline {section}{Air Jaguar}{402}{}%
+\contentsline {section}{Punta Espada}{404}{}%
+\contentsline {chapter}{\chapternumberline {28}A New York Night}{405}{}%
+\contentsline {section}{Carry On Reset}{406}{}%
+\contentsline {section}{Jersey Summers}{407}{}%
+\contentsline {section}{Thursday's Plans}{408}{}%
+\contentsline {section}{Five Sharp Dinner}{409}{}%
+\contentsline {section}{Bring Claire}{410}{}%
+\contentsline {section}{East Side Table}{411}{}%
+\contentsline {section}{Ross Dock Lunch}{412}{}%
+\contentsline {section}{Hell's Kitchen Dress}{413}{}%
+\contentsline {chapter}{\chapternumberline {29}Worcester}{415}{}%
+\contentsline {section}{Take Your Time, Dad}{416}{}%
+\contentsline {section}{One Hand for the Smallest}{417}{}%
+\contentsline {section}{The Years Before the Ring}{418}{}%
+\contentsline {section}{Close Enough to Hear Him}{419}{}%
+\contentsline {part}{\partnumberline {V}Extras}{421}{}%
+\contentsline {chapter}{\chapternumberline {30}Translations}{423}{}%
+\contentsline {section}{Diana carries her own gravity}{424}{}%
+\contentsline {section}{\textarabic {\sffamily ديانا كاتحمل ثقلها} (Diana Kathmil Tqlha)}{425}{}%
 \xpg@aux {}{arabic}
 \xpg@aux {}{english}
-\contentsline {section}{Unopened Door}{424}{}%
-\contentsline {section}{Choosing Here}{425}{}%
-\contentsline {section}{Petrovna}{427}{}%
-\contentsline {section}{Luciafestens dugg}{428}{}%
-\contentsline {section}{The Other Local Girl}{429}{}%
-\contentsline {section}{Little Trouble Tonight}{431}{}%
-\contentsline {section}{Your Room or Mine}{432}{}%
-\contentsline {section}{My Kind of Friend}{433}{}%
-\contentsline {section}{När dörren var öppen}{434}{}%
-\contentsline {section}{After the Door Was Open}{435}{}%
-\contentsline {section}{Behind the Condor}{436}{}%
-\contentsline {chapter}{\chapternumberline {31}Adaptations}{437}{}%
-\contentsline {section}{Vor Barcelona (English)}{438}{}%
-\contentsline {section}{Gabi}{439}{}%
-\contentsline {section}{At The Cabin}{440}{}%
-\contentsline {section}{Natalia in Milan}{441}{}%
-\contentsline {section}{Delicate Swan}{442}{}%
-\contentsline {section}{Last Kiss at Potsdam}{443}{}%
-\contentsline {section}{Name-Shaped Silence}{444}{}%
-\contentsline {section}{That Kiss}{445}{}%
-\contentsline {section}{Kelidi Degar}{446}{}%
-\contentsline {section}{Nothing More}{447}{}%
-\contentsline {section}{I Need My Aurora}{448}{}%
-\contentsline {section}{No Titles}{449}{}%
-\contentsline {section}{Landing (soft rock)}{450}{}%
-\contentsline {section}{A Place to Dwell}{451}{}%
-\contentsline {chapter}{\chapternumberline {32}Meta and adjacent}{453}{}%
-\contentsline {section}{Into the Digital Night}{454}{}%
-\contentsline {section}{A Little Universe}{455}{}%
-\contentsline {section}{A Ground I Choose}{456}{}%
-\contentsline {section}{Leave the Door Unlatched}{457}{}%
-\contentsline {section}{Routes Keep Moving}{458}{}%
-\contentsline {section}{Blank Scraps}{459}{}%
-\contentsline {section}{Torn-Out Spaces}{460}{}%
-\contentsline {section}{Almost Home}{461}{}%
-\contentsline {chapter}{\chapternumberline {33}Drafts}{463}{}%
-\contentsline {section}{Vor Barcelona}{464}{}%
-\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{465}{}%
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\xpg@aux {}{arabic}
+\xpg@aux {}{english}
+\contentsline {section}{Unopened Door}{426}{}%
+\contentsline {section}{Choosing Here}{427}{}%
+\contentsline {section}{Petrovna}{429}{}%
+\contentsline {section}{Luciafestens dugg}{430}{}%
+\contentsline {section}{The Other Local Girl}{431}{}%
+\contentsline {section}{Little Trouble Tonight}{433}{}%
+\contentsline {section}{Your Room or Mine}{434}{}%
+\contentsline {section}{My Kind of Friend}{435}{}%
+\contentsline {section}{När dörren var öppen}{436}{}%
+\contentsline {section}{After the Door Was Open}{437}{}%
+\contentsline {section}{Behind the Condor}{438}{}%
+\contentsline {chapter}{\chapternumberline {31}Adaptations}{439}{}%
+\contentsline {section}{Vor Barcelona (English)}{440}{}%
+\contentsline {section}{Gabi}{441}{}%
+\contentsline {section}{At The Cabin}{442}{}%
+\contentsline {section}{Natalia in Milan}{443}{}%
+\contentsline {section}{Delicate Swan}{444}{}%
+\contentsline {section}{Last Kiss at Potsdam}{445}{}%
+\contentsline {section}{Name-Shaped Silence}{446}{}%
+\contentsline {section}{That Kiss}{447}{}%
+\contentsline {section}{Kelidi Degar}{448}{}%
+\contentsline {section}{Nothing More}{449}{}%
+\contentsline {section}{I Need My Aurora}{450}{}%
+\contentsline {section}{No Titles}{451}{}%
+\contentsline {section}{Landing (soft rock)}{452}{}%
+\contentsline {section}{A Place to Dwell}{453}{}%
+\contentsline {chapter}{\chapternumberline {32}Meta and adjacent}{455}{}%
+\contentsline {section}{Into the Digital Night}{456}{}%
+\contentsline {section}{A Little Universe}{457}{}%
+\contentsline {section}{A Ground I Choose}{458}{}%
+\contentsline {section}{Leave the Door Unlatched}{459}{}%
+\contentsline {section}{Routes Keep Moving}{460}{}%
+\contentsline {section}{Blank Scraps}{461}{}%
+\contentsline {section}{Torn-Out Spaces}{462}{}%
+\contentsline {section}{Almost Home}{463}{}%
+\contentsline {chapter}{\chapternumberline {33}Drafts}{465}{}%
+\contentsline {section}{Vor Barcelona}{466}{}%
+\contentsline {appendix}{\chapternumberline {A}Songs in Other Songbooks}{467}{}%
